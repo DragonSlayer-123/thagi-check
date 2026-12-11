@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thagi Check (test page)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+    textarea { width: 100%; height: 8rem; font-size: 1rem; padding: .5rem; box-sizing: border-box; }
+    button { font-size: 1rem; padding: .5rem 1rem; margin-top: .5rem; cursor: pointer; }
+    pre { background: #f3f3f3; padding: 1rem; overflow-x: auto; white-space: pre-wrap; }
+    .note { color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <h1>Thagi Check</h1>
+  <p class="note">Test page. The real interface is built on Dec 18-19.</p>
+  <label for="msg">Paste a message or link</label>
+  <textarea id="msg" placeholder="Paste a message in Nepali, Romanized Nepali or English"></textarea>
+  <br>
+  <button id="go">Check</button>
+  <pre id="out">Result will appear here.</pre>
+
+  <script>
+    const out = document.getElementById("out");
+    document.getElementById("go").addEventListener("click", async () => {
+      const text = document.getElementById("msg").value;
+      out.textContent = "Checking...";
+      try {
+        const res = await fetch("/analyze", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text })
+        });
+        const data = await res.json();
+        out.textContent = JSON.stringify(data, null, 2);
+      } catch (err) {
+        out.textContent = "Could not reach the server: " + err;
+      }
+    });
+  </script>
+</body>
+</html>

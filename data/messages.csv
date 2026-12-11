@@ -1,0 +1,61 @@
+﻿id,text,language,label,scam_type,source,split
+m001,ALERT: Your eSewa account will be suspended in 24 hours due to incomplete KYC. Verify now: http://esewa-kyc-verify.top/login and enter the OTP sent to your phone.,en,scam,otp_phishing,synthetic,dev
+m002,Tapai ko eSewa khata block hune bhayo. Turuntai KYC update garnuhos: bit.ly/esw-kyc-np ra OTP code pathaunuhos natra khata band hunchha.,rom,scam,otp_phishing,synthetic,dev
+m003,तपाईंको बैंक खाता आज राति बन्द हुनेछ। तुरुन्त यो लिंकमा गएर विवरण अपडेट गर्नुहोस् र OTP कोड पठाउनुहोस्: http://nepal-bank-update.xyz,ne,scam,otp_phishing,synthetic,test
+m004,"Dear customer, a login attempt was made on your mobile banking from a new device. If this was not you, click https://secure-mbanking-np.click and enter your PIN to block it.",en,scam,otp_phishing,synthetic,dev
+m005,"Khalti ma Rs. 25,000 aayeko cha tara pending cha. Paisa paauna ko lagi yo link ma gayera PIN halnuhos: khalti-claim.online/np",rom,scam,otp_phishing,synthetic,dev
+m006,तपाईंको मोबाइल वालेटमा सन्देहास्पद कारोबार भयो। खाता सुरक्षित गर्न तपाईंको पिन र ओटीपी तुरुन्त यो नम्बरमा पठाउनुहोस्: 98XXXXXXXX,ne,scam,otp_phishing,synthetic,test
+m007,Your SIM will be deactivated today. To keep your number active send your citizenship number and the 6-digit code you just received to 98XXXXXXXX.,en,scam,otp_phishing,synthetic,dev
+m008,"Namaskar, ma bank ko officer bolirahechu. Tapai ko card ma problem aayeko cha. Tapai ko phone ma aayeko OTP bhannuhos, ma thik gardinchhu.",rom,scam,otp_phishing,synthetic,dev
+m009,"Hiring! Work from home, earn Rs. 3,000 per day by liking videos. No experience needed. Pay Rs. 2,500 registration fee on eSewa 98XXXXXXXX to start. WhatsApp now.",en,scam,fake_job,synthetic,test
+m010,"Dubai ma job vacancy! Salary 1,800 dirham, visa ra ticket free. Medical ra processing ko lagi Rs. 45,000 aaja nai pathaunuhos. Seat limited chha.",rom,scam,fake_job,synthetic,dev
+m011,"कतारमा तुरुन्त कामदार चाहियो। तलब रु. ८०,०००, खाना र बस्ने व्यवस्था निःशुल्क। भिसा प्रक्रियाका लागि रु. ६०,००० अग्रिम बुझाउनुहोस्।",ne,scam,fake_job,synthetic,dev
+m012,Congratulations! You have been selected for a part-time data entry job paying $120 daily. Contact our HR on Telegram @hr_global_jobs and pay a refundable security deposit.,en,scam,fake_job,synthetic,test
+m013,"Telegram group ma join garnuhos, din ko Rs. 5,000 kamaaunuhos. Task complete garepachi paisa turuntai khata ma aaunchha. Pahile Rs. 1,000 deposit garnuparchha.",rom,scam,fake_job,synthetic,dev
+m014,"घरबाटै अनलाइन काम गर्नुहोस्, दैनिक रु. ४,००० कमाउनुहोस्। सुरु गर्न दर्ता शुल्क रु. २,००० eSewa मा पठाउनुहोस्।",ne,scam,fake_job,synthetic,dev
+m015,"Overseas nursing placement in Europe, guaranteed visa in 15 days. Send passport copy and Rs. 1,00,000 advance to our agent today.",en,scam,fake_job,synthetic,test
+m016,"CONGRATULATIONS! You won Rs. 10,00,000 in the Mega Mobile Lucky Draw. To claim your prize pay Rs. 5,000 processing fee to 98XXXXXXXX. Offer valid today only.",en,scam,lottery,synthetic,dev
+m017,"Badhai chha! Tapai mobile lucky draw ko winner hunuhunchha, inaam Rs. 5 lakh. Inaam paauna ko lagi delivery charge Rs. 3,000 pathaunuhos.",rom,scam,lottery,synthetic,dev
+m018,"बधाई छ! तपाईंको नम्बर लक्की ड्रमा परेको छ, तपाईंले मोटरसाइकल जित्नुभयो। पुरस्कार लिन कर बापत रु. ७,५०० तुरुन्त पठाउनुहोस्।",ne,scam,lottery,synthetic,test
+m019,"Your email was selected as the winner of £850,000 in the UK Online Lottery. Reply with your full name, address and bank details to claim.",en,scam,lottery,synthetic,dev
+m020,Facebook lucky user ko list ma tapai ko naam pareko cha. iPhone 15 jitnuhunchha! Claim garna yo link kholnuhos: fb-giftclaim.click ra address halnuhos.,rom,scam,lottery,synthetic,dev
+m021,तपाईंको मोबाइल नम्बरले १० लाखको इनाम जित्यो। इनाम लिन आज नै यो नम्बरमा सम्पर्क गर्नुहोस् र बैंक विवरण पठाउनुहोस्।,ne,scam,lottery,synthetic,test
+m022,Your parcel could not be delivered due to an incomplete address. Pay a Rs. 150 redelivery fee here: http://courier-redeliver.top/pay or it will be returned.,en,scam,parcel,synthetic,dev
+m023,"Tapai ko parcel customs ma atkieko cha. Clearance fee Rs. 4,500 aaja nai pathaunuhos natra parcel return hunchha.",rom,scam,parcel,synthetic,dev
+m024,तपाईंको प्याकेज कुरियर कार्यालयमा रोकिएको छ। डेलिभरी शुल्क तिर्न यो लिंक खोल्नुहोस् र कार्ड विवरण भर्नुहोस्: http://parcel-np-track.xyz,ne,scam,parcel,synthetic,test
+m025,"Dear sir, a gift parcel from your friend abroad arrived at the airport. To release it, send Rs. 18,000 as customs duty to the agent account.",en,scam,parcel,synthetic,dev
+m026,Daraz order delivery fail bhayo. Naya address confirm garna link ma click garnuhos: daraz-delivery-help.top ani Rs. 99 shulka tirnuhos.,rom,scam,parcel,synthetic,dev
+m027,"Brand new iPhone 14 only Rs. 25,000! Limited stock. Pay 100% advance via eSewa to confirm your order, no cash on delivery.",en,scam,shopping,synthetic,test
+m028,"Facebook page ma sasto laptop sale, aadha daam ma! Advance Rs. 10,000 pathaunuhos, delivery ma ek hapta lagchha. Return policy chhaina.",rom,scam,shopping,synthetic,dev
+m029,"सस्तोमा मोटरसाइकल बिक्रीमा! अग्रिम रु. २०,००० पठाउनुहोस्, बाँकी रकम डेलिभरीमा। फोटो र कागजात पछि पठाइनेछ।",ne,scam,shopping,synthetic,dev
+m030,"Instant loan approved up to Rs. 5,00,000 without documents! Pay Rs. 3,000 insurance fee first to release the amount. Apply: loan-fast-np.online",en,scam,loan_investment,synthetic,test
+m031,"Crypto trading ma 10 din ma paisa double! Rs. 20,000 lagaunuhos ra Rs. 40,000 farkaunuhos. Guarantee profit, aaja nai WhatsApp garnuhos.",rom,scam,loan_investment,synthetic,dev
+m032,"कुनै कागजात बिना तुरुन्त ऋण पाउनुहोस्। पहिले बीमा शुल्क रु. ३,५०० यो नम्बरमा पठाउनुहोस्, त्यसपछि ऋण रकम खातामा आउँछ।",ne,scam,loan_investment,synthetic,dev
+m033,"Hi, I found your number from a friend. We are a team helping people invest in stocks. Interested to know more? Reply YES.",en,suspicious,loan_investment,synthetic,dev
+m034,Tapai ko parcel ko lagi call garnuhos: 98XXXXXXXX. Address update garna parcha.,rom,suspicious,parcel,synthetic,dev
+m035,"नमस्ते, हाम्रो कम्पनीमा अनलाइन काम गर्ने अवसर छ। थप जानकारीका लागि सम्पर्क गर्नुहोस्।",ne,suspicious,fake_job,synthetic,test
+m036,Your account may have unusual activity. Please check your account soon.,en,suspicious,other,synthetic,dev
+m037,"NB Bank: Rs. 2,000.00 withdrawn from A/C XXXX4521 at ATM on 10-Dec-2026. Avail. bal Rs. 14,320.50. If not you, call the bank's official helpline.",en,legit,none,synthetic,dev
+m038,"Your OTP is 482913. It is valid for 5 minutes. Do not share this code with anyone, including bank staff.",en,legit,none,synthetic,dev
+m039,Tapai ko eSewa bata Rs. 500 safal bhayo. Transaction ID XXXXXXXX. Dhanyabad.,rom,legit,none,synthetic,test
+m040,"तपाईंको खातामा रु. ५,००० जम्मा भएको छ। बाँकी रकम रु. २०,४००। धन्यवाद।",ne,legit,none,synthetic,dev
+m041,Your data pack of 5 GB valid for 7 days has been activated. Dial *XXX# to check balance.,en,legit,none,synthetic,dev
+m042,"Tapai ko bijuli bill Rs. 1,240 baaki chha. Antim miti 25 Poush. Online tirna eSewa ya counter ma jaanuhos.",rom,legit,none,synthetic,test
+m043,"तपाईंको अर्डर आज दिउँसो ३ बजेसम्म डेलिभरी हुनेछ। राइडरको नाम राजन, सम्पर्क ९८XXXXXXXX।",ne,legit,none,synthetic,dev
+m044,Reminder: Dentist appointment tomorrow at 10:30 AM. Reply C to confirm or call the clinic to reschedule.,en,legit,none,synthetic,dev
+m045,"Hajur, ma 6 baje ghar pugchhu. Khana nabanaunu hola, bahira bata lyaunchhu.",rom,legit,none,synthetic,test
+m046,भोलि विद्यालयमा अभिभावक बैठक बिहान १० बजे हुनेछ। कृपया समयमै उपस्थित हुनुहोला।,ne,legit,none,synthetic,dev
+m047,Your ride is arriving in 3 minutes. Your ride code is 4821. Tell it to the driver after you board.,en,legit,none,synthetic,dev
+m048,Tapai ko order Daraz bata dispatch bhayo. Tracking number DZ123456. 2-3 din ma pugchha.,rom,legit,none,synthetic,test
+m049,"Security notice: we never ask for your PIN or OTP over phone, SMS or email. Report suspicious messages to the bank's official helpline.",en,legit,none,synthetic,dev
+m050,सावधान: बैंकका कर्मचारीले कहिल्यै तपाईंको OTP वा पिन सोध्दैनन्। कसैलाई नभन्नुहोस्।,ne,legit,none,synthetic,dev
+m051,OTP: 735190. Yo code kasaisanga share nagarnuhos. 5 minute samma matra valid chha.,rom,legit,none,synthetic,test
+m052,Welcome to Everest Gym! Your membership is active until 10 Jan 2027. See you at the gym.,en,legit,none,synthetic,dev
+m053,Your electricity bill for November is Rs. 980. Pay by 20 Dec to avoid late fees at the official counter or app.,en,legit,none,synthetic,dev
+m054,"Exam ko routine aayo, Sunday dekhi suru hunchha. Notes bhaichha bhane pathaideu.",rom,legit,none,synthetic,test
+m055,तपाईंको मोबाइल रिचार्ज रु. १०० सफल भयो। धन्यवाद।,ne,legit,none,synthetic,dev
+m056,Flight update: Your flight to Pokhara on 15 Dec departs at 09:15. Check-in opens 2 hours before at the airline counter.,en,legit,none,synthetic,dev
+m057,"Tapai ko bank khata ma Rs. 12,000 jamma bhayo (salary). Balance: Rs. 31,450.",rom,legit,none,synthetic,test
+m058,Hi! Your friend invited you to join the study group on WhatsApp. Link: https://chat.whatsapp.com/ABCdef123 Only join if you know them.,en,legit,none,synthetic,dev
+m059,तपाईंको नागरिकता प्रमाणपत्र तयार भएको छ। कार्यालय समय बिहान १०:०० देखि ४:०० बजेसम्म आएर बुझ्न सक्नुहुन्छ।,ne,legit,none,synthetic,dev
+m060,"Dai, aaja college ma class cancel bhayo. Sir ko tabiyat ramro chhaina. Bholi normal class.",rom,legit,none,synthetic,test
