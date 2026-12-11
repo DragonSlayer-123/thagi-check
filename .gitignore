@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Thagi Check
+data/private/
+*.db
+*.sqlite3
+
+models/
+/GUIDE.md
