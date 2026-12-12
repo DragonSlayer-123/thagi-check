@@ -7,9 +7,10 @@ Run it from the project folder with:
 Then open http://127.0.0.1:8000 for the simple test page, or
 http://127.0.0.1:8000/docs for the automatic API page.
 
-Status (Dec 11): the detection engines (rules, link checker, LLM) are not built
-yet. /analyze cleans the text, finds the language and links, and returns a
-placeholder result that says so. It must not be read as a real verdict.
+Status (Dec 12): the link checker works. The rule engine (Dec 13) and the LLM
+judge (Dec 15-16) are not built yet, so a message without a link always comes
+back as "no red flags found" and the result says so. Real score fusion comes on
+Dec 17; until then the score is simply the riskiest engine that ran.
 """
 from __future__ import annotations
 
@@ -20,7 +21,8 @@ from fastapi.responses import FileResponse, JSONResponse
 
 from app.normalize import normalize
 from app.schemas import AnalyzeRequest, AnalyzeResponse, Engines, UrlFinding
-from app.scoring import advice_for, verdict_for
+from app.scoring import SUSPICIOUS_THRESHOLD, advice_for, verdict_for
+from app.urlcheck import check_urls, url_engine_score
 
 WEB_DIR = Path(__file__).resolve().parent.parent / "web"
 
@@ -40,22 +42,33 @@ def health() -> dict[str, str]:
 def analyze(request: AnalyzeRequest) -> AnalyzeResponse:
     cleaned = normalize(request.text)
 
-    # Placeholder until the engines exist (rules: Dec 13, links: Dec 12, LLM: Dec 15-16).
-    score = 0.0
+    link_findings = check_urls(cleaned.urls)
+    url_score = url_engine_score(link_findings)
+    engines = Engines(url=url_score)
+
+    # Interim fusion: the riskiest engine that ran. Replaced on Dec 17.
+    ran = [value for value in (engines.rules, engines.url, engines.llm) if value is not None]
+    score = max(ran) if ran else 0.0
     verdict = verdict_for(score)
+
+    reasons: list[str] = []
+    for finding in link_findings:
+        if finding.score >= SUSPICIOUS_THRESHOLD:
+            reasons.extend(finding.reasons)
 
     return AnalyzeResponse(
         verdict=verdict,
         score=score,
         scam_type="none",
-        reasons=[],
-        urls=[UrlFinding(url=url) for url in cleaned.urls],
+        reasons=reasons,
+        urls=[UrlFinding(url=f.url, flags=f.flags) for f in link_findings],
         advice=advice_for(verdict),
-        engines=Engines(),
+        engines=engines,
         language=cleaned.language,
         notes=[
-            "PLACEHOLDER RESULT: the detection engines are not built yet, "
-            "so this verdict means nothing.",
+            "PLACEHOLDER RESULT: only the link checker is built so far. The text of the "
+            "message is not analysed yet, so a message without a link always shows "
+            "'no red flags found', whatever it says.",
         ],
     )
 
