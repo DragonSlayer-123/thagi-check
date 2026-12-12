@@ -28,10 +28,10 @@ def test_analyze_reports_language_and_links():
     assert [item["url"] for item in body["urls"]] == ["http://nepal-bank-update.xyz"]
 
 
-def test_placeholder_result_says_it_is_a_placeholder():
+def test_result_says_it_is_partial_until_the_llm_judge_exists():
     body = client.post("/analyze", json={"text": "hello"}).json()
-    assert any("PLACEHOLDER" in note for note in body["notes"])
-    assert all(value is None for value in body["engines"].values())
+    assert any("PARTIAL RESULT" in note for note in body["notes"])
+    assert body["engines"]["llm"] is None
 
 
 def test_empty_text_is_rejected():
