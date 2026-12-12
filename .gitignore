@@ -229,3 +229,6 @@ data/private/
 
 models/
 /GUIDE.md
+
+# Saved AI answers for the evaluation (can be rebuilt)
+eval/cache/

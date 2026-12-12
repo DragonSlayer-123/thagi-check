@@ -13,3 +13,5 @@ Updated as the project grows. Every library, model and AI tool goes here.
 | Pydantic | Request and response validation (installed with FastAPI) |
 | pytest | Automated tests |
 | HTTPX | Test client for the API tests |
+| Ollama | Runs the language model locally so private messages never leave the computer |
+| Candidate models compared on the dev set | Gemma 3 4B (`gemma3:4b`), Qwen3 8B (`qwen3:8b`), Llama 3.1 8B (`llama3.1:8b`). The model I keep goes here once the comparison is done. |
