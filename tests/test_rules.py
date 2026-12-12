@@ -179,3 +179,51 @@ def test_legit_dev_messages_are_not_flagged():
     dev = [row for row in load_rows() if row["split"] == "dev"]
     metrics = compute_metrics(evaluate(dev))
     assert metrics["detection"]["false_positive_rate"] <= 0.05
+
+
+# --- v2 regression tests (Dec 14) --------------------------------------------
+# Each one guards a mistake found on messages written after the rules were frozen.
+
+def test_nepali_money_with_a_dotted_rupee_sign_is_still_matched():
+    # "रु." used to leave two spaces and the amount pattern missed it
+    assert "send_money_request" in ids("प्रशासनिक खर्च रु. ३,००० तुरुन्त पठाउनुहोस्।")
+
+
+def test_wrong_transfer_needs_money_to_be_involved():
+    assert "wrong_transfer" in ids("Sir I sent Rs 9,000 to your account by mistake, please return it today.")
+    assert "wrong_transfer" in ids("Dai mero Rs. 5,000 galti le tapai ko khata ma gayo, farkaidinuhos.")
+    assert "wrong_transfer" not in ids("Galti le mero charger tapai ko bag ma pareko raichha, farkaidinu hola.")
+    assert "wrong_transfer" not in ids("I sent that photo by mistake. Please delete it and return my call.")
+
+
+def test_a_team_winning_a_cup_is_not_a_lottery_win():
+    assert "prize_claim" not in ids("Our team has won the cup and Rs. 20,000 prize money, treat tonight!")
+    assert "prize_claim" in ids("Your mobile number has won Rs. 10,00,000 in the draw.")
+    assert "prize_claim" in ids("Your number was randomly picked to receive 5,00,000 NPR.")
+
+
+def test_private_group_is_only_suspicious_near_profit_talk():
+    assert "investment_lure" not in ids("Join our private group for the Python study circle on Friday.")
+    assert "investment_lure" in ids("Join our private group, withdraw profit every day.")
+
+
+def test_service_cut_for_maintenance_is_not_a_bill_threat():
+    assert score("Internet service will be disconnected from 2 AM to 4 AM on Saturday for an upgrade.") < SUSPICIOUS_THRESHOLD
+    assert score("Your electricity bill is Rs 2,300. If unpaid by 30 Dec the connection may be disconnected. Pay at any counter.") < SUSPICIOUS_THRESHOLD
+
+
+def test_scam_wordings_the_v1_rules_missed_are_now_caught():
+    for text in [
+        "Your electricity meter will be removed today as KYC was not updated. Call our officer on 98XXXXXXXX.",
+        "Share the 16 digit number, expiry and the code on the back to reactivate your card.",
+        "Dubai ma vacancy chha. Medical ra visa ko lagi Rs 55,000 chahinchha.",
+        "Bitcoin ma lagani garnuhos, 15 din ma 3 gunaa paisa.",
+        "Ma tapai ko cousin hu, naya number ho. Jaruri Rs. 10,000 eSewa gardinuhola.",
+    ]:
+        assert score(text) >= SUSPICIOUS_THRESHOLD, text
+
+
+def test_a_fee_name_alone_is_weaker_than_being_told_to_pay_it():
+    named = score("Registration fee Rs 500 received. Thank you.")
+    told_to_pay = score("Pay the registration fee Rs 500 to confirm your seat.")
+    assert named < SUSPICIOUS_THRESHOLD <= told_to_pay
