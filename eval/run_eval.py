@@ -4,6 +4,8 @@ Run it from the project folder:
 
     python eval/run_eval.py                    # dev set, whole app
     python eval/run_eval.py --engine rules     # dev set, rules only
+    python eval/run_eval.py --model gemma3:4b  # add the local AI judge (needs Ollama)
+    python eval/run_eval.py --model gemma3:4b --engine llm   # the AI judge alone
     python eval/run_eval.py --errors           # also list every mistake
     python eval/run_eval.py --out eval/results/dev_dec13.json
 
@@ -41,19 +43,24 @@ from eval.check_data import load_rows, validate  # noqa: E402
 
 VERDICTS = ["likely_scam", "suspicious", "no_red_flags"]
 LABELS = ["scam", "suspicious", "legit"]
-ENGINES = ["all", "rules", "url"]
+ENGINES = ["all", "rules", "url", "llm"]
 
 
 # --- predicting --------------------------------------------------------------
 
 
-def predict(text: str, engine: str = "all") -> dict:
-    """Run the app on one message and return verdict, score and scam type."""
-    result = analyze(text)
+def predict(text: str, engine: str = "all", judge=None) -> dict:
+    """Run the app on one message and return verdict, score and scam type.
+
+    judge=None means no AI judge. Pass a callable to include it.
+    """
+    result = analyze(text, judge=judge)
     if engine == "rules":
         score = result.engines.rules or 0.0
     elif engine == "url":
         score = result.engines.url or 0.0
+    elif engine == "llm":
+        score = result.engines.llm or 0.0
     else:
         score = result.score
     verdict = verdict_for(score)
@@ -217,6 +224,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Accuracy report for Thagi Check.")
     parser.add_argument("--split", choices=["dev", "test"], default="dev")
     parser.add_argument("--engine", choices=ENGINES, default="all")
+    parser.add_argument("--model", help="turn on the local AI judge with this Ollama model, e.g. gemma3:4b")
     parser.add_argument("--errors", action="store_true", help="list every mistake")
     parser.add_argument("--out", help="also save the numbers as JSON to this path")
     parser.add_argument("--final", action="store_true",
@@ -235,13 +243,33 @@ def main(argv: list[str] | None = None) -> int:
         print("data/messages.csv has problems, fix them first:\n  " + "\n  ".join(problems))
         return 1
 
+    judge = None
+    if args.model:
+        from app.llm import LlmConfig, config_from_env, status
+        from eval.llm_cache import CachedJudge
+
+        env = config_from_env()
+        config = LlmConfig(enabled=True, model=args.model, host=env.host, timeout=env.timeout,
+                           allow_remote=env.allow_remote)
+        info = status(config)
+        if not info["available"]:
+            print(f"The AI judge is not ready: {info['reason']}")
+            return 1
+        judge = CachedJudge(config)
+    elif args.engine == "llm":
+        print("--engine llm needs --model, for example: --model gemma3:4b")
+        return 1
+
     selected = [row for row in rows if row["split"] == args.split]
-    records = evaluate(selected, args.engine)
+    records = evaluate(selected, args.engine, predictor=lambda text, engine: predict(text, engine, judge))
     metrics = compute_metrics(records)
 
     if args.split == "test":
         print("FINAL RUN ON THE LOCKED TEST SET. Do not change any rule after this.\n")
-    print(format_report(metrics, args.split, args.engine))
+    label = args.engine + (f" + {args.model}" if args.model else "")
+    print(format_report(metrics, args.split, label))
+    if judge is not None:
+        print(f"\nAI judge: {judge.calls} messages, {judge.hits} from the saved cache, {judge.failures} with no usable answer")
     if args.errors:
         print("\n" + format_errors(find_errors(records)))
     if args.out:

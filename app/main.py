@@ -12,17 +12,28 @@ exactly the same code.
 """
 from __future__ import annotations
 
+import threading
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.responses import FileResponse, JSONResponse
 
+from app import llm
 from app.pipeline import analyze as run_analysis
 from app.schemas import AnalyzeRequest, AnalyzeResponse
 
 WEB_DIR = Path(__file__).resolve().parent.parent / "web"
 
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    # Load the AI model in the background so the first real message is not slow.
+    threading.Thread(target=llm.warm_up, daemon=True).start()
+    yield
+
+
 app = FastAPI(
+    lifespan=lifespan,
     title="Thagi Check",
     version="0.1.0",
     description="Scam detector for Nepali, Romanized Nepali and English messages.",
@@ -32,6 +43,12 @@ app = FastAPI(
 @app.get("/health")
 def health() -> dict[str, str]:
     return {"status": "ok"}
+
+
+@app.get("/status")
+def status() -> dict:
+    """Is the local AI judge ready? The web page can use this to show a small notice."""
+    return {"llm": llm.status()}
 
 
 @app.post("/analyze", response_model=AnalyzeResponse)
