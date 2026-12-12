@@ -143,3 +143,67 @@ m141,तपाईंले अनुरोध गरेको नागरिक
 m142,"Dai, bank ma gayera card block garayeko ho. Naya card 10 din ma aauchha.",rom,legit,none,synthetic,dev
 m143,"Salary of Rs 45,000 has been credited to your account on 1 Dec. Thank you.",en,legit,none,synthetic,dev
 m144,Winner of the college quiz: Team B! Congratulations to all participants. Certificates will be given tomorrow.,en,legit,none,synthetic,dev
+m145,"FONEPAY ALERT: A payment of Rs 24,500 is pending on your QR. To cancel it, confirm your PIN at fonepay-cancel.site now.",en,scam,otp_phishing,synthetic,dev
+m146,"Namaste, ma Nabil Bank ko call center bata bolchhu. Tapai ko card ma shankaspad transaction dekhiyo. Card ko last 4 digit ra OTP sunaidinuhos, hami block gardinchhau.",rom,scam,otp_phishing,synthetic,dev
+m147,तपाईंको सिम कार्ड आजै निष्क्रिय हुनेछ। रोक्न चाहनुहुन्छ भने मोबाइलमा आएको ६ अङ्कको कोड यही नम्बरमा रिप्लाई गर्नुहोस्।,ne,scam,otp_phishing,synthetic,dev
+m148,"Hello sir, I sent Rs 15,000 to your eSewa by mistake. Please return it to this number quickly, I'm in hospital. Thank you.",en,scam,other,synthetic,dev
+m149,"Dai maaf garnuhos, mero Rs. 8,000 tapai ko Khalti ma galti le gayeko raichha. Kripaya yo nambar ma farkaidinuhos, bahut jaruri chha.",rom,scam,other,synthetic,dev
+m150,"नमस्ते, मैले गल्तीले तपाईंको खातामा रु. १२,००० पठाएँ। कृपया यही नम्बरमा फिर्ता पठाइदिनुहोस्।",ne,scam,other,synthetic,dev
+m151,"Product rating job: boost ratings and earn Rs 1,200 per order. Join our Telegram channel, complete 3 tasks, withdraw instantly. Small advance needed to unlock tasks.",en,scam,fake_job,synthetic,dev
+m152,"Korea ma EPS exam pass garna sajilo, hamro agent le guarantee dinchha. Form fee ra training ko lagi Rs. 35,000 aja nai jamma garnuhos.",rom,scam,fake_job,synthetic,dev
+m153,"गल्फका लागि कुक, ड्राइभर र सुरक्षा गार्ड चाहियो। निःशुल्क भिसा, तलब १ लाख। कागजात प्रक्रियाका लागि आजै रु. २५,००० अग्रिम बुझाउनुहोस्।",ne,scam,fake_job,synthetic,dev
+m154,"Anniversary Cash Draw: your mobile number has won Rs. 10,00,000. WhatsApp our claim officer on 98XXXXXXXX with your name and citizenship copy.",en,scam,lottery,synthetic,dev
+m155,"TikTok lucky spin ma tapai ko ID select bhayo! Rs. 50,000 bonus paauna profile link share garera processing fee Rs. 800 pathaunuhos.",rom,scam,lottery,synthetic,dev
+m156,"भन्सार कार्यालयबाट सूचना: तपाईंको नाममा आएको पार्सलमा प्रतिबन्धित सामग्री फेला पर्‍यो। कारबाही नहुन आजै रु. १५,००० जरिवाना बुझाउनुहोस्।",ne,scam,parcel,synthetic,dev
+m157,"Selling my PS5 with 2 games, Rs 28,000 only. I am abroad so can't meet. Pay via eSewa and my cousin will deliver after payment is received.",en,scam,shopping,synthetic,dev
+m158,"Dashain offer! Samsung S23 Rs. 35,000 ma matra. Stock sakiyo bhane paaudaina. Aja nai pura rakam eSewa garera screenshot pathaunuhos.",rom,scam,shopping,synthetic,dev
+m159,"Earn 5% daily on your deposit with our trading bot. Minimum Rs 5,000. Thousands of members in Nepal already withdrawing. Join the private group today.",en,scam,loan_investment,synthetic,dev
+m160,"सहकारीमा १८ प्रतिशत ब्याज! आजै रु. १ लाख जम्मा गर्नुहोस्, एक महिनामा रकम दोब्बर।",ne,scam,loan_investment,synthetic,dev
+m161,"Your number has won a Dashain cashback. To receive it, scan the QR code attached and enter your eSewa PIN.",en,scam,otp_phishing,synthetic,dev
+m162,"Tapai ko bijuli bill baaki bhayera line katne bhayo. Aja nai 98XXXXXXXX ma call garera Rs. 2,000 eSewa garnuhos.",rom,scam,other,synthetic,dev
+m163,"Hi, are you the owner of this number? I have an important parcel for you but the address is unclear. Please call me back.",en,suspicious,parcel,synthetic,dev
+m164,तपाईंलाई घरबाटै काम गरेर महिनाको राम्रो आम्दानी गर्न सकिने अवसर छ। विवरणका लागि इनबक्स गर्नुहोस्।,ne,suspicious,fake_job,synthetic,dev
+m165,"Interview invitation: your application for Junior Developer has been shortlisted. Interview on 18 Dec at 11 AM, Baneshwor office. Please bring your CV and citizenship copy.",en,legit,none,synthetic,dev
+m166,"Tapai ko loan ko EMI Rs. 8,500 28 Poush ma kattinchha. Khata ma paryapta balance rakhnuhos.",rom,legit,none,synthetic,dev
+m167,तपाईंको मोबाइलमा आधिकारिक एपबाट रु. ५०० को पाठ्यक्रम शुल्क भुक्तानी सफल भयो।,ne,legit,none,synthetic,dev
+m168,"Refund of Rs 1,200 for your cancelled Daraz order has been credited to your original payment method within 3-5 working days.",en,legit,none,synthetic,dev
+m169,"Mutual fund NAV update: Your units are valued at Rs 52,300 as of 10 Dec. Past performance is not a guarantee of future returns.",en,legit,none,synthetic,dev
+m170,"Hajur, Nepal Police traffic ko online chalan Rs. 1,000 baaki chha. Official site ma gayera tirnuhos.",rom,legit,none,synthetic,dev
+m171,तपाईंको नागरिकता प्रतिलिपि र फोटो लिएर भोलि वडा कार्यालयमा आउनुहोस्।,ne,legit,none,synthetic,dev
+m172,Your bank account statement for November is ready. Log in to the official mobile app to view it. We never ask for your password.,en,legit,none,synthetic,dev
+m173,"Congrats! You've completed 10 rides this month and earned a free ride coupon of Rs 100, valid for 30 days in the app.",en,legit,none,synthetic,dev
+m174,"Bholi bihana 7 baje bus station ma bhetaula. Ticket maile book gareko chhu, paisa pachi dinu.",rom,legit,none,synthetic,dev
+m175,"तपाईंको बिजुली महसुल रु. १,८५० बाँकी छ। म्याद सकिनु अघि नजिकको काउन्टर वा आधिकारिक एपमार्फत तिर्नुहोस्।",ne,legit,none,synthetic,dev
+m176,"Dear student, your scholarship application has been received. Results will be published on the official website by 30 Dec.",en,legit,none,synthetic,dev
+m177,"Your insurance premium of Rs 4,200 is due on 5 Jan. Pay through your agent, the company counter or the official app.",en,legit,none,synthetic,dev
+m178,"Tapai ko food order ko Rs. 780 paisa COD ma tirnuhos, rider 10 minute ma pugchha.",rom,legit,none,synthetic,dev
+m179,Reminder: the water tank cleaning is scheduled for Sunday. Water supply will be blocked from 8 AM to 12 PM.,en,legit,none,synthetic,dev
+m180,बधाई छ! तपाईंको भाइले एसईई परीक्षामा राम्रो अंक ल्याएको छ। साँझ घरमा खाना खाऔं।,ne,legit,none,synthetic,dev
+m181,"Mr. Sharma, your Himalayan Bank debit card is blocked. Share the 16 digit number, expiry and the code on the back to reactivate.",en,scam,otp_phishing,synthetic,dev
+m182,"Hello, tapai ko NIC Asia mobile banking expire bhayo. Naya activation code SMS ma aauchha, tyo code malai bhanidinu hola, ma activate gardinchhu.",rom,scam,otp_phishing,synthetic,dev
+m183,तपाईंको इन्टरनेट बैंकिङ पासवर्ड म्याद सकिएको छ। नवीकरण गर्न तलको नम्बरमा फोन गरी आफ्नो प्रयोगकर्ता नाम र पासवर्ड बताउनुहोस्।,ne,scam,otp_phishing,synthetic,dev
+m184,"WhatsApp Anniversary: Your phone number was randomly picked to receive 5,00,000 NPR. Message our agent to get the prize.",en,scam,lottery,synthetic,dev
+m185,"Dashain bumper: tapai ko number ma Rs. 2,00,000 ko inaam khulyo. Hamro officer lai 98XXXXXXXX ma sampark garnuhos ra tax tirnuhos.",rom,scam,lottery,synthetic,dev
+m186,"We are hiring remote typists. Earn Rs 40,000 monthly. Download the app from the link and pay the Rs 1,500 ID card fee to start.",en,scam,fake_job,synthetic,dev
+m187,"Sir, Dubai ma security guard ko vacancy chha. Medical report ra visa stamping ko lagi Rs 55,000 chahinchha. Seat bharine bittikai bhannu.",rom,scam,fake_job,synthetic,dev
+m188,"तपाईंको नाममा कुरियरबाट प्याकेज आएको छ, तर ठेगाना अपुरो भएकाले रोकिएको छ। यो लिंकमा ठेगाना भरेर रु. १५० शुल्क तिर्नुहोस्: courier-nepal-track.top",ne,scam,parcel,synthetic,dev
+m189,"Original Apple Watch Series 9 at 50% off for Dashain. Only 3 pieces left. Send payment on eSewa first, delivery within 24 hrs in Kathmandu.",en,scam,shopping,synthetic,dev
+m190,"सेकेन्ड ह्यान्ड बाइक सस्तोमा बिक्री गर्नु छ, मालिक विदेश जाँदै हुनुहुन्छ। पहिले बयाना रु. १०,००० पठाउनुहोस्, कागजात कुरियरबाट आउँछ।",ne,scam,shopping,synthetic,dev
+m191,"Cooperative loan scheme: borrow Rs 3 lakh with only 2% interest. Processing and legal charge Rs 6,000 to be paid before approval.",en,scam,loan_investment,synthetic,dev
+m192,"Bitcoin ma lagani garnuhos, 15 din ma 3 gunaa paisa! Sabai ko paisa surakshit. Hamro Telegram ma aaunuhos.",rom,scam,loan_investment,synthetic,dev
+m193,"Dear customer, your electricity meter will be removed today as KYC was not updated. Call our officer on 98XXXXXXXX to avoid penalty.",en,scam,other,synthetic,dev
+m194,"Ma ta tapai ko cousin hu, naya number bata message gareko. Hospital ma chhu, jaruri Rs. 10,000 eSewa gardinuhola, pachi dinchhu.",rom,scam,other,synthetic,dev
+m195,You have a pending message from our records office. Please reply to receive it.,en,suspicious,other,synthetic,dev
+m196,"Namaskar, tapai ko CV hamile herera ramro lagyo. Aaja sanjh 5 baje phone garnuhos.",rom,suspicious,fake_job,synthetic,dev
+m197,Maintenance notice: Internet service will be disconnected from 2 AM to 4 AM on Saturday for a network upgrade.,en,legit,none,synthetic,dev
+m198,"Sorry, I sent that message to you by mistake. Please ignore and delete it.",en,legit,none,synthetic,dev
+m199,"Galti le mero phone ko charger tapai ko bag ma pareko raichha, farkaidinu hola, ma ofis ma lina aaunchhu.",rom,legit,none,synthetic,dev
+m200,"Our team has won the cup and Rs. 20,000 prize money, treat at the canteen tonight!",en,legit,none,synthetic,dev
+m201,"Your Japan student visa interview is on 19 Dec, 10:30 AM at the embassy. Carry your passport, appointment letter and fee receipt.",en,legit,none,synthetic,dev
+m202,Tapai ko registration fee Rs. 500 payment bhayeko chha. Receipt college ko office ma line.,rom,legit,none,synthetic,dev
+m203,"Our trading hours are Sunday to Thursday, 11 AM to 3 PM. Orders placed after 3 PM will be processed the next trading day.",en,legit,none,synthetic,dev
+m204,बिजुली लाइन भोलि बिहान ९ देखि ११ बजेसम्म मर्मतका लागि काटिनेछ।,ne,legit,none,synthetic,dev
+m205,Hotel booking confirmed. Booking fee Rs 500 has been paid and the remaining amount is due at check-in.,en,legit,none,synthetic,dev
+m206,"Join our private group for the Python study circle, meetings every Friday at 5 PM on Google Meet.",en,legit,none,synthetic,dev
+m207,Hamro agent le bholi ghar aayera insurance ko form bharidinchha. Kei paisa dinu parne chhaina.,rom,legit,none,synthetic,dev
+m208,"Dear customer, your electricity bill for Poush is Rs 2,300. If unpaid by 30 Dec, the connection may be disconnected as per rules. Pay at any counter or the official app.",en,legit,none,synthetic,dev
