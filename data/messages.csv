@@ -59,3 +59,63 @@ m057,"Tapai ko bank khata ma Rs. 12,000 jamma bhayo (salary). Balance: Rs. 31,45
 m058,Hi! Your friend invited you to join the study group on WhatsApp. Link: https://chat.whatsapp.com/ABCdef123 Only join if you know them.,en,legit,none,synthetic,dev
 m059,तपाईंको नागरिकता प्रमाणपत्र तयार भएको छ। कार्यालय समय बिहान १०:०० देखि ४:०० बजेसम्म आएर बुझ्न सक्नुहुन्छ।,ne,legit,none,synthetic,dev
 m060,"Dai, aaja college ma class cancel bhayo. Sir ko tabiyat ramro chhaina. Bholi normal class.",rom,legit,none,synthetic,test
+m061,Khalti: Your wallet has been limited because of failed verification. Restore access within 12 hours at https://khalti-secure-login.site and confirm with the code we text you.,en,scam,otp_phishing,synthetic,dev
+m062,"Hajur, tapai ko Fonepay QR ma problem aayeko cha. Aja nai verify garna https://fonepay-verify.xyz ma jaanuhos ra password halnuhos natra account lock hunchha.",rom,scam,otp_phishing,synthetic,dev
+m063,"प्रिय ग्राहक, तपाईंको मोबाइल बैंकिङ बन्द हुँदैछ। सुचारु गर्न यो लिंकमा लगइन गरी OTP हाल्नुहोस्: http://mobile-banking-np.top/login",ne,scam,otp_phishing,synthetic,dev
+m064,NTC notice: your SIM registration is incomplete and the number will be blocked tonight. Call 98XXXXXXXX now and read out the verification code you receive.,en,scam,otp_phishing,synthetic,test
+m065,"Namaskar, ma eSewa customer care bata. Tapai ko khata ma Rs. 15,000 galat tarika le gayeko cha. Phone ma aayeko 6 digit code bhannuhos, paisa farkaidinchhu.",rom,scam,otp_phishing,synthetic,test
+m066,"तपाईंको कार्डबाट रु. ४९,९९९ कारोबार भएको छ। यदि तपाईंले गर्नुभएको होइन भने तुरुन्त यो नम्बरमा फोन गरी कार्डको पिन र सीभीभी बताउनुहोस्।",ne,scam,otp_phishing,synthetic,dev
+m067,Your bank account is on hold. Re-verify your details at http://203.0.113.45/mbanking/verify within 1 hour or the account will be closed.,en,scam,otp_phishing,synthetic,dev
+m068,"Part-time job: rate hotels on Google Maps, earn Rs. 500 per task. First deposit Rs. 2,000 to activate your task account, withdrawable with commission. Contact on Telegram.",en,scam,fake_job,synthetic,dev
+m069,"Japan ma kaam garne mauka! Language class ra visa processing ko lagi Rs. 1,50,000 agent lai pathaunuhos. Job guarantee, salary 2 lakh mahina.",rom,scam,fake_job,synthetic,dev
+m070,"मलेसियाको फ्याक्ट्रीमा तुरुन्त कामदार चाहियो। तलब रु. ९०,०००। मेडिकल र भिसा खर्चका लागि आजै रु. ६०,००० जम्मा गर्नुहोस्, सिट सीमित छ।",ne,scam,fake_job,synthetic,test
+m071,"Congratulations, your CV was shortlisted by a global company. Download the offer letter at http://jobs-offer-letter.click and pay Rs. 7,500 for verification to confirm your joining.",en,scam,fake_job,synthetic,test
+m072,"YouTube video like garera ghar baata din ko Rs. 2,000 kamaaunuhos. Pahile Rs. 500 deposit garera task unlock garnuhos. WhatsApp: 98XXXXXXXX.",rom,scam,fake_job,synthetic,dev
+m073,"Dear user, your number won the Mega Raffle: Rs. 25 lakh! Send your name, citizenship number and Rs. 2,000 tax to claim. Offer ends tonight.",en,scam,lottery,synthetic,dev
+m074,"Badhai chha! Tapai le Samsung phone jiteko hunuhunchha. Prize paauna ko lagi courier charge Rs. 2,500 eSewa ma pathaunuhos: 98XXXXXXXX.",rom,scam,lottery,synthetic,test
+m075,"शुभकामना! तपाईंको सिम नम्बर दशैं बम्पर ड्रमा छानिएको छ, पुरस्कार रु. ५ लाख। दावी गर्न रु. १,५०० प्रशासनिक शुल्क पठाउनुहोस्।",ne,scam,lottery,synthetic,dev
+m076,Courier notice: your package is held at the depot. Confirm delivery and pay Rs. 200 handling at http://parcel-track-np.top/confirm.,en,scam,parcel,synthetic,dev
+m077,"Tapai ko nam ma foreign bata gift box aayeko cha. Airport ma atkieko, release garna Rs. 12,000 tax pathaunuhos natra return hunchha.",rom,scam,parcel,synthetic,dev
+m078,तपाईंको पार्सल ठेगाना मिलेन भनेर फिर्ता हुँदैछ। पुनः डेलिभरीका लागि यो लिंकमा रु. १२० तिर्नुहोस्: http://redelivery-np.xyz,ne,scam,parcel,synthetic,dev
+m079,"Customs notice: a parcel addressed to you contains restricted items. Pay a Rs. 9,000 fine immediately to avoid a police case. Call the officer at 98XXXXXXXX.",en,scam,parcel,synthetic,test
+m080,Daraz bata tapai ko refund aaucha. Refund line ko lagi https://daraz-refund-center.shop ma card ko details halnuhos.,rom,scam,parcel,synthetic,test
+m081,"Used MacBook Air for Rs. 30,000 only, urgent sale as I'm leaving the country. Send half payment first, I will ship by courier.",en,scam,shopping,synthetic,dev
+m082,"Instagram page ma branded jacket 70% off! Pahile pura paisa eSewa garnuhos, tespachi courier garchhu. Cash on delivery chhaina.",rom,scam,shopping,synthetic,dev
+m083,"आइफोन १४ प्रो म्याक्स केवल रु. ४५,००० मा! पूरै पैसा अग्रिम पठाउनुहोस्, भोलि घरमै डेलिभरी। कल नगर्नुहोस्, म्यासेज मात्र।",ne,scam,shopping,synthetic,dev
+m084,Flash sale! 90% discount on all electronics today only at https://daraz-megasale.top. Pay by QR to get your order confirmed.,en,scam,shopping,synthetic,test
+m085,"Hamrobazar ma scooter bechna rakheko, Rs. 1,20,000 matra. Mero bhai army ma chha, ma tyo ma pardina. Advance pathaunuhos, scooter courier garchhu.",rom,scam,shopping,synthetic,test
+m086,"Pre-approved personal loan Rs. 2,00,000 at 0% interest! No documents needed. Pay Rs. 4,000 processing fee first. Apply: quick-loan-np.top",en,scam,loan_investment,synthetic,dev
+m087,"Share market ma guaranteed 30% profit har mahina! Hamro VIP group join garnuhos, Rs. 10,000 minimum deposit. Risk free.",rom,scam,loan_investment,synthetic,dev
+m088,"क्रिप्टो लगानी गरेर एक हप्तामै दोब्बर पैसा कमाउनुहोस्। कम्तीमा रु. १५,००० लगानी गर्नुहोस्, नाफाको ग्यारेन्टी। आजै सम्पर्क गर्नुहोस्।",ne,scam,loan_investment,synthetic,dev
+m089,"Your loan has been approved. Before disbursement, transfer Rs. 5,500 as insurance and stamp duty. The amount will be credited in 10 minutes after payment.",en,scam,loan_investment,synthetic,test
+m090,"Online earning app download garnuhos: http://cashgrow-app.top/app-release.apk . Pahilo deposit ma 100% bonus, din ma Rs. 5,000 samma kamaaunuhos.",rom,scam,loan_investment,synthetic,test
+m091,"Hi dad, I lost my phone, this is my new number. I'm in trouble and need Rs. 20,000 urgently via eSewa. Please don't call, will explain later.",en,scam,other,synthetic,dev
+m092,"नक्कली प्रहरी सन्देश: तपाईंको नाममा अनलाइन ठगीको उजुरी परेको छ। गिरफ्तारी रोक्न आजै रु. २५,००० पठाउनुहोस्।",ne,scam,other,synthetic,test
+m093,"Tax office: you are eligible for a refund of Rs. 18,400. Submit your bank card details at http://ird-refund-claim.xyz to receive it.",en,scam,other,synthetic,dev
+m094,Congratulations! You may be eligible for a special reward. Reply with your name and number to know more.,en,suspicious,lottery,synthetic,dev
+m095,Tapai ko khata ko KYC update garnu parne bhayeko cha. Link: bit.ly/kyc-np-2026 ma jaanuhos.,rom,suspicious,otp_phishing,synthetic,dev
+m096,तपाईंलाई विदेशमा रोजगारीको अवसर छ। इच्छुक भए यो नम्बरमा सम्पर्क गर्नुहोस्: ९८XXXXXXXX।,ne,suspicious,fake_job,synthetic,dev
+m097,"Hello, I am from a courier company. Your parcel is waiting. Please share your current address and a good time to call.",en,suspicious,parcel,synthetic,test
+m098,"eSewa: Rs. 1,000 has been sent to XXXXXXXX successfully. Txn ID XXXXXX. Never share your OTP or PIN with anyone.",en,legit,none,synthetic,dev
+m099,Khalti: tapai ko Rs. 300 mobile topup safal bhayo. Dhanyabad.,rom,legit,none,synthetic,dev
+m100,"तपाईंको बैंक खाताबाट रु. २,००० निकासी भयो। बाँकी रकम रु. ८,५००। कुनै शंका भए बैंकको आधिकारिक हेल्पलाइनमा सम्पर्क गर्नुहोस्।",ne,legit,none,synthetic,dev
+m101,Your 3 GB data pack expires tomorrow. Renew it from the official app or dial *XXX#.,en,legit,none,synthetic,dev
+m102,Your Daraz order #XXXXXX has shipped and will arrive in 2-3 days. Track it in the Daraz app or at https://www.daraz.com.np/,en,legit,none,synthetic,dev
+m103,"Tapai ko eSewa bata bill payment safal bhayo: bijuli, Rs. 1,240. Receipt: https://esewa.com.np",rom,legit,none,synthetic,test
+m104,तपाईंको डाटा प्याक सकिन लागेको छ। नयाँ प्याक लिन आधिकारिक एप खोल्नुहोस्।,ne,legit,none,synthetic,dev
+m105,Dashain offer! Get double data on your next recharge of Rs. 200 or more. Offer valid till 31 Dec. Terms apply.,en,legit,none,synthetic,dev
+m106,"Hajur, college ko fee Rs. 15,000 tirne antim miti 28 Poush ho. Account office ko counter ma tirnuhos.",rom,legit,none,synthetic,dev
+m107,"Hi, this is the library. The book you reserved is ready for pickup until Friday.",en,legit,none,synthetic,test
+m108,"Your food order is on the way. Rider: Hari, 98XXXXXXXX. Please share the delivery code 4417 with the rider when you receive the food.",en,legit,none,synthetic,dev
+m109,"Dai, rider ko number 98XXXXXXXX ho. Tapai ko parcel gate ma pugyo, delivery code 5521 rider lai dinuhos.",rom,legit,none,synthetic,dev
+m110,तपाईंको बचत खातामा चौथो त्रैमासिकको ब्याज रु. ४२० जम्मा भयो। धन्यवाद।,ne,legit,none,synthetic,test
+m111,"Khalti: 913504 is your verification code. It expires in 5 minutes. Never share it with anyone, even Khalti staff.",en,legit,none,synthetic,dev
+m112,Bank ko suchana: tapai ko debit card 2 hapta ma expire hunchha. Naya card ko lagi najik ko branch ma sampark garnuhos.,rom,legit,none,synthetic,dev
+m113,"Reminder from Khalti: we never ask for your PIN or OTP by call, SMS or link. Official site: https://khalti.com",en,legit,none,synthetic,test
+m114,भोलि बिहान ८ बजेदेखि ११ बजेसम्म तपाईंको टोलमा खानेपानी आउने छैन। असुविधाका लागि क्षमा चाहन्छौं।,ne,legit,none,synthetic,dev
+m115,"Bus booking confirmed: Kathmandu to Pokhara, 14 Dec, 7:00 AM, seat B4. Be at the counter 30 minutes early.",en,legit,none,synthetic,dev
+m116,"Dai, pharmacy ma tapai ko dawai aayo. Bholi sanjh samma line garnuhos.",rom,legit,none,synthetic,test
+m117,College notice: the semester routine is uploaded. See it here: bit.ly/college-routine-5,en,legit,none,synthetic,dev
+m118,तपाईंको अनलाइन परीक्षाको नतिजा प्रकाशित भएको छ। आधिकारिक वेबसाइटमा हेर्नुहोस्।,ne,legit,none,synthetic,dev
+m119,"Hi! Your OTP for logging in is 628104. Do not share it with anyone. If you did not request this, ignore this message.",en,legit,none,synthetic,test
+m120,Hijo ko meeting ko minutes pathaidiyeko chhu. Kehi sudhar garnu parne bhaye bhannuhola.,rom,legit,none,synthetic,dev
