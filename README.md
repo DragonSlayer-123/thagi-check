@@ -5,7 +5,7 @@ Paste a message, get a verdict, a risk score, the likely scam type and plain-lan
 
 > Status: work in progress. Built solo for **GenHacks 2026** (AI, Agentic Systems, Cybersecurity and Dev Tools track). Started December 2026.
 >
-> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, `/analyze` API, and a labeled test dataset (`data/messages.csv`, synthetic). The rule engine and the local LLM judge are next, so message text is not analysed yet.
+> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, rule engine v1, `/analyze` API, an accuracy script (`eval/run_eval.py`) and a labeled dataset (`data/messages.csv`, synthetic). The local LLM judge and proper score fusion are next.
 
 ## Planned approach
 - Pattern rules for common Nepal scam types (fake jobs, prize/lottery, OTP phishing, parcel scams)
@@ -19,6 +19,7 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload     # then open http://127.0.0.1:8000
 pytest                            # run the tests
 python eval/check_data.py         # check the dataset
+python eval/run_eval.py --errors  # accuracy on the dev set, with every mistake listed
 ```
 
 ## Tools and AI disclosure
