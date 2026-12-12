@@ -4,6 +4,12 @@ Updated as the project grows. Every library, model and AI tool goes here.
 
 | Tool | What I used it for |
 |---|---|
-| Claude (Anthropic) | Project planning, the project guide, advice and code help. I review and understand all code I submit. |
+| Claude (Anthropic) | Project planning, the project guide, advice and code help (including the first draft of `app/urlcheck.py` and its tests). Claude also drafted the synthetic example messages in `data/messages.csv` from public scam descriptions; no real private messages are used. I review and understand all code and data I submit. |
 | Git and GitHub | Version control and hosting |
 | VS Code | Editor |
+| Python 3 | Language for the backend. Standard-library modules used so far: `re`, `unicodedata`, `csv`, `ipaddress`, `urllib.parse`, `dataclasses` |
+| FastAPI | Web API (`/analyze`, `/health`) |
+| Uvicorn | Server that runs the FastAPI app |
+| Pydantic | Request and response validation (installed with FastAPI) |
+| pytest | Automated tests |
+| HTTPX | Test client for the API tests |
