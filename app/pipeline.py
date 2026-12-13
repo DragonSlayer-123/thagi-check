@@ -3,11 +3,9 @@
 Having one place that turns text into a result means the accuracy numbers we
 report are the numbers the real app gives.
 
-Status: rules, the link checker and the local AI judge (app/llm.py)
-all run. Real score fusion is not written yet. Until then the message score is
-simply the riskiest engine that ran, which means the AI judge can raise a
-verdict but can never lower one. Keep that property when fusion is written:
-a scam message can try to talk the model into answering "not a scam".
+The rules, the link checker and the local AI judge (app/llm.py) each give a
+score, and app/scoring.fuse combines them. The AI judge can raise a verdict but
+can never lower one, and cannot reach "likely_scam" on its own.
 """
 from __future__ import annotations
 
@@ -17,10 +15,12 @@ from app import llm
 from app.normalize import normalize
 from app.rules import analyze_rules
 from app.schemas import AnalyzeResponse, Engines, UrlFinding
-from app.scoring import SUSPICIOUS_THRESHOLD, advice_for, verdict_for
+from app.scoring import SUSPICIOUS_THRESHOLD, advice_for, fuse, verdict_for
 from app.urlcheck import check_urls, url_engine_score
 
 MAX_REASONS = 6
+AI_ONLY_NOTE = ("The pattern rules and link checker found nothing, so this rests on the AI model alone. "
+                "Its reasons can be wrong.")
 
 Judge = Callable[[str], Optional[llm.LlmResult]]
 _USE_DEFAULT_JUDGE: Judge = llm.judge  # reads THAGI_LLM / THAGI_LLM_MODEL / OLLAMA_HOST each call
@@ -39,9 +39,7 @@ def analyze(text: str, judge: Optional[Judge] = _USE_DEFAULT_JUDGE) -> AnalyzeRe
         llm=ai.score if ai is not None else None,
     )
 
-    # Interim fusion: the riskiest engine that ran.
-    ran = [value for value in (engines.rules, engines.url, engines.llm) if value is not None]
-    score = max(ran) if ran else 0.0
+    score = fuse(engines.rules, engines.url, engines.llm)
     verdict = verdict_for(score)
 
     reasons = list(rules.reasons)
@@ -49,6 +47,8 @@ def analyze(text: str, judge: Optional[Judge] = _USE_DEFAULT_JUDGE) -> AnalyzeRe
         if finding.score >= SUSPICIOUS_THRESHOLD:
             reasons.extend(finding.reasons)
     if ai is not None and ai.score >= SUSPICIOUS_THRESHOLD:
+        if not engines.rules and not engines.url:
+            reasons.append(AI_ONLY_NOTE)
         reasons.extend(f"AI note: {reason}" for reason in ai.reasons)
 
     if ai is not None:
