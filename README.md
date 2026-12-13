@@ -5,7 +5,7 @@ Paste a message, get a verdict, a risk score, the likely scam type and plain-lan
 
 > Status: work in progress. Built solo for **GenHacks 2026** (AI, Agentic Systems, Cybersecurity and Dev Tools track).
 >
-> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, rule engine v1, `/analyze` API, an accuracy script (`eval/run_eval.py`) and a labeled dataset (`data/messages.csv`, synthetic). The local AI judge (Ollama) is built; choosing the best model and proper score fusion are next.
+> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, rule engine v1, `/analyze` API, an accuracy script (`eval/run_eval.py`) and a labeled dataset (`data/messages.csv`, synthetic). The local AI judge (Ollama, Llama 3.1 8B) is built; proper score fusion is next.
 
 ## Planned approach
 - Pattern rules for common Nepal scam types (fake jobs, prize/lottery, OTP phishing, parcel scams)
@@ -42,19 +42,23 @@ Open http://127.0.0.1:8000, paste a message and press **Check**. The API page is
 python -m pytest                  # run the tests
 python eval/check_data.py         # check the dataset
 python eval/run_eval.py --errors  # accuracy on the dev set, with every mistake listed
-python eval/run_eval.py --model gemma3:4b   # same, with the local AI judge
+python eval/run_eval.py --model llama3.1:8b   # same, with the local AI judge
 ```
 
 ## Local AI judge (optional but recommended)
 The AI judge reads each message with a small language model that runs **on your own computer** through [Ollama](https://ollama.com). Messages are never sent to an outside AI service, and the code refuses any non-local Ollama address. Without Ollama the app still works with the rules and the link checker, and says so in the result.
 ```
-ollama pull gemma3:4b                         # about 3.3 GB
+ollama pull llama3.1:8b                       # about 4.9 GB
 python eval/compare_models.py                 # compare models on the dev set
 python eval/compare_models.py --data data/fresh_messages.csv   # on wording the rules were not fitted to
-$env:THAGI_LLM_MODEL="gemma3:4b"              # PowerShell (Linux/macOS: export THAGI_LLM_MODEL=gemma3:4b)
 python -m uvicorn app.main:app --reload
 ```
 Settings: `THAGI_LLM` (`auto` or `off`), `THAGI_LLM_MODEL`, `OLLAMA_HOST`, `THAGI_LLM_TIMEOUT`. Check `/status` to see whether the judge is ready.
+
+## Model choice
+Gemma 3 4B, Qwen3 8B and Llama 3.1 8B were compared on the development data. Llama 3.1 8B raised the fewest false alarms, so it is the default. To try another, set `THAGI_LLM_MODEL`.
+
+**Built with Llama.** Llama 3.1 is licensed under the Llama 3.1 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
 
 ## Tools and AI disclosure
 See [TOOLS.md](TOOLS.md).
