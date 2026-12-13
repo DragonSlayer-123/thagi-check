@@ -4,7 +4,7 @@ Run it from the project folder with:
 
     uvicorn app.main:app --reload
 
-Then open http://127.0.0.1:8000 for the simple test page, or
+Then open http://127.0.0.1:8000 for the web page, or
 http://127.0.0.1:8000/docs for the automatic API page.
 
 The checking itself lives in app/pipeline.py so the evaluation script uses
@@ -18,6 +18,7 @@ from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 
 from app import llm
 from app.pipeline import analyze as run_analysis
@@ -38,6 +39,10 @@ app = FastAPI(
     version="0.1.0",
     description="Scam detector for Nepali, Romanized Nepali and English messages.",
 )
+
+
+# The page's stylesheet, script, translations and fonts.
+app.mount("/static", StaticFiles(directory=WEB_DIR), name="static")
 
 
 @app.get("/health")

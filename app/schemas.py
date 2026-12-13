@@ -51,6 +51,9 @@ class AnalyzeResponse(BaseModel):
     reasons: list[str] = Field(default_factory=list)
     urls: list[UrlFinding] = Field(default_factory=list)
     advice: list[str] = Field(default_factory=list)
+    # The same reasons and advice in Nepali, in the same order.
+    reasons_ne: list[str] = Field(default_factory=list)
+    advice_ne: list[str] = Field(default_factory=list)
     engines: Engines = Field(default_factory=Engines)
     language: str = "unknown"
     notes: list[str] = Field(default_factory=list)

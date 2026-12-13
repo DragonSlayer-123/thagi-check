@@ -12,6 +12,7 @@ from __future__ import annotations
 from typing import Callable, Optional
 
 from app import llm
+from app.nepali import to_nepali
 from app.normalize import normalize
 from app.rules import analyze_rules
 from app.schemas import AnalyzeResponse, Engines, UrlFinding
@@ -66,13 +67,17 @@ def analyze(text: str, judge: Optional[Judge] = _USE_DEFAULT_JUDGE) -> AnalyzeRe
             scam_type = ai.scam_type
         scam_type = scam_type or "other"
 
+    reasons = reasons[:MAX_REASONS]
+    advice = advice_for(verdict)
     return AnalyzeResponse(
         verdict=verdict,
         score=score,
         scam_type=scam_type,
-        reasons=reasons[:MAX_REASONS],
+        reasons=reasons,
+        reasons_ne=[to_nepali(reason) for reason in reasons],
         urls=[UrlFinding(url=f.url, flags=f.flags) for f in link_findings],
-        advice=advice_for(verdict),
+        advice=advice,
+        advice_ne=[to_nepali(line) for line in advice],
         engines=engines,
         language=cleaned.language,
         notes=[note],
