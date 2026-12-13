@@ -1,0 +1,87 @@
+/* Mukta (SIL Open Font License, see fonts/OFL.txt) covers Nepali and English.
+   It is served from this app, so the page loads nothing from outside. */
+@font-face { font-family: Mukta; font-weight: 400; font-display: swap; src: url(fonts/mukta-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: Mukta; font-weight: 600; font-display: swap; src: url(fonts/mukta-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: Mukta; font-weight: 700; font-display: swap; src: url(fonts/mukta-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: Mukta; font-weight: 400; font-display: swap; src: url(fonts/mukta-devanagari-400-normal.woff2) format("woff2"); unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }
+@font-face { font-family: Mukta; font-weight: 600; font-display: swap; src: url(fonts/mukta-devanagari-600-normal.woff2) format("woff2"); unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }
+@font-face { font-family: Mukta; font-weight: 700; font-display: swap; src: url(fonts/mukta-devanagari-700-normal.woff2) format("woff2"); unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }
+
+:root {
+  --page: #eef1f7;
+  --surface: #ffffff;
+  --ink: #16233b;
+  --muted: #51607a;
+  --line: #c9d1e0;
+  --blue: #0b3d91;
+  --danger: #a90f2b;
+  --warning: #f5b700;
+  --neutral: #44546f;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 1.0625rem/1.6 Mukta, "Nirmala UI", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+.top, main, footer { width: min(100% - 2rem, 40rem); margin-inline: auto; }
+.top { display: flex; justify-content: space-between; align-items: center; padding-block: 1rem; border-bottom: 3px solid var(--blue); }
+.brand { margin: 0; font-size: 1.35rem; font-weight: 700; color: var(--blue); }
+
+h1 { margin: 1.75rem 0 .25rem; font-size: clamp(1.75rem, 6vw, 2.4rem); line-height: 1.2; }
+h2 { margin: 0; font-size: clamp(1.9rem, 8vw, 2.75rem); line-height: 1.2; }
+h3 { margin: 0 0 .5rem; font-size: 1.2rem; }
+.intro { margin: 0 0 1.5rem; color: var(--muted); }
+
+label { display: block; margin-bottom: .35rem; font-weight: 600; }
+
+/* The paste box looks like a received message. */
+.bubble { position: relative; background: var(--surface); border: 2px solid var(--line); border-radius: 1.1rem 1.1rem 1.1rem 0; }
+.bubble::after { content: ""; position: absolute; left: -2px; bottom: -14px; border-top: 14px solid var(--line); border-right: 18px solid transparent; }
+.bubble:focus-within { border-color: var(--blue); }
+.bubble:focus-within::after { border-top-color: var(--blue); }
+textarea { display: block; width: 100%; min-height: 8rem; padding: .85rem 1rem; border: 0; outline: 0; resize: vertical; background: transparent; color: inherit; font: inherit; }
+
+button { font: inherit; cursor: pointer; border-radius: .5rem; }
+button:focus-visible, summary:focus-visible, #result:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.primary { padding: .65rem 1.5rem; border: 0; background: var(--blue); color: #fff; font-weight: 700; }
+.primary:disabled { opacity: .65; cursor: progress; }
+.quiet { padding: .4rem 1rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 600; }
+
+.privacy { margin: .75rem 0 0; color: var(--muted); font-size: .95rem; }
+.error { margin: .75rem 0 0; color: var(--danger); font-weight: 600; }
+.notice { padding: .6rem .9rem; border-left: 5px solid var(--warning); background: var(--surface); }
+
+.examples { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 1.25rem; color: var(--muted); }
+.chip { padding: .2rem .8rem; border: 1px solid var(--line); border-radius: 2rem; background: transparent; color: var(--blue); font-weight: 600; }
+.chip:hover, .quiet:hover { border-color: var(--blue); }
+
+#result { margin-top: 2rem; scroll-margin-top: 1rem; }
+
+/* The verdict is the one loud thing on the page. No green: nothing is ever called safe. */
+.verdict { padding: 1.5rem; border-radius: .75rem; background: var(--neutral); color: #fff; }
+.verdict[data-verdict="likely_scam"] { background: var(--danger); }
+.verdict[data-verdict="suspicious"] { background: var(--warning); color: var(--ink); }
+.verdict p { margin: .35rem 0 0; font-weight: 600; }
+.meter { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin-top: 1rem; }
+.meter span { height: .6rem; background: currentColor; opacity: .25; }
+.meter span.on { opacity: 1; }
+
+.block { margin-top: 1rem; padding: 1rem 1.25rem; border-radius: .75rem; background: var(--surface); }
+ul { margin: 0; padding-left: 1.2rem; }
+li + li { margin-top: .5rem; }
+li, code { overflow-wrap: anywhere; }
+#links { padding: 0; list-style: none; }
+#links code { display: block; font-size: .95rem; }
+#links span { color: var(--muted); }
+summary { cursor: pointer; font-weight: 600; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: .25rem 1rem; margin: .75rem 0 0; }
+dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+footer { padding-block: 2rem; color: var(--muted); font-size: .95rem; }

@@ -3,42 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thagi Check (test page)</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
-    textarea { width: 100%; height: 8rem; font-size: 1rem; padding: .5rem; box-sizing: border-box; }
-    button { font-size: 1rem; padding: .5rem 1rem; margin-top: .5rem; cursor: pointer; }
-    pre { background: #f3f3f3; padding: 1rem; overflow-x: auto; white-space: pre-wrap; }
-    .note { color: #555; font-size: .9rem; }
-  </style>
+  <title>Thagi Check</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-  <h1>Thagi Check</h1>
-  <p class="note">Test page. The full interface is not built yet.</p>
-  <label for="msg">Paste a message or link</label>
-  <textarea id="msg" placeholder="Paste a message in Nepali, Romanized Nepali or English"></textarea>
-  <br>
-  <button id="go">Check</button>
-  <pre id="out">Result will appear here.</pre>
-  <p class="note">Built with Llama</p>
+  <header class="top">
+    <p class="brand" data-i18n="title">Thagi Check</p>
+    <button type="button" id="language" class="quiet">नेपाली</button>
+  </header>
 
-  <script>
-    const out = document.getElementById("out");
-    document.getElementById("go").addEventListener("click", async () => {
-      const text = document.getElementById("msg").value;
-      out.textContent = "Checking...";
-      try {
-        const res = await fetch("/analyze", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ text })
-        });
-        const data = await res.json();
-        out.textContent = JSON.stringify(data, null, 2);
-      } catch (err) {
-        out.textContent = "Could not reach the server: " + err;
-      }
-    });
-  </script>
+  <main>
+    <h1 data-i18n="heading">Got a message you don't trust?</h1>
+    <p class="intro" data-i18n="intro">Paste it here to look for signs of a scam. It works with Nepali, Romanized Nepali and English.</p>
+    <p class="notice" id="model-off" data-i18n="model_off" hidden></p>
+
+    <form id="form" novalidate>
+      <label for="message" data-i18n="label">Message or link</label>
+      <div class="bubble">
+        <textarea id="message" rows="5" maxlength="5000" placeholder="Paste the message here" data-i18n-placeholder="placeholder"></textarea>
+      </div>
+      <div class="actions">
+        <button type="submit" id="check" class="primary" data-i18n="check">Check message</button>
+        <button type="button" id="clear" class="quiet" data-i18n="clear">Clear</button>
+      </div>
+      <p class="error" id="error" role="alert" hidden></p>
+      <p class="privacy" data-i18n="privacy">Messages are not saved or sent to an outside AI service.</p>
+    </form>
+
+    <div class="examples">
+      <span data-i18n="examples">Try an example</span>
+      <button type="button" class="chip" data-example="prize" data-i18n="example_prize">Prize message</button>
+      <button type="button" class="chip" data-example="link" data-i18n="example_link">Bank link</button>
+      <button type="button" class="chip" data-example="code" data-i18n="example_code">Bank code</button>
+    </div>
+
+    <section id="result" aria-live="polite" tabindex="-1" hidden>
+      <div class="verdict" id="verdict">
+        <h2 id="verdict-title"></h2>
+        <p id="verdict-type"></p>
+        <div class="meter" id="meter" aria-hidden="true"></div>
+        <p id="verdict-score"></p>
+      </div>
+      <p class="notice" id="partial" data-i18n="partial" hidden></p>
+
+      <div class="block" id="why-block">
+        <h3 data-i18n="why">Why</h3>
+        <ul id="reasons"></ul>
+      </div>
+      <div class="block">
+        <h3 data-i18n="todo">What to do</h3>
+        <ul id="advice"></ul>
+      </div>
+      <div class="block" id="links-block">
+        <h3 data-i18n="links">Links in this message</h3>
+        <ul id="links"></ul>
+      </div>
+      <details class="block">
+        <summary data-i18n="how">How this was checked</summary>
+        <dl id="engines"></dl>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="guide">This is a guide, not proof. If money or an account is involved, confirm through an official number or app.</p>
+    <p data-i18n="built_with">Built with Llama</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
 </body>
 </html>

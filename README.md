@@ -5,13 +5,20 @@ Paste a message, get a verdict, a risk score, the likely scam type and plain-lan
 
 > Status: work in progress. Built solo for **GenHacks 2026** (AI, Agentic Systems, Cybersecurity and Dev Tools track).
 >
-> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, rule engine v1, `/analyze` API, an accuracy script (`eval/run_eval.py`) and a labeled dataset (`data/messages.csv`, synthetic). The local AI judge (Ollama, Llama 3.1 8B) and score fusion are built; the web interface is next.
+> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, rule engine v1, `/analyze` API, an accuracy script (`eval/run_eval.py`) and a labeled dataset (`data/messages.csv`, synthetic). The local AI judge (Ollama, Llama 3.1 8B) and score fusion are built, and so is the web page in English and Nepali.
 
 ## Planned approach
 - Pattern rules for common Nepal scam types (fake jobs, prize/lottery, OTP phishing, parcel scams)
 - Link checker for look-alike eSewa, Khalti, bank and Daraz domains
 - Local LLM judge (Ollama) so private messages never leave the device
 - Score fusion with an honest "no red flags found" result. The tool never says a message is "safe".
+
+## The web page
+- Paste box, three example messages, and a verdict card with the score, reasons, advice and any links found (shown as text, never clickable).
+- **English and Nepali.** The button at the top right switches at once, without checking again. The AI judge's own notes stay in English.
+- Everything, including the font, is served by the app, so the page loads nothing from other sites.
+
+Page text is in `web/i18n.json`. Nepali for the reasons and advice is in `app/nepali.py`.
 
 ## How the score is made
 The rules, the link checker and the AI judge each give a score from 0 to 1.
@@ -47,7 +54,7 @@ pip install -r requirements.txt
 ```
 python -m uvicorn app.main:app --reload
 ```
-Open http://127.0.0.1:8000, paste a message and press **Check**. The API page is at http://127.0.0.1:8000/docs. Press Ctrl+C to stop.
+Open http://127.0.0.1:8000, paste a message and press **Check message** (or Ctrl+Enter). The API page is at http://127.0.0.1:8000/docs. Press Ctrl+C to stop.
 
 **Tests and accuracy**
 ```
