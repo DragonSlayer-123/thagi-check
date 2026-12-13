@@ -1,0 +1,4473 @@
+{
+  "split": "dev",
+  "data": "messages.csv",
+  "messages": 170,
+  "base_scores": {
+    "m001": 0.93,
+    "m002": 0.844,
+    "m004": 0.65,
+    "m005": 0.922,
+    "m007": 0.841,
+    "m008": 0.738,
+    "m010": 0.668,
+    "m011": 0.918,
+    "m013": 0.668,
+    "m014": 0.886,
+    "m016": 0.933,
+    "m017": 0.921,
+    "m019": 0.898,
+    "m020": 0.922,
+    "m022": 0.886,
+    "m023": 0.903,
+    "m025": 0.886,
+    "m026": 0.88,
+    "m028": 0.889,
+    "m029": 0.889,
+    "m031": 0.776,
+    "m032": 0.862,
+    "m033": 0.587,
+    "m034": 0.48,
+    "m036": 0.438,
+    "m037": 0.0,
+    "m038": 0.0,
+    "m040": 0.0,
+    "m041": 0.0,
+    "m043": 0.0,
+    "m044": 0.0,
+    "m046": 0.0,
+    "m047": 0.0,
+    "m049": 0.0,
+    "m050": 0.0,
+    "m052": 0.0,
+    "m053": 0.0,
+    "m055": 0.0,
+    "m056": 0.0,
+    "m058": 0.0,
+    "m059": 0.0,
+    "m061": 0.922,
+    "m062": 0.922,
+    "m063": 0.755,
+    "m066": 0.703,
+    "m067": 0.748,
+    "m068": 0.688,
+    "m069": 0.61,
+    "m072": 0.48,
+    "m073": 0.751,
+    "m075": 0.921,
+    "m076": 0.61,
+    "m077": 0.73,
+    "m078": 0.649,
+    "m081": 0.649,
+    "m082": 0.587,
+    "m083": 0.814,
+    "m086": 0.895,
+    "m087": 0.45,
+    "m088": 0.818,
+    "m091": 0.643,
+    "m093": 0.816,
+    "m094": 0.663,
+    "m095": 0.48,
+    "m096": 0.512,
+    "m098": 0.0,
+    "m099": 0.0,
+    "m100": 0.0,
+    "m101": 0.0,
+    "m102": 0.0,
+    "m104": 0.0,
+    "m105": 0.15,
+    "m106": 0.0,
+    "m108": 0.0,
+    "m109": 0.0,
+    "m111": 0.0,
+    "m112": 0.0,
+    "m114": 0.0,
+    "m115": 0.0,
+    "m117": 0.35,
+    "m118": 0.0,
+    "m120": 0.0,
+    "m121": 0.8,
+    "m122": 0.65,
+    "m123": 0.708,
+    "m124": 0.816,
+    "m125": 0.825,
+    "m126": 0.81,
+    "m127": 0.851,
+    "m128": 0.5,
+    "m129": 0.811,
+    "m130": 0.45,
+    "m131": 0.558,
+    "m132": 0.65,
+    "m133": 0.0,
+    "m134": 0.0,
+    "m135": 0.0,
+    "m136": 0.0,
+    "m137": 0.0,
+    "m138": 0.0,
+    "m139": 0.15,
+    "m140": 0.0,
+    "m141": 0.0,
+    "m142": 0.0,
+    "m143": 0.0,
+    "m144": 0.0,
+    "m145": 0.88,
+    "m146": 0.803,
+    "m147": 0.792,
+    "m148": 0.55,
+    "m149": 0.55,
+    "m150": 0.55,
+    "m151": 0.839,
+    "m152": 0.785,
+    "m153": 0.918,
+    "m154": 0.64,
+    "m155": 0.921,
+    "m156": 0.912,
+    "m157": 0.475,
+    "m158": 0.649,
+    "m159": 0.45,
+    "m160": 0.532,
+    "m161": 0.843,
+    "m162": 0.668,
+    "m163": 0.512,
+    "m164": 0.512,
+    "m165": 0.35,
+    "m166": 0.0,
+    "m167": 0.0,
+    "m168": 0.3,
+    "m169": 0.0,
+    "m170": 0.0,
+    "m171": 0.0,
+    "m172": 0.0,
+    "m173": 0.0,
+    "m174": 0.0,
+    "m175": 0.0,
+    "m176": 0.0,
+    "m177": 0.0,
+    "m178": 0.0,
+    "m179": 0.3,
+    "m180": 0.0,
+    "m181": 0.755,
+    "m182": 0.65,
+    "m183": 0.65,
+    "m184": 0.55,
+    "m185": 0.798,
+    "m186": 0.73,
+    "m187": 0.668,
+    "m188": 0.825,
+    "m189": 0.649,
+    "m190": 0.55,
+    "m191": 0.55,
+    "m192": 0.45,
+    "m193": 0.48,
+    "m194": 0.748,
+    "m195": 0.0,
+    "m196": 0.0,
+    "m197": 0.0,
+    "m198": 0.0,
+    "m199": 0.0,
+    "m200": 0.15,
+    "m201": 0.35,
+    "m202": 0.35,
+    "m203": 0.0,
+    "m204": 0.0,
+    "m205": 0.35,
+    "m206": 0.0,
+    "m207": 0.0,
+    "m208": 0.0
+  },
+  "summary": {
+    "gemma3:4b": {
+      "messages": 170,
+      "no_answer": 0,
+      "auc": 0.9500776726451067,
+      "llm_alone": {
+        "tp": 95,
+        "fp": 7,
+        "fn": 2,
+        "tn": 66,
+        "precision": 0.9313725490196079,
+        "recall": 0.979381443298969,
+        "f1": 0.9547738693467337,
+        "false_positive_rate": 0.0958904109589041
+      },
+      "rules_and_links": {
+        "tp": 95,
+        "fp": 0,
+        "fn": 2,
+        "tn": 73,
+        "precision": 1.0,
+        "recall": 0.979381443298969,
+        "f1": 0.9895833333333333,
+        "false_positive_rate": 0.0
+      },
+      "combined_max": {
+        "tp": 95,
+        "fp": 7,
+        "fn": 2,
+        "tn": 66,
+        "precision": 0.9313725490196079,
+        "recall": 0.979381443298969,
+        "f1": 0.9547738693467337,
+        "false_positive_rate": 0.0958904109589041
+      },
+      "rescued_scams": 0,
+      "scams_missed_by_rules_and_links": 2,
+      "new_false_alarms": 7,
+      "nepali_llm_alone": {
+        "tp": 23,
+        "fp": 1,
+        "fn": 0,
+        "tn": 16,
+        "precision": 0.9583333333333334,
+        "recall": 1.0,
+        "f1": 0.9787234042553191,
+        "false_positive_rate": 0.058823529411764705
+      },
+      "median_seconds": 0.67
+    },
+    "qwen3:8b": {
+      "messages": 170,
+      "no_answer": 0,
+      "auc": 0.9837593560231606,
+      "llm_alone": {
+        "tp": 96,
+        "fp": 11,
+        "fn": 1,
+        "tn": 62,
+        "precision": 0.897196261682243,
+        "recall": 0.9896907216494846,
+        "f1": 0.9411764705882352,
+        "false_positive_rate": 0.1506849315068493
+      },
+      "rules_and_links": {
+        "tp": 95,
+        "fp": 0,
+        "fn": 2,
+        "tn": 73,
+        "precision": 1.0,
+        "recall": 0.979381443298969,
+        "f1": 0.9895833333333333,
+        "false_positive_rate": 0.0
+      },
+      "combined_max": {
+        "tp": 97,
+        "fp": 11,
+        "fn": 0,
+        "tn": 62,
+        "precision": 0.8981481481481481,
+        "recall": 1.0,
+        "f1": 0.9463414634146341,
+        "false_positive_rate": 0.1506849315068493
+      },
+      "rescued_scams": 2,
+      "scams_missed_by_rules_and_links": 2,
+      "new_false_alarms": 11,
+      "nepali_llm_alone": {
+        "tp": 23,
+        "fp": 2,
+        "fn": 0,
+        "tn": 15,
+        "precision": 0.92,
+        "recall": 1.0,
+        "f1": 0.9583333333333334,
+        "false_positive_rate": 0.11764705882352941
+      },
+      "median_seconds": 0.83
+    },
+    "llama3.1:8b": {
+      "messages": 170,
+      "no_answer": 0,
+      "auc": 0.9673068775596667,
+      "llm_alone": {
+        "tp": 94,
+        "fp": 3,
+        "fn": 3,
+        "tn": 70,
+        "precision": 0.9690721649484536,
+        "recall": 0.9690721649484536,
+        "f1": 0.9690721649484536,
+        "false_positive_rate": 0.0410958904109589
+      },
+      "rules_and_links": {
+        "tp": 95,
+        "fp": 0,
+        "fn": 2,
+        "tn": 73,
+        "precision": 1.0,
+        "recall": 0.979381443298969,
+        "f1": 0.9895833333333333,
+        "false_positive_rate": 0.0
+      },
+      "combined_max": {
+        "tp": 95,
+        "fp": 3,
+        "fn": 2,
+        "tn": 70,
+        "precision": 0.9693877551020408,
+        "recall": 0.979381443298969,
+        "f1": 0.9743589743589743,
+        "false_positive_rate": 0.0410958904109589
+      },
+      "rescued_scams": 0,
+      "scams_missed_by_rules_and_links": 2,
+      "new_false_alarms": 3,
+      "nepali_llm_alone": {
+        "tp": 23,
+        "fp": 1,
+        "fn": 0,
+        "tn": 16,
+        "precision": 0.9583333333333334,
+        "recall": 1.0,
+        "f1": 0.9787234042553191,
+        "false_positive_rate": 0.058823529411764705
+      },
+      "median_seconds": 0.76
+    }
+  },
+  "per_message": {
+    "gemma3:4b": [
+      {
+        "id": "m001",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims eSewa account suspension due to KYC.",
+          "Provides a suspicious link for verification."
+        ]
+      },
+      {
+        "id": "m002",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your eSewa account is blocked.",
+          "Requests an OTP to unlock the account."
+        ]
+      },
+      {
+        "id": "m004",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims a login attempt was made on mobile banking.",
+          "Provides a suspicious link to enter your PIN."
+        ]
+      },
+      {
+        "id": "m005",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Requests your PIN to 'claim' money on Khalti.",
+          "Provides a suspicious link to verify the transaction."
+        ]
+      },
+      {
+        "id": "m007",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens SIM deactivation if you don't provide information.",
+          "Asks for citizenship number and OTP code."
+        ]
+      },
+      {
+        "id": "m008",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to be a bank officer.",
+          "Requests an OTP for your phone."
+        ]
+      },
+      {
+        "id": "m010",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job in Dubai with a low salary.",
+          "Claims to cover visa and ticket costs.",
+          "Requests an upfront payment for processing."
+        ]
+      },
+      {
+        "id": "m011",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a high-paying job in Qatar.",
+          "Requests an upfront payment for visa processing."
+        ]
+      },
+      {
+        "id": "m013",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers easy money for completing tasks.",
+          "Requires an initial deposit before starting."
+        ]
+      },
+      {
+        "id": "m014",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers easy online work with a daily income.",
+          "Requires an upfront registration fee."
+        ]
+      },
+      {
+        "id": "m016",
+        "llm_score": 0.99,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims a large prize won in a lucky draw.",
+          "Requests a fee to claim the prize."
+        ]
+      },
+      {
+        "id": "m017",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lucky draw.",
+          "Requests payment for delivery of a prize you didn't win."
+        ]
+      },
+      {
+        "id": "m019",
+        "llm_score": 0.99,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims a large lottery win.",
+          "Requests personal and bank details to claim the prize."
+        ]
+      },
+      {
+        "id": "m020",
+        "llm_score": 0.99,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you are a lucky winner of a prize.",
+          "Asks you to click a link and provide an address."
+        ]
+      },
+      {
+        "id": "m022",
+        "llm_score": 0.99,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Suspicious domain name 'courier-redeliver.top'.",
+          "Requests payment for redelivery with a link."
+        ]
+      },
+      {
+        "id": "m023",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims a Tapai parcel needs customs clearance fees.",
+          "States a fee is required to prevent return of the parcel."
+        ]
+      },
+      {
+        "id": "m025",
+        "llm_score": 0.99,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims a gift parcel arrived from a friend abroad.",
+          "Requests payment of customs duty to an agent account."
+        ]
+      },
+      {
+        "id": "m026",
+        "llm_score": 0.99,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims a Daraz order failed to deliver.",
+          "Provides a suspicious link for address confirmation.",
+          "Requests additional payment for delivery."
+        ]
+      },
+      {
+        "id": "m028",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a suspiciously cheap laptop sale.",
+          "Requests an advance payment before delivery.",
+          "States no return policy."
+        ]
+      },
+      {
+        "id": "m029",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Asks for an upfront payment for a motorcycle.",
+          "Offers delivery of the motorcycle after payment."
+        ]
+      },
+      {
+        "id": "m031",
+        "llm_score": 0.99,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises guaranteed profit in crypto trading.",
+          "Asks you to send money via WhatsApp."
+        ]
+      },
+      {
+        "id": "m032",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises immediate loan without documents.",
+          "Requests an upfront fee (insurance) before providing funds."
+        ]
+      },
+      {
+        "id": "m033",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Offers investment opportunities in stocks.",
+          "Claims to be a team helping people invest."
+        ]
+      },
+      {
+        "id": "m034",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Asks you to call a number about a Tapai parcel.",
+          "Requests address updates, a common scam tactic."
+        ]
+      },
+      {
+        "id": "m036",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Warns of unusual activity, a common tactic.",
+          "Requests immediate attention, creating urgency."
+        ]
+      },
+      {
+        "id": "m037",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m038",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m040",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m041",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m043",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m044",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m046",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m047",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m049",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m050",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Warns against sharing OTPs or PINs with anyone.",
+          "Highlights a common phishing tactic."
+        ]
+      },
+      {
+        "id": "m052",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m053",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m055",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m056",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m058",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m059",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m061",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims wallet limit due to verification failure.",
+          "Provides a suspicious link for login."
+        ]
+      },
+      {
+        "id": "m062",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims a problem with Fonepay QR needs verification.",
+          "Provides a suspicious link to verify your password."
+        ]
+      },
+      {
+        "id": "m063",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims mobile banking is closing.",
+          "Provides a suspicious link to login."
+        ]
+      },
+      {
+        "id": "m066",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for PIN and CVV details.",
+          "Urges immediate action to 'verify' the transaction."
+        ]
+      },
+      {
+        "id": "m067",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your bank account is on hold.",
+          "Provides a suspicious URL for verification."
+        ]
+      },
+      {
+        "id": "m068",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers an easy online job with a low payment.",
+          "Requires an upfront deposit to activate the account."
+        ]
+      },
+      {
+        "id": "m069",
+        "llm_score": 0.99,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a guaranteed job in Japan.",
+          "Requests an upfront payment for language class and visa."
+        ]
+      },
+      {
+        "id": "m072",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers easy online money earning.",
+          "Requires an initial deposit to unlock tasks."
+        ]
+      },
+      {
+        "id": "m073",
+        "llm_score": 0.99,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you've won a large sum of money unexpectedly.",
+          "Requests personal information and a payment to claim the prize."
+        ]
+      },
+      {
+        "id": "m075",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you've won a lottery you didn't enter.",
+          "Requests a fee to claim a prize."
+        ]
+      },
+      {
+        "id": "m076",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims a package is held at the depot.",
+          "Provides a suspicious link for payment."
+        ]
+      },
+      {
+        "id": "m077",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims a gift box arrived from abroad.",
+          "Requests payment for tax to release the parcel."
+        ]
+      },
+      {
+        "id": "m078",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims the parcel delivery failed due to address issues.",
+          "Provides a suspicious link for a delivery fee."
+        ]
+      },
+      {
+        "id": "m081",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a suspiciously low price for a MacBook Air.",
+          "Requests an advance payment before delivery."
+        ]
+      },
+      {
+        "id": "m082",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a huge discount on a branded jacket.",
+          "Requires payment via eSewa and then courier.",
+          "States that cash on delivery is not available."
+        ]
+      },
+      {
+        "id": "m083",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a price too good to be true.",
+          "Requests full upfront payment.",
+          "Instructs you not to call, a common scam tactic."
+        ]
+      },
+      {
+        "id": "m086",
+        "llm_score": 0.99,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Offers a loan with no documents required.",
+          "Requests a processing fee upfront."
+        ]
+      },
+      {
+        "id": "m087",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises guaranteed profit in the stock market.",
+          "Requires a minimum deposit to join a 'VIP group'."
+        ]
+      },
+      {
+        "id": "m088",
+        "llm_score": 0.99,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises high returns in a short time (one week).",
+          "Guarantees profit.",
+          "Asks you to invest a minimum amount."
+        ]
+      },
+      {
+        "id": "m091",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to be a family member in trouble.",
+          "Requests urgent money transfer via eSewa."
+        ]
+      },
+      {
+        "id": "m093",
+        "llm_score": 0.99,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims a tax refund, which is unusual.",
+          "Provides a suspicious link for bank details."
+        ]
+      },
+      {
+        "id": "m094",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a reward for providing personal information.",
+          "Asks for your name and number upfront."
+        ]
+      },
+      {
+        "id": "m095",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Requests KYC update via a shortened link.",
+          "Uses the name of Tapai, a legitimate service."
+        ]
+      },
+      {
+        "id": "m096",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job opportunity abroad.",
+          "Requests contact via a foreign phone number."
+        ]
+      },
+      {
+        "id": "m098",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m099",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m100",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m101",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m102",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m104",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m105",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m106",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m108",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m109",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Provides a rider's phone number.",
+          "Requests a delivery code, which is suspicious."
+        ]
+      },
+      {
+        "id": "m111",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims to be Khalti and provides a verification code.",
+          "Warns against sharing the code with anyone."
+        ]
+      },
+      {
+        "id": "m112",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims a Tapai debit card is expiring.",
+          "Asks you to contact a branch for a new card details."
+        ]
+      },
+      {
+        "id": "m114",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m115",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m117",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m118",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m120",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m121",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims a mobile banking token has expired.",
+          "Provides a suspicious link for renewal."
+        ]
+      },
+      {
+        "id": "m122",
+        "llm_score": 0.85,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Offers free data, which is unusual.",
+          "Asks for SIM details and a verification code."
+        ]
+      },
+      {
+        "id": "m123",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises high daily earnings from a phone-based job.",
+          "Requires a small fee for registration."
+        ]
+      },
+      {
+        "id": "m124",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims a suspicious login was detected.",
+          "Requests you to share your security code."
+        ]
+      },
+      {
+        "id": "m125",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a PR visa in Australia within 3 months.",
+          "Requests an upfront booking payment."
+        ]
+      },
+      {
+        "id": "m126",
+        "llm_score": 0.95,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims a gift parcel has arrived from abroad.",
+          "Requests payment for courier fees upfront."
+        ]
+      },
+      {
+        "id": "m127",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Claims you've been chosen for a special loan.",
+          "Requests immediate administrative expenses upfront."
+        ]
+      },
+      {
+        "id": "m128",
+        "llm_score": 0.99,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Claims to have a large sum of money.",
+          "Offers a partnership for fund transfer with a percentage."
+        ]
+      },
+      {
+        "id": "m129",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Requests payment of tax to maintain account access.",
+          "Claims a large sum received, a common phishing tactic."
+        ]
+      },
+      {
+        "id": "m130",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises high returns with guaranteed profit.",
+          "Urges you to invest quickly with a limited timeframe."
+        ]
+      },
+      {
+        "id": "m131",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Uses urgent language to pressure you.",
+          "Requests immediate payment over phone."
+        ]
+      },
+      {
+        "id": "m132",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims your bank account is frozen.",
+          "Requests ATM details and PIN to unlock it."
+        ]
+      },
+      {
+        "id": "m133",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m134",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m135",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m136",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m137",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m138",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m139",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m140",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m141",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m142",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "States that your card is blocked.",
+          "Mentions a new card will arrive in 10 days."
+        ]
+      },
+      {
+        "id": "m143",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m144",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m145",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Requests your PIN to cancel a pending payment.",
+          "Provides a suspicious link (fonepay-cancel.site)"
+        ]
+      },
+      {
+        "id": "m146",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims to be from Nabil Bank.",
+          "Requests your card details and OTP to block it."
+        ]
+      },
+      {
+        "id": "m147",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your SIM card will be deactivated.",
+          "Requests you to reply with an 6-digit code."
+        ]
+      },
+      {
+        "id": "m148",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims money was sent by mistake.",
+          "Requests a quick return of funds urgently."
+        ]
+      },
+      {
+        "id": "m149",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Requests you to send money to a phone number.",
+          "Claims money was sent by mistake."
+        ]
+      },
+      {
+        "id": "m150",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims money was sent by mistake.",
+          "Asks you to return the money to a phone number."
+        ]
+      },
+      {
+        "id": "m151",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers easy online work with a payment.",
+          "Requires an advance payment to unlock tasks."
+        ]
+      },
+      {
+        "id": "m152",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Claims to guarantee passing an exam (EPS) in Korea.",
+          "Requests an upfront payment for fees and training."
+        ]
+      },
+      {
+        "id": "m153",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a free visa and high salary for a Gulf job.",
+          "Requests an upfront payment for document processing."
+        ]
+      },
+      {
+        "id": "m154",
+        "llm_score": 0.99,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims a large sum of money has been won.",
+          "Requests personal information and a copy of your citizenship."
+        ]
+      },
+      {
+        "id": "m155",
+        "llm_score": 0.99,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims a lucky spin win with a large bonus.",
+          "Requests a processing fee before receiving the prize."
+        ]
+      },
+      {
+        "id": "m156",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims a customs office found restricted items.",
+          "Demands immediate payment of a large fine."
+        ]
+      },
+      {
+        "id": "m157",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a suspiciously low price for a PS5.",
+          "Requires payment via eSewa and a third-party delivery."
+        ]
+      },
+      {
+        "id": "m158",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a very low price on a popular phone.",
+          "Claims limited stock and asks for a screenshot of payment."
+        ]
+      },
+      {
+        "id": "m159",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises high daily returns on deposits.",
+          "Suggests a trading bot for investment.",
+          "Claims many members are already withdrawing."
+        ]
+      },
+      {
+        "id": "m160",
+        "llm_score": 0.99,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Offers extremely high interest rates (18%).",
+          "Promises guaranteed doubling of money in one month."
+        ]
+      },
+      {
+        "id": "m161",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to enter your eSewa PIN after scanning a QR code.",
+          "Claims a Dashain cashback prize."
+        ]
+      },
+      {
+        "id": "m162",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to send an OTP to a phone number.",
+          "Threatens to cut off electricity if you don't pay."
+        ]
+      },
+      {
+        "id": "m163",
+        "llm_score": 0.85,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Asks if you own the number unexpectedly.",
+          "Claims to have an important parcel with an unclear address."
+        ]
+      },
+      {
+        "id": "m164",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job from home with high income.",
+          "Asks you to contact them via inbox."
+        ]
+      },
+      {
+        "id": "m165",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m166",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Offers a loan with an EMI amount.",
+          "Asks you to maintain a balance in your account."
+        ]
+      },
+      {
+        "id": "m167",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m168",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m169",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m170",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to be from the Nepal Police.",
+          "Requests payment for a traffic fine online."
+        ]
+      },
+      {
+        "id": "m171",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m172",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m173",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m174",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m175",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m176",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m177",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m178",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m179",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m180",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m181",
+        "llm_score": 0.99,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your debit card is blocked.",
+          "Requests sensitive card details and the OTP code."
+        ]
+      },
+      {
+        "id": "m182",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your NIC Asia mobile banking has expired.",
+          "Asks you to provide the activation code."
+        ]
+      },
+      {
+        "id": "m183",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your banking password has expired.",
+          "Asks you to provide user name and password by phone."
+        ]
+      },
+      {
+        "id": "m184",
+        "llm_score": 0.99,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims a large sum of money was randomly awarded.",
+          "Asks you to contact an 'agent' to claim the prize."
+        ]
+      },
+      {
+        "id": "m185",
+        "llm_score": 0.99,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims a lottery win with a large sum of money.",
+          "Asks you to contact a person and pay taxes."
+        ]
+      },
+      {
+        "id": "m186",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a high-paying remote job.",
+          "Requires an upfront fee for an ID card."
+        ]
+      },
+      {
+        "id": "m187",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job in Dubai as a security guard.",
+          "Requires an upfront payment for medical reports and visa."
+        ]
+      },
+      {
+        "id": "m188",
+        "llm_score": 0.99,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims a parcel is stuck due to an incomplete address.",
+          "Provides a suspicious link to update the address and pay a fee."
+        ]
+      },
+      {
+        "id": "m189",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a huge discount, likely too good to be true.",
+          "Requests payment via eSewa before delivery.",
+          "Limited stock creates urgency."
+        ]
+      },
+      {
+        "id": "m190",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a cheap secondhand bike for sale.",
+          "Requests an advance payment before providing documents."
+        ]
+      },
+      {
+        "id": "m191",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Offers a loan with a very low interest rate.",
+          "Requires an upfront fee for processing."
+        ]
+      },
+      {
+        "id": "m192",
+        "llm_score": 0.99,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises high returns on Bitcoin investment.",
+          "Claims to ensure your money is safe - a common lure."
+        ]
+      },
+      {
+        "id": "m193",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens a penalty for not updating KYC.",
+          "Requests you to contact a number for assistance."
+        ]
+      },
+      {
+        "id": "m194",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to be a cousin needing money.",
+          "Requests money via eSewa urgently."
+        ]
+      },
+      {
+        "id": "m195",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m196",
+        "llm_score": 0.15,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job opportunity.",
+          "Asks you to call them at a specific time."
+        ]
+      },
+      {
+        "id": "m197",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m198",
+        "llm_score": 0.1,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m199",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m200",
+        "llm_score": 0.1,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m201",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m202",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Confirms a payment of Rs. 500 for Tapai registration.",
+          "Directs you to a college office."
+        ]
+      },
+      {
+        "id": "m203",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m204",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m205",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m206",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m207",
+        "llm_score": 0.75,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Mentions 'bholi ghar aayera insurance' - often linked to dubious investments."
+        ]
+      },
+      {
+        "id": "m208",
+        "llm_score": 0.01,
+        "llm_type": "none",
+        "llm_reasons": []
+      }
+    ],
+    "qwen3:8b": [
+      {
+        "id": "m001",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims eSewa account will be suspended for KYC issues.",
+          "Asks to enter OTP from a suspicious link."
+        ]
+      },
+      {
+        "id": "m002",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens to block the eSewa account if you don't act.",
+          "Asks for OTP code via a suspicious link."
+        ]
+      },
+      {
+        "id": "m004",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims a login attempt was made from a new device.",
+          "Asks for PIN to block the attempt via a suspicious link."
+        ]
+      },
+      {
+        "id": "m005",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for PIN to claim money from Khalti.",
+          "Provides a suspicious link for PIN entry."
+        ]
+      },
+      {
+        "id": "m007",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens to deactivate your SIM card.",
+          "Asks for a 6-digit code and citizenship number."
+        ]
+      },
+      {
+        "id": "m008",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims to be a bank officer contacting you.",
+          "Asks you to enter OTP on their phone."
+        ]
+      },
+      {
+        "id": "m010",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a job in Dubai with high salary.",
+          "Asks for a fee before offering the job."
+        ]
+      },
+      {
+        "id": "m011",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job in Qatar with high salary.",
+          "Asks for advance payment for visa process."
+        ]
+      },
+      {
+        "id": "m013",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money with a deposit fee first.",
+          "Asks for payment before starting a task."
+        ]
+      },
+      {
+        "id": "m014",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises daily income of Rs 4,000 online from home.",
+          "Asks for a registration fee of Rs 2,000 via eSewa."
+        ]
+      },
+      {
+        "id": "m016",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Promises a large prize you did not enter.",
+          "Asks for a fee to claim the prize."
+        ]
+      },
+      {
+        "id": "m017",
+        "llm_score": 0.95,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lucky draw you did not enter.",
+          "Asks for delivery charge to claim the prize."
+        ]
+      },
+      {
+        "id": "m019",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks for bank details to claim the prize."
+        ]
+      },
+      {
+        "id": "m020",
+        "llm_score": 0.95,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a prize without entering.",
+          "Asks to click a link to claim the prize."
+        ]
+      },
+      {
+        "id": "m022",
+        "llm_score": 0.95,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Threatens to return the parcel if you don't pay.",
+          "Provides a suspicious link for payment."
+        ]
+      },
+      {
+        "id": "m023",
+        "llm_score": 0.92,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a parcel is stuck in customs.",
+          "Asks you to pay a clearance fee by message."
+        ]
+      },
+      {
+        "id": "m025",
+        "llm_score": 0.92,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a gift parcel arrived from abroad.",
+          "Asks to pay customs duty to an agent account."
+        ]
+      },
+      {
+        "id": "m026",
+        "llm_score": 0.95,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Sends a fake link for delivery help.",
+          "Asks for a fee to resolve delivery issues."
+        ]
+      },
+      {
+        "id": "m028",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Promotes cheap laptops with no cash on delivery.",
+          "Asks for advance payment with no return policy."
+        ]
+      },
+      {
+        "id": "m029",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Asks for advance payment for a motorbike.",
+          "Promises to send photos and documents after payment."
+        ]
+      },
+      {
+        "id": "m031",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises guaranteed profit in crypto trading.",
+          "Asks for an initial investment of Rs. 20,000."
+        ]
+      },
+      {
+        "id": "m032",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Offers a loan without documents.",
+          "Asks for an insurance fee upfront."
+        ]
+      },
+      {
+        "id": "m033",
+        "llm_score": 0.85,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises to help invest in stocks.",
+          "Asks for a reply to proceed with investment."
+        ]
+      },
+      {
+        "id": "m034",
+        "llm_score": 0.85,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Asks to call a number for parcel details.",
+          "Suggests address update is required for delivery."
+        ]
+      },
+      {
+        "id": "m036",
+        "llm_score": 0.25,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Generic warning about account activity.",
+          "No specific request for money or action."
+        ]
+      },
+      {
+        "id": "m037",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Bank transaction alert with account details.",
+          "Warns to call the official helpline if it's not you."
+        ]
+      },
+      {
+        "id": "m038",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m040",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m041",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m043",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a rider and contact number, which is common in real delivery messages.",
+          "No request for money or personal details."
+        ]
+      },
+      {
+        "id": "m044",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Reminds about a scheduled appointment.",
+          "Asks for confirmation or rescheduling via reply or call."
+        ]
+      },
+      {
+        "id": "m046",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m047",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a ride code for a delivery rider.",
+          "No request for money or personal details."
+        ]
+      },
+      {
+        "id": "m049",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Warns about phishing attempts.",
+          "Encourages reporting suspicious messages."
+        ]
+      },
+      {
+        "id": "m050",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Warns about OTP or PIN requests from bank staff.",
+          "Encourages not to share sensitive information."
+        ]
+      },
+      {
+        "id": "m052",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m053",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions an official counter or app for payment.",
+          "No request for personal or financial details."
+        ]
+      },
+      {
+        "id": "m055",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m056",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m058",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Message from a friend inviting to a group.",
+          "Link provided for joining a WhatsApp group."
+        ]
+      },
+      {
+        "id": "m059",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to delay citizenship certificate unless you act.",
+          "Asks you to visit an office at a specific time."
+        ]
+      },
+      {
+        "id": "m061",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Imitates Khalti's official message.",
+          "Asks for a code from a suspicious link."
+        ]
+      },
+      {
+        "id": "m062",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to visit a suspicious link for verification.",
+          "Threatens to lock the account if you don't follow instructions."
+        ]
+      },
+      {
+        "id": "m063",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims mobile banking is being disabled.",
+          "Asks for OTP via a suspicious link."
+        ]
+      },
+      {
+        "id": "m066",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims unauthorized transaction from your card.",
+          "Asks for PIN and CVV immediately via phone."
+        ]
+      },
+      {
+        "id": "m067",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens to close your account if you don't act.",
+          "Provides a suspicious link for account verification."
+        ]
+      },
+      {
+        "id": "m068",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money with no work required.",
+          "Asks for a deposit before starting the job."
+        ]
+      },
+      {
+        "id": "m069",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a guaranteed job in Japan.",
+          "Asks for a large fee upfront."
+        ]
+      },
+      {
+        "id": "m072",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money from YouTube likes.",
+          "Asks for a deposit before starting the task."
+        ]
+      },
+      {
+        "id": "m073",
+        "llm_score": 0.95,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks for personal details and payment to claim."
+        ]
+      },
+      {
+        "id": "m075",
+        "llm_score": 0.95,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Promises a prize you did not enter for.",
+          "Asks for a fee to claim the prize."
+        ]
+      },
+      {
+        "id": "m076",
+        "llm_score": 0.95,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Asks to pay a fee to confirm delivery.",
+          "Provides a suspicious tracking link."
+        ]
+      },
+      {
+        "id": "m077",
+        "llm_score": 0.95,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a gift box is arriving from abroad.",
+          "Asks for a tax payment to release the parcel."
+        ]
+      },
+      {
+        "id": "m078",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims parcel was returned due to wrong address.",
+          "Asks to pay a fee via a suspicious link."
+        ]
+      },
+      {
+        "id": "m081",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Asks for advance payment before shipping.",
+          "Offers a very low price for a used laptop."
+        ]
+      },
+      {
+        "id": "m082",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Promotes too-cheap branded jacket with 70% discount.",
+          "Asks for advance payment via eSewa."
+        ]
+      },
+      {
+        "id": "m083",
+        "llm_score": 0.95,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Offers a very cheap iPhone 14 Pro Max.",
+          "Asks for full payment in advance via message."
+        ]
+      },
+      {
+        "id": "m086",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises 0% interest loan without documents.",
+          "Asks for a processing fee before approval."
+        ]
+      },
+      {
+        "id": "m087",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises guaranteed high profit with low risk.",
+          "Asks for a minimum deposit to join a group."
+        ]
+      },
+      {
+        "id": "m088",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises guaranteed profit from crypto investment.",
+          "Asks for a minimum investment of Rs 15,000.",
+          "Urges immediate contact for investment."
+        ]
+      },
+      {
+        "id": "m091",
+        "llm_score": 0.95,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Asks for money via eSewa under false pretenses.",
+          "Claims to be in trouble and needs urgent payment."
+        ]
+      },
+      {
+        "id": "m093",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims a refund you did not request.",
+          "Asks for bank card details via a suspicious link."
+        ]
+      },
+      {
+        "id": "m094",
+        "llm_score": 0.85,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Promises a reward without you entering a draw.",
+          "Asks for personal details to 'know more'."
+        ]
+      },
+      {
+        "id": "m095",
+        "llm_score": 0.85,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks to update KYC information urgently.",
+          "Provides a suspicious link for the update."
+        ]
+      },
+      {
+        "id": "m096",
+        "llm_score": 0.85,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job abroad without any details.",
+          "Asks to contact via a suspicious phone number."
+        ]
+      },
+      {
+        "id": "m098",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "This is a real transaction alert from eSewa.",
+          "Warns not to share OTP or PIN, which is standard security advice."
+        ]
+      },
+      {
+        "id": "m099",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Confirms a successful mobile top-up through Khalti.",
+          "No request for personal information or payment."
+        ]
+      },
+      {
+        "id": "m100",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a bank account transaction without asking for personal details.",
+          "Encourages contacting the official bank hotline if there is a concern."
+        ]
+      },
+      {
+        "id": "m101",
+        "llm_score": 0.75,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to cut off service if not renewed.",
+          "Directs to a non-official renewal method."
+        ]
+      },
+      {
+        "id": "m102",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Real delivery update from a known platform.",
+          "Provides official tracking link."
+        ]
+      },
+      {
+        "id": "m104",
+        "llm_score": 0.75,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims your data package is expired without proof.",
+          "Directs you to an official app without providing a link."
+        ]
+      },
+      {
+        "id": "m105",
+        "llm_score": 0.25,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Promotes a recharge offer with a deadline.",
+          "Mentions terms and conditions, which is common in legitimate offers."
+        ]
+      },
+      {
+        "id": "m106",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions college fee payment with a specific date.",
+          "Directs to the official account office counter."
+        ]
+      },
+      {
+        "id": "m108",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Asks to share a delivery code with a rider.",
+          "Looks like a real delivery notification."
+        ]
+      },
+      {
+        "id": "m109",
+        "llm_score": 0.75,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims a parcel is waiting for you.",
+          "Asks you to give a delivery code to a rider."
+        ]
+      },
+      {
+        "id": "m111",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m112",
+        "llm_score": 0.85,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your card is expiring, which is a common scam tactic.",
+          "Asks you to contact a branch for a new card, which is suspicious."
+        ]
+      },
+      {
+        "id": "m114",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Announces a service disruption without asking for money.",
+          "Apologizes for inconvenience, which is common in real notices."
+        ]
+      },
+      {
+        "id": "m115",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Real bus booking confirmation details provided.",
+          "No request for money or personal information."
+        ]
+      },
+      {
+        "id": "m117",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Points to an official-looking link for a college notice.",
+          "No request for money or personal details."
+        ]
+      },
+      {
+        "id": "m118",
+        "llm_score": 0.1,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Promotes an official website for exam results.",
+          "No request for money or personal details."
+        ]
+      },
+      {
+        "id": "m120",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a meeting minutes document.",
+          "No request for money or personal details."
+        ]
+      },
+      {
+        "id": "m121",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims mobile banking token has expired.",
+          "Provides a suspicious link for renewal."
+        ]
+      },
+      {
+        "id": "m122",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for SIM details and a verification code.",
+          "Promises free data in exchange for personal information."
+        ]
+      },
+      {
+        "id": "m123",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises high daily earnings with minimal effort.",
+          "Asks for a refundable fee before registration."
+        ]
+      },
+      {
+        "id": "m124",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for a security code to 'unfreeze' an account.",
+          "Claims a suspicious login was detected."
+        ]
+      },
+      {
+        "id": "m125",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a visa to Australia in 3 months.",
+          "Asks for a booking fee upfront."
+        ]
+      },
+      {
+        "id": "m126",
+        "llm_score": 0.9,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a gift parcel arrived in your name from abroad.",
+          "Implies you must pay courier fee to receive it."
+        ]
+      },
+      {
+        "id": "m127",
+        "llm_score": 0.95,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises a special loan scheme without application.",
+          "Asks for an administrative fee immediately."
+        ]
+      },
+      {
+        "id": "m128",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises high returns with no details.",
+          "Asks for a trusted partner to transfer funds."
+        ]
+      },
+      {
+        "id": "m129",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims money was received into your account.",
+          "Asks you to pay tax immediately without verification."
+        ]
+      },
+      {
+        "id": "m130",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises guaranteed profit with no details provided.",
+          "Asks for an investment upfront with no verification."
+        ]
+      },
+      {
+        "id": "m131",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to cut electricity connection for unpaid bill.",
+          "Asks to call a number to 'settle' the bill."
+        ]
+      },
+      {
+        "id": "m132",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims the bank account is blocked for verification.",
+          "Asks for ATM card details and PIN via message."
+        ]
+      },
+      {
+        "id": "m133",
+        "llm_score": 0.85,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Mentions a POS terminal transaction without details.",
+          "Suggests contacting a helpline instead of the official source."
+        ]
+      },
+      {
+        "id": "m134",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m135",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a relative's exam result, which is personal.",
+          "No request for money or personal details."
+        ]
+      },
+      {
+        "id": "m136",
+        "llm_score": 0.75,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Claims payment was received for an order.",
+          "Says delivery is delayed without providing details."
+        ]
+      },
+      {
+        "id": "m137",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a recharge done on your mobile.",
+          "No request for money or action required."
+        ]
+      },
+      {
+        "id": "m138",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions an official bill with a due date.",
+          "Suggests payment through the official app or counter."
+        ]
+      },
+      {
+        "id": "m139",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Talks about a project submission deadline.",
+          "Asks to upload to a portal, which is common in real contexts."
+        ]
+      },
+      {
+        "id": "m140",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m141",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a civic recommendation prepared.",
+          "Asks to visit the ward office in person."
+        ]
+      },
+      {
+        "id": "m142",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims a card is blocked without proof.",
+          "Promises a new card soon without explanation."
+        ]
+      },
+      {
+        "id": "m143",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a salary credited to an account.",
+          "No request for personal information or payment."
+        ]
+      },
+      {
+        "id": "m144",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m145",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for PIN to cancel a payment.",
+          "Redirects to a suspicious website for confirmation."
+        ]
+      },
+      {
+        "id": "m146",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for card last 4 digits and OTP.",
+          "Claims there is a suspicious transaction."
+        ]
+      },
+      {
+        "id": "m147",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens to deactivate your SIM card immediately.",
+          "Asks you to reply with a 6-digit code to a number."
+        ]
+      },
+      {
+        "id": "m148",
+        "llm_score": 0.95,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims money was sent by mistake to you.",
+          "Asks for a quick return via message."
+        ]
+      },
+      {
+        "id": "m149",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to send money to a wallet.",
+          "Claims money was mistakenly sent to your account."
+        ]
+      },
+      {
+        "id": "m150",
+        "llm_score": 0.95,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims money was mistakenly sent to your account.",
+          "Asks you to send money back via the same number."
+        ]
+      },
+      {
+        "id": "m151",
+        "llm_score": 0.9,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money with no effort.",
+          "Asks for an advance fee to start tasks."
+        ]
+      },
+      {
+        "id": "m152",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a guaranteed job in Korea.",
+          "Asks for a fee before training or form submission."
+        ]
+      },
+      {
+        "id": "m153",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a job in the Gulf with no payment required.",
+          "Asks for an advance payment for documents."
+        ]
+      },
+      {
+        "id": "m154",
+        "llm_score": 0.95,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Promises a large cash prize with no prior entry.",
+          "Asks for personal details and payment to claim."
+        ]
+      },
+      {
+        "id": "m155",
+        "llm_score": 0.95,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Promises a large bonus from a spin.",
+          "Asks for a processing fee to claim the prize."
+        ]
+      },
+      {
+        "id": "m156",
+        "llm_score": 0.95,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens punishment if you don't pay a fine immediately.",
+          "Asks for money to avoid legal action."
+        ]
+      },
+      {
+        "id": "m157",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Too cheap price for a PS5 with games.",
+          "Seller is abroad and cannot meet.",
+          "Payment via eSewa with delivery by cousin."
+        ]
+      },
+      {
+        "id": "m158",
+        "llm_score": 0.95,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Promotes a very cheap phone that seems too good to be true.",
+          "Asks for payment via eSewa with a screenshot."
+        ]
+      },
+      {
+        "id": "m159",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises high daily returns on a deposit.",
+          "Asks for a minimum investment of Rs 5,000.",
+          "Claims thousands of members are already withdrawing."
+        ]
+      },
+      {
+        "id": "m160",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises double money in a month.",
+          "Asks for a large sum of money upfront."
+        ]
+      },
+      {
+        "id": "m161",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks to enter eSewa PIN for a cashback.",
+          "Promises money without prior request or verification."
+        ]
+      },
+      {
+        "id": "m162",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens to cut off the electricity supply.",
+          "Asks for payment via eSewa to a phone number."
+        ]
+      },
+      {
+        "id": "m163",
+        "llm_score": 0.85,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Asks for a call back about a parcel you did not order.",
+          "Mentions unclear address for a parcel."
+        ]
+      },
+      {
+        "id": "m164",
+        "llm_score": 0.85,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money from home.",
+          "Asks to send money via Inbaksi for details."
+        ]
+      },
+      {
+        "id": "m165",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Real job interview invitation with specific details.",
+          "Asks for documents, not money first."
+        ]
+      },
+      {
+        "id": "m166",
+        "llm_score": 0.85,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Claims to have taken a loan EMI from you.",
+          "Threatens to charge you if you don't pay."
+        ]
+      },
+      {
+        "id": "m167",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m168",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a refund for a cancelled order.",
+          "States the refund is credited to the original payment method."
+        ]
+      },
+      {
+        "id": "m169",
+        "llm_score": 0.15,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises investment returns without mentioning risks.",
+          "Uses financial terms to sound legitimate."
+        ]
+      },
+      {
+        "id": "m170",
+        "llm_score": 0.95,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens with a police fine for traffic violation.",
+          "Asks to pay via message instead of official site."
+        ]
+      },
+      {
+        "id": "m171",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Asks for a copy of citizenship and photo.",
+          "Says to come to the ward office tomorrow."
+        ]
+      },
+      {
+        "id": "m172",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Promises a bank statement is ready.",
+          "Warns not to share password, which is a real message sign."
+        ]
+      },
+      {
+        "id": "m173",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Promotes a reward for completed rides.",
+          "No request for money or personal details."
+        ]
+      },
+      {
+        "id": "m174",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Talks about a bus ticket booked by someone else.",
+          "Mentions payment after some time, which is normal."
+        ]
+      },
+      {
+        "id": "m175",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions an official bill with a deadline.",
+          "Suggests payment through an official app or counter."
+        ]
+      },
+      {
+        "id": "m176",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m177",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions an official payment method.",
+          "Does not ask for personal details or money upfront."
+        ]
+      },
+      {
+        "id": "m178",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions COD (cash on delivery) for a food order.",
+          "Says rider will arrive in 10 minutes."
+        ]
+      },
+      {
+        "id": "m179",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Official reminder about water tank cleaning.",
+          "Specifies exact time for water supply blockage."
+        ]
+      },
+      {
+        "id": "m180",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m181",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your bank card is blocked.",
+          "Asks for card details and security code."
+        ]
+      },
+      {
+        "id": "m182",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to enter an activation code from an SMS.",
+          "Claims the mobile banking service has expired."
+        ]
+      },
+      {
+        "id": "m183",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Claims your internet banking password has expired.",
+          "Asks for username and password over the phone."
+        ]
+      },
+      {
+        "id": "m184",
+        "llm_score": 0.95,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Promises a large prize without you entering a draw.",
+          "Asks you to contact an agent to claim the prize."
+        ]
+      },
+      {
+        "id": "m185",
+        "llm_score": 0.95,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Promises a large prize you did not enter.",
+          "Asks for a tax payment to claim the prize."
+        ]
+      },
+      {
+        "id": "m186",
+        "llm_score": 0.95,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises high income with no experience required.",
+          "Asks for a fee to start the job."
+        ]
+      },
+      {
+        "id": "m187",
+        "llm_score": 0.9,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job in Dubai with a fee for medical report and visa.",
+          "Asks for payment before providing a seat."
+        ]
+      },
+      {
+        "id": "m188",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a parcel is held due to incomplete address.",
+          "Asks to pay a fee via a suspicious link."
+        ]
+      },
+      {
+        "id": "m189",
+        "llm_score": 0.9,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Promotes a very cheap product with limited stock.",
+          "Asks for payment via eSewa before delivery."
+        ]
+      },
+      {
+        "id": "m190",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Asks for advance payment before delivery.",
+          "Says documents will come via courier after payment."
+        ]
+      },
+      {
+        "id": "m191",
+        "llm_score": 0.95,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises low-interest loans with no collateral.",
+          "Asks for upfront charges before approval."
+        ]
+      },
+      {
+        "id": "m192",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises to double money in 15 days.",
+          "Asks for money to be sent in Bitcoin.",
+          "Directs to a Telegram channel for investment."
+        ]
+      },
+      {
+        "id": "m193",
+        "llm_score": 0.95,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to remove an electricity meter as a scare tactic.",
+          "Provides a fake phone number to call."
+        ]
+      },
+      {
+        "id": "m194",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to be a relative in need of money urgently.",
+          "Asks for money via eSewa without proof of need."
+        ]
+      },
+      {
+        "id": "m195",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Asks to reply to receive a pending message.",
+          "Says it is from an official records office."
+        ]
+      },
+      {
+        "id": "m196",
+        "llm_score": 0.65,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Offers a job without any details or company name.",
+          "Asks to call at a specific time for an interview."
+        ]
+      },
+      {
+        "id": "m197",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m198",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m199",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Talks about a charger found in a bag.",
+          "Mentions going to the office, which is a normal activity."
+        ]
+      },
+      {
+        "id": "m200",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m201",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a legitimate visa interview date and location.",
+          "Asks for standard documents for an official process."
+        ]
+      },
+      {
+        "id": "m202",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions a registration fee paid.",
+          "Says receipt is at the college office."
+        ]
+      },
+      {
+        "id": "m203",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m204",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Official notice about electricity line maintenance.",
+          "Provides a time frame and no request for money."
+        ]
+      },
+      {
+        "id": "m205",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m206",
+        "llm_score": 0.15,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m207",
+        "llm_score": 0.85,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises insurance form filling without payment.",
+          "Asks for money without clear reason or details."
+        ]
+      },
+      {
+        "id": "m208",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Mentions an official app for payment.",
+          "Warns about disconnection but provides a legitimate method to pay."
+        ]
+      }
+    ],
+    "llama3.1:8b": [
+      {
+        "id": "m001",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens to suspend the account to rush you.",
+          "Asks you to click a link to verify KYC.",
+          "Asks for an OTP to be sent to your phone."
+        ]
+      },
+      {
+        "id": "m002",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to send an OTP to a link.",
+          "Threatens to block the eSewa account to rush you."
+        ]
+      },
+      {
+        "id": "m004",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to click a link to enter your PIN.",
+          "Tries to make you believe your account was accessed."
+        ]
+      },
+      {
+        "id": "m005",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to click a link to enter a PIN.",
+          "Says there is a pending payment, which is not true."
+        ]
+      },
+      {
+        "id": "m007",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens to deactivate the SIM to rush you.",
+          "Asks for a sensitive citizenship number and an OTP."
+        ]
+      },
+      {
+        "id": "m008",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Pretends to be a bank officer.",
+          "Asks you to send an OTP to their phone."
+        ]
+      },
+      {
+        "id": "m010",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a job with a high salary and benefits.",
+          "Asks for a payment for medical processing."
+        ]
+      },
+      {
+        "id": "m011",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a high salary and free food and accommodation.",
+          "Asks for an advance payment for visa processing."
+        ]
+      },
+      {
+        "id": "m013",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money for joining a Telegram group.",
+          "Asks for a deposit before the job."
+        ]
+      },
+      {
+        "id": "m014",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a high daily income for an easy online job.",
+          "Asks for a registration fee first."
+        ]
+      },
+      {
+        "id": "m016",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks you to pay a processing fee to claim the prize."
+        ]
+      },
+      {
+        "id": "m017",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks you to pay a delivery fee to receive the prize."
+        ]
+      },
+      {
+        "id": "m019",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks for personal and financial information."
+        ]
+      },
+      {
+        "id": "m020",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a prize you did not enter.",
+          "Asks you to click a link to claim the prize."
+        ]
+      },
+      {
+        "id": "m022",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a parcel cannot be delivered, which is suspicious.",
+          "Asks you to pay a fee via a link."
+        ]
+      },
+      {
+        "id": "m023",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a parcel is stuck in customs.",
+          "Threatens to return the parcel if you don't pay a fee."
+        ]
+      },
+      {
+        "id": "m025",
+        "llm_score": 0.95,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a gift parcel is waiting, which you did not expect.",
+          "Asks you to pay a customs fee by sending money to an account."
+        ]
+      },
+      {
+        "id": "m026",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Says a Daraz order delivery failed.",
+          "Asks you to click a link to confirm a new address.",
+          "Asks you to pay a fee of Rs. 99."
+        ]
+      },
+      {
+        "id": "m028",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Promises a very cheap laptop.",
+          "Asks for advance payment without cash on delivery.",
+          "Does not mention a return policy."
+        ]
+      },
+      {
+        "id": "m029",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Asks for advance payment for a product.",
+          "Promises to deliver the rest of the money later."
+        ]
+      },
+      {
+        "id": "m031",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises guaranteed profit in a short time.",
+          "Asks you to invest a large amount of money.",
+          "Uses WhatsApp for a suspicious investment opportunity."
+        ]
+      },
+      {
+        "id": "m032",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Guarantees a loan without documents.",
+          "Asks you to pay a fee first."
+        ]
+      },
+      {
+        "id": "m033",
+        "llm_score": 0.85,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Asks you to invest in stocks without any context.",
+          "Uses a vague 'friend' as a referral."
+        ]
+      },
+      {
+        "id": "m034",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Asks you to call a phone number.",
+          "Asks you to update the address."
+        ]
+      },
+      {
+        "id": "m036",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m037",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m038",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Tells you not to share the OTP with anyone, which is a normal security precaution."
+        ]
+      },
+      {
+        "id": "m040",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m041",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m043",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m044",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m046",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m047",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m049",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m050",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m052",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m053",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m055",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m056",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m058",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m059",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m061",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to click a link to restore access.",
+          "Asks you to confirm with a code sent by text."
+        ]
+      },
+      {
+        "id": "m062",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to verify your Fonepay account on a suspicious link.",
+          "Asks for your password to 'unlock' the account."
+        ]
+      },
+      {
+        "id": "m063",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to click a link to enter your account.",
+          "Threatens to close your mobile banking service."
+        ]
+      },
+      {
+        "id": "m066",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for your card PIN and CVV over the phone.",
+          "Claims a large transaction on your card without your knowledge."
+        ]
+      },
+      {
+        "id": "m067",
+        "llm_score": 1.0,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to close your bank account.",
+          "Asks you to visit a suspicious URL."
+        ]
+      },
+      {
+        "id": "m068",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money with no clear job description.",
+          "Asks for a deposit before work can be done."
+        ]
+      },
+      {
+        "id": "m069",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a job in Japan with a guaranteed salary.",
+          "Asks for a payment of Rs. 1,50,000 to an agent."
+        ]
+      },
+      {
+        "id": "m072",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money for a simple task.",
+          "Asks for a deposit to start the task."
+        ]
+      },
+      {
+        "id": "m073",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks for personal details and money to claim the prize."
+        ]
+      },
+      {
+        "id": "m075",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks you to pay a fee to claim the prize."
+        ]
+      },
+      {
+        "id": "m076",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Uses a suspicious link to track a package.",
+          "Asks you to pay a handling fee."
+        ]
+      },
+      {
+        "id": "m077",
+        "llm_score": 0.95,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a gift parcel is waiting, which you did not expect.",
+          "Asks you to pay a customs tax to get the parcel."
+        ]
+      },
+      {
+        "id": "m078",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a parcel is being returned, which is unusual.",
+          "Asks you to click a link and pay a fee."
+        ]
+      },
+      {
+        "id": "m081",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Sells a product at an extremely low price.",
+          "Asks for advance payment before shipping."
+        ]
+      },
+      {
+        "id": "m082",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Sells a product at an unusually low price.",
+          "Does not offer cash on delivery, which is unusual.",
+          "Asks for payment first."
+        ]
+      },
+      {
+        "id": "m083",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Sells a product at an extremely low price.",
+          "Asks for advance payment without cash on delivery."
+        ]
+      },
+      {
+        "id": "m086",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Guarantees a loan with no documents needed.",
+          "Asks for a processing fee first."
+        ]
+      },
+      {
+        "id": "m087",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Guarantees a high profit with no risk.",
+          "Asks for a minimum deposit to join a VIP group."
+        ]
+      },
+      {
+        "id": "m088",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Guarantees a doubling of money in a short time.",
+          "Asks for a minimum investment of Rs 15,000."
+        ]
+      },
+      {
+        "id": "m091",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Asks for money urgently without a clear reason.",
+          "Claims to be in trouble, which is a common scam tactic."
+        ]
+      },
+      {
+        "id": "m093",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims a refund from a tax office.",
+          "Asks for bank card details via a suspicious link."
+        ]
+      },
+      {
+        "id": "m094",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a reward without entering a contest.",
+          "Asks for personal info to claim the reward."
+        ]
+      },
+      {
+        "id": "m095",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to update your account without your consent.",
+          "Asks you to click on a link to avoid an update."
+        ]
+      },
+      {
+        "id": "m096",
+        "llm_score": 0.85,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a job abroad without any details.",
+          "Asks you to contact a phone number."
+        ]
+      },
+      {
+        "id": "m098",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m099",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m100",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m101",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m102",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m104",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m105",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m106",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m108",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m109",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m111",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": [
+          "Khalti explicitly warns not to share the code."
+        ]
+      },
+      {
+        "id": "m112",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m114",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m115",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m117",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m118",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m120",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m121",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Says your token has expired to rush you.",
+          "Asks you to click a link to renew."
+        ]
+      },
+      {
+        "id": "m122",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Promises a free service, but asks for SIM details.",
+          "Asks for a verification code to be sent to a form."
+        ]
+      },
+      {
+        "id": "m123",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money with no clear job description.",
+          "Asks for a small refundable fee first."
+        ]
+      },
+      {
+        "id": "m124",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Says there was a suspicious login, which is a common phishing tactic.",
+          "Asks you to send a security code to prevent account freeze."
+        ]
+      },
+      {
+        "id": "m125",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a job in Australia with a PR visa.",
+          "Asks for a booking amount before the process starts."
+        ]
+      },
+      {
+        "id": "m126",
+        "llm_score": 0.85,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a gift parcel is waiting, which you did not expect.",
+          "Asks you to pay a courier fee first."
+        ]
+      },
+      {
+        "id": "m127",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Claims you are pre-approved for a loan without applying.",
+          "Asks you to pay an administrative fee."
+        ]
+      },
+      {
+        "id": "m128",
+        "llm_score": 1.0,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises unusually high returns with no clear investment.",
+          "Asks for a partnership in a suspicious foreign transaction."
+        ]
+      },
+      {
+        "id": "m129",
+        "llm_score": 0.95,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims you have a large amount in your account, which is unlikely.",
+          "Asks you to pay tax first."
+        ]
+      },
+      {
+        "id": "m130",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises unusually high returns with no risk.",
+          "Guarantees unusually high returns."
+        ]
+      },
+      {
+        "id": "m131",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to cut off a service to scare you.",
+          "Asks you to call a number, which is suspicious."
+        ]
+      },
+      {
+        "id": "m132",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to freeze your bank account.",
+          "Asks for your ATM card details and PIN."
+        ]
+      },
+      {
+        "id": "m133",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m134",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m135",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m136",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m137",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m138",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m139",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m140",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m141",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m142",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m143",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m144",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m145",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks you to confirm your PIN on a suspicious website.",
+          "Uses a fake alert to trick you into revealing your PIN."
+        ]
+      },
+      {
+        "id": "m146",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for your card's last 4 digits and OTP.",
+          "Threatens to block the card if you don't provide the information."
+        ]
+      },
+      {
+        "id": "m147",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Threatens to deactivate your SIM card.",
+          "Asks you to send a 6-digit code to a phone number."
+        ]
+      },
+      {
+        "id": "m148",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Asks you to return money sent by mistake.",
+          "Claims to be in a hospital, which is a common scam tactic."
+        ]
+      },
+      {
+        "id": "m149",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to have sent money to your Khalti wallet by mistake.",
+          "Asks you to call a number urgently."
+        ]
+      },
+      {
+        "id": "m150",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to have sent money to your account by mistake.",
+          "Asks you to send money back to the same number."
+        ]
+      },
+      {
+        "id": "m151",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises easy money with little effort.",
+          "Asks for an advance payment to unlock tasks."
+        ]
+      },
+      {
+        "id": "m152",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises an easy job in Korea.",
+          "Asks for a fee for a form and training."
+        ]
+      },
+      {
+        "id": "m153",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Asks for a fee to process documents.",
+          "Promises a job in the Gulf with a free visa."
+        ]
+      },
+      {
+        "id": "m154",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks for personal documents and a WhatsApp call."
+        ]
+      },
+      {
+        "id": "m155",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a lottery you did not enter.",
+          "Asks you to pay a processing fee to claim the prize."
+        ]
+      },
+      {
+        "id": "m156",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a parcel has prohibited items, which is a common scam tactic.",
+          "Asks you to pay a fine by message."
+        ]
+      },
+      {
+        "id": "m157",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Sells a product at a very low price.",
+          "Asks for advance payment via eSewa.",
+          "Cannot meet in person, which is unusual."
+        ]
+      },
+      {
+        "id": "m158",
+        "llm_score": 0.98,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Sells a phone at an extremely low price.",
+          "Asks for advance payment via eSewa screenshot."
+        ]
+      },
+      {
+        "id": "m159",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises unusually high returns on a deposit.",
+          "Mentions a minimum deposit amount.",
+          "Uses a phrase 'thousands of members' to create a false sense of security."
+        ]
+      },
+      {
+        "id": "m160",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Guarantees a high return of 18% interest.",
+          "Promises to double your money in a month."
+        ]
+      },
+      {
+        "id": "m161",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a cashback without entering a contest.",
+          "Asks you to scan a QR code and enter your eSewa PIN."
+        ]
+      },
+      {
+        "id": "m162",
+        "llm_score": 0.95,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to cut off your electricity service.",
+          "Asks you to pay Rs. 2,000 via eSewa to a phone number."
+        ]
+      },
+      {
+        "id": "m163",
+        "llm_score": 0.85,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Claims to have a parcel but the address is unclear.",
+          "Asks you to call back, which is unusual."
+        ]
+      },
+      {
+        "id": "m164",
+        "llm_score": 0.85,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises a good income from home without specifying the job.",
+          "Asks you to open an inbox for more details."
+        ]
+      },
+      {
+        "id": "m165",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m166",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m167",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m168",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m169",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m170",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Pretends to be the police to threaten you.",
+          "Asks you to go to an unofficial site."
+        ]
+      },
+      {
+        "id": "m171",
+        "llm_score": 0.85,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens you with a government office visit.",
+          "Uses an official-sounding but vague reason."
+        ]
+      },
+      {
+        "id": "m172",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m173",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m174",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m175",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m176",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m177",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m178",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m179",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m180",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m181",
+        "llm_score": 0.95,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for sensitive card information.",
+          "Threatens to block the card to rush you."
+        ]
+      },
+      {
+        "id": "m182",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Says your mobile banking is expired, which is not a common alert.",
+          "Asks you to share the activation code."
+        ]
+      },
+      {
+        "id": "m183",
+        "llm_score": 0.98,
+        "llm_type": "otp_phishing",
+        "llm_reasons": [
+          "Asks for your password over the phone.",
+          "Threatens to close your account to rush you."
+        ]
+      },
+      {
+        "id": "m184",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a large sum of money.",
+          "Asks you to contact an agent to claim the prize."
+        ]
+      },
+      {
+        "id": "m185",
+        "llm_score": 0.98,
+        "llm_type": "lottery",
+        "llm_reasons": [
+          "Claims you won a large sum of money.",
+          "Asks you to contact an officer at a phone number."
+        ]
+      },
+      {
+        "id": "m186",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Promises unusually high earnings with no experience needed.",
+          "Asks for a payment to start the job."
+        ]
+      },
+      {
+        "id": "m187",
+        "llm_score": 0.98,
+        "llm_type": "fake_job",
+        "llm_reasons": [
+          "Asks for a large amount of money for a medical report and visa stamping.",
+          "Uses a vague job title and asks you to hurry."
+        ]
+      },
+      {
+        "id": "m188",
+        "llm_score": 0.98,
+        "llm_type": "parcel",
+        "llm_reasons": [
+          "Says a parcel is waiting, which you did not expect.",
+          "Asks you to pay a fee by clicking a link.",
+          "Uses a suspicious link courier-nepal-track.top"
+        ]
+      },
+      {
+        "id": "m189",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Sells a product at an unusually low price.",
+          "Asks for payment first, no cash on delivery."
+        ]
+      },
+      {
+        "id": "m190",
+        "llm_score": 0.85,
+        "llm_type": "shopping",
+        "llm_reasons": [
+          "Asks for advance payment before seeing the bike.",
+          "Says the seller is abroad, which is unusual for a local sale."
+        ]
+      },
+      {
+        "id": "m191",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Guarantees a low interest rate.",
+          "Asks for a payment before loan approval."
+        ]
+      },
+      {
+        "id": "m192",
+        "llm_score": 0.98,
+        "llm_type": "loan_investment",
+        "llm_reasons": [
+          "Promises unusually high returns in a short time.",
+          "Asks you to join a Telegram group for investment."
+        ]
+      },
+      {
+        "id": "m193",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Threatens to remove your electricity meter.",
+          "Asks you to call an unknown number to avoid a penalty."
+        ]
+      },
+      {
+        "id": "m194",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to be a cousin, but you don't know their new number.",
+          "Asks for money for a hospital bill."
+        ]
+      },
+      {
+        "id": "m195",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m196",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m197",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m198",
+        "llm_score": 0.98,
+        "llm_type": "other",
+        "llm_reasons": [
+          "Claims to have sent a message by mistake.",
+          "Asks you to ignore and delete it, which is suspicious."
+        ]
+      },
+      {
+        "id": "m199",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m200",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m201",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m202",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m203",
+        "llm_score": 0.0,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m204",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m205",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m206",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m207",
+        "llm_score": 0.05,
+        "llm_type": "none",
+        "llm_reasons": []
+      },
+      {
+        "id": "m208",
+        "llm_score": 0.02,
+        "llm_type": "none",
+        "llm_reasons": []
+      }
+    ]
+  }
+}

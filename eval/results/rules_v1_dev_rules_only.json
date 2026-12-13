@@ -1,0 +1,105 @@
+{
+  "split": "dev",
+  "engine": "rules",
+  "metrics": {
+    "messages": 106,
+    "detection": {
+      "tp": 49,
+      "fp": 0,
+      "fn": 12,
+      "tn": 45,
+      "precision": 1.0,
+      "recall": 0.8032786885245902,
+      "f1": 0.8909090909090909,
+      "false_positive_rate": 0.0
+    },
+    "scam_recall_as_likely_scam": 0.45454545454545453,
+    "scam_type_accuracy_among_caught": 0.8888888888888888,
+    "confusion": {
+      "scam": {
+        "likely_scam": 25,
+        "suspicious": 20,
+        "no_red_flags": 10
+      },
+      "suspicious": {
+        "likely_scam": 0,
+        "suspicious": 4,
+        "no_red_flags": 2
+      },
+      "legit": {
+        "likely_scam": 0,
+        "suspicious": 0,
+        "no_red_flags": 45
+      }
+    },
+    "by_language": {
+      "en": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 5,
+        "tn": 25,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "false_positive_rate": 0.0
+      },
+      "ne": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 3,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 0.7857142857142857,
+        "f1": 0.88,
+        "false_positive_rate": 0.0
+      },
+      "rom": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 4,
+        "tn": 8,
+        "precision": 1.0,
+        "recall": 0.8181818181818182,
+        "f1": 0.9,
+        "false_positive_rate": 0.0
+      }
+    },
+    "by_scam_type": {
+      "fake_job": {
+        "messages": 9,
+        "flagged": 8,
+        "likely_scam": 1
+      },
+      "loan_investment": {
+        "messages": 7,
+        "flagged": 5,
+        "likely_scam": 3
+      },
+      "lottery": {
+        "messages": 6,
+        "flagged": 6,
+        "likely_scam": 5
+      },
+      "other": {
+        "messages": 5,
+        "flagged": 2,
+        "likely_scam": 1
+      },
+      "otp_phishing": {
+        "messages": 15,
+        "flagged": 13,
+        "likely_scam": 7
+      },
+      "parcel": {
+        "messages": 8,
+        "flagged": 6,
+        "likely_scam": 5
+      },
+      "shopping": {
+        "messages": 5,
+        "flagged": 5,
+        "likely_scam": 3
+      }
+    }
+  }
+}
