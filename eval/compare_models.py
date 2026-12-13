@@ -26,7 +26,8 @@ What it measures, for each model
                This is what the model is for.
   new alarms   legit messages the rules and links left alone that the model
                flagged. This is the price of using it.
-  combined     rules + links + model, taking the highest score (interim fusion).
+  combined     rules + links + model, taking the highest score. The app's fusion
+               flags the same messages; it only changes how strong the verdict is.
   no answer    messages where the model gave nothing usable (timeout, bad JSON).
   median time  seconds per message.
 

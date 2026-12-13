@@ -132,6 +132,9 @@ def compute_metrics(records: list[dict]) -> dict:
         "scam_recall_as_likely_scam": _ratio(
             sum(1 for r in scams if r["verdict"] == "likely_scam"), len(scams)
         ),
+        "legit_called_likely_scam": sum(
+            1 for r in records if r["label"] == "legit" and r["verdict"] == "likely_scam"
+        ),
         "scam_type_accuracy_among_caught": _ratio(type_ok, len(caught)),
         "confusion": {label: {v: confusion[label][v] for v in VERDICTS} for label in LABELS},
         "by_language": by_language,
@@ -183,6 +186,7 @@ def format_report(metrics: dict, split: str, engine: str) -> str:
         f"  false-positive rate  {_pct(d['false_positive_rate'])}   ({d['fp']} of {d['fp'] + d['tn']} legit flagged)",
         "",
         f"  scams called 'likely_scam' (not just suspicious): {_pct(metrics['scam_recall_as_likely_scam'])}",
+        f"  legit messages called 'likely_scam' (worst mistake): {metrics['legit_called_likely_scam']}",
         f"  scam type right, among scams caught:              {_pct(metrics['scam_type_accuracy_among_caught'])}",
         "",
         "Verdict by true label (rows = true label):",
