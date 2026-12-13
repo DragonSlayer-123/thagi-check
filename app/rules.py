@@ -1,4 +1,4 @@
-"""Rule engine for Thagi Check (v1, Dec 13).
+"""Rule engine for Thagi Check.
 
 Reads the cleaned message text and looks for the patterns scammers use: asks
 for an OTP or PIN, fees to receive a prize or job, "pay first" shopping deals,

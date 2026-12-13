@@ -6,6 +6,10 @@ Run it on your own computer, with Ollama running:
     python eval/compare_models.py --models gemma3:4b qwen3:8b llama3.1:8b
     python eval/compare_models.py --limit 20          # quick smoke test first
     python eval/compare_models.py --errors            # also list what each model got wrong
+    python eval/compare_models.py --data data/fresh_messages.csv
+
+data/fresh_messages.csv holds messages the rules were never fitted to. Use it to
+see which model catches scams the rules miss. Do not change rules to fit it.
 
 Models that are not pulled yet are skipped with the command to pull them.
 Answers are saved in eval/cache/, so you can stop with Ctrl+C and run it again
@@ -26,10 +30,10 @@ What it measures, for each model
   no answer    messages where the model gave nothing usable (timeout, bad JSON).
   median time  seconds per message.
 
-The dev set only. The locked test set is never used here.
+Dev rows only. The locked test set is never used here.
 
-Every message's scores are saved to the results file, so score fusion (Dec 17)
-can be tuned later without running any model again.
+Every message's scores are saved to the results file, so score fusion can be
+tuned later without running any model again.
 """
 from __future__ import annotations
 
@@ -44,15 +48,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app.llm import LlmConfig, config_from_env, list_models, model_is_pulled  # noqa: E402
 from app.pipeline import analyze  # noqa: E402
 from app.scoring import SUSPICIOUS_THRESHOLD, verdict_for  # noqa: E402
-from eval.check_data import load_rows, validate  # noqa: E402
+from eval.check_data import DEFAULT_PATH, load_rows, validate  # noqa: E402
 from eval.llm_cache import CachedJudge  # noqa: E402
 from eval.run_eval import _detection  # noqa: E402
 
 DEFAULT_MODELS = ["gemma3:4b", "qwen3:8b", "llama3.1:8b"]
-DEFAULT_OUT = Path(__file__).resolve().parent / "results" / "llm_compare_dev.json"
+RESULTS_DIR = Path(__file__).resolve().parent / "results"
 
 
 # --- pure helpers (tested without any model) ---------------------------------
+
+
+def default_out(data: Path) -> Path:
+    """Each data file gets its own results file, so one run never overwrites another."""
+    name = "dev" if data.resolve() == DEFAULT_PATH.resolve() else data.stem
+    return RESULTS_DIR / f"llm_compare_{name}.json"
 
 
 def auc(positive_scores: list[float], negative_scores: list[float]) -> float | None:
@@ -109,14 +119,14 @@ def _pct(value) -> str:
     return "  n/a" if value is None else f"{value * 100:4.0f}%"
 
 
-def format_table(results: dict[str, dict]) -> str:
+def format_table(results: dict[str, dict], title: str = "Dev set") -> str:
     names = list(results)
     width = max(14, *(len(n) + 2 for n in names))
 
     def row(label: str, fn) -> str:
         return f"  {label:<34}" + "".join(f"{fn(results[n]):>{width}}" for n in names)
 
-    lines = ["", "Dev set, " + str(next(iter(results.values()))["messages"]) + " messages",
+    lines = ["", title + ", " + str(next(iter(results.values()))["messages"]) + " messages",
              f"  {'':<34}" + "".join(f"{n:>{width}}" for n in names)]
     lines += [
         row("AUC (ranking quality, higher=better)", lambda m: "n/a" if m["auc"] is None else f"{m['auc']:.3f}"),
@@ -163,13 +173,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--limit", type=int, help="only the first N dev messages (quick test)")
     parser.add_argument("--no-cache", action="store_true", help="ignore saved answers")
     parser.add_argument("--errors", action="store_true", help="list the messages each model got wrong")
-    parser.add_argument("--out", default=str(DEFAULT_OUT))
+    parser.add_argument("--data", type=Path, default=DEFAULT_PATH, help="CSV file of messages")
+    parser.add_argument("--out", help="results file (default: named after the data file)")
     args = parser.parse_args(argv)
 
-    rows = load_rows()
+    rows = load_rows(args.data)
     problems = validate(rows)
     if problems:
-        print("data/messages.csv has problems, fix them first:\n  " + "\n  ".join(problems))
+        print(f"{args.data} has problems, fix them first:\n  " + "\n  ".join(problems))
         return 1
     rows = [r for r in rows if r["split"] == "dev"]
     if args.limit:
@@ -218,11 +229,11 @@ def main(argv: list[str] | None = None) -> int:
         print("No model was run.")
         return 1
 
-    print(format_table(results))
-    out = Path(args.out)
+    out = Path(args.out) if args.out else default_out(args.data)
+    print(format_table(results, "Dev set" if args.data.resolve() == DEFAULT_PATH.resolve() else args.data.name))
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({
-        "split": "dev", "messages": len(rows),
+        "split": "dev", "data": args.data.name, "messages": len(rows),
         "base_scores": {r["id"]: b for r, b in zip(rows, base_scores)},
         "summary": results, "per_message": per_message,
     }, indent=2, ensure_ascii=False), encoding="utf-8")

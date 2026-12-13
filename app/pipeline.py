@@ -3,8 +3,8 @@
 Having one place that turns text into a result means the accuracy numbers we
 report are the numbers the real app gives.
 
-Status (Dec 15): rules, the link checker and the local AI judge (app/llm.py)
-all run. Real score fusion comes on Dec 17. Until then the message score is
+Status: rules, the link checker and the local AI judge (app/llm.py)
+all run. Real score fusion is not written yet. Until then the message score is
 simply the riskiest engine that ran, which means the AI judge can raise a
 verdict but can never lower one. Keep that property when fusion is written:
 a scam message can try to talk the model into answering "not a scam".
@@ -39,7 +39,7 @@ def analyze(text: str, judge: Optional[Judge] = _USE_DEFAULT_JUDGE) -> AnalyzeRe
         llm=ai.score if ai is not None else None,
     )
 
-    # Interim fusion: the riskiest engine that ran. Replaced on Dec 17.
+    # Interim fusion: the riskiest engine that ran.
     ran = [value for value in (engines.rules, engines.url, engines.llm) if value is not None]
     score = max(ran) if ran else 0.0
     verdict = verdict_for(score)

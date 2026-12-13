@@ -7,11 +7,11 @@ Run it from the project folder:
     python eval/run_eval.py --model gemma3:4b  # add the local AI judge (needs Ollama)
     python eval/run_eval.py --model gemma3:4b --engine llm   # the AI judge alone
     python eval/run_eval.py --errors           # also list every mistake
-    python eval/run_eval.py --out eval/results/dev_dec13.json
+    python eval/run_eval.py --out eval/results/my_run.json
 
 The dev set is the only set you tune on. The locked test set is refused unless
-you pass --final, and you should do that once, on Dec 20, after the rules and
-weights are frozen. Never change a rule after looking at a test-set result.
+you pass --final, and you should do that once, after the rules and weights
+are frozen. Never change a rule after looking at a test-set result.
 
 What the numbers mean
 ---------------------
@@ -228,12 +228,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--errors", action="store_true", help="list every mistake")
     parser.add_argument("--out", help="also save the numbers as JSON to this path")
     parser.add_argument("--final", action="store_true",
-                        help="required to run the locked test set. Do this once, on Dec 20.")
+                        help="required to run the locked test set. Do this once, at the very end.")
     args = parser.parse_args(argv)
 
     if args.split == "test" and not args.final:
         print("The test set is locked. Tuning on it makes the final numbers meaningless.\n"
-              "Run it once, on Dec 20, after everything is frozen:\n"
+              "Run it once, after everything is frozen:\n"
               "    python eval/run_eval.py --split test --final")
         return 2
 
