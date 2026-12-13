@@ -23,6 +23,14 @@ MAX_MESSAGE_CHARS = 5000
 class AnalyzeRequest(BaseModel):
     text: str = Field(..., max_length=MAX_MESSAGE_CHARS)
 
+    @field_validator("text", mode="before")
+    @classmethod
+    def replace_broken_characters(cls, value):
+        """Half of an emoji, left by a bad copy, would otherwise crash the request."""
+        if isinstance(value, str):
+            return value.encode("utf-16", "surrogatepass").decode("utf-16", "replace")
+        return value
+
     @field_validator("text")
     @classmethod
     def text_must_not_be_blank(cls, value: str) -> str:

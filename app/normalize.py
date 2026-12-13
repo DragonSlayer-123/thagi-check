@@ -26,6 +26,11 @@ _LATIN_LETTER_RE = re.compile(r"[a-z]")
 _ZERO_WIDTH_RE = re.compile(r"[​‌‍⁠﻿]")
 _WHITESPACE_RE = re.compile(r"\s+")
 
+# An invisible character is only suspicious where normal writing never puts one.
+# Nepali uses the joiners U+200C and U+200D (as in पुर्\u200dयाउन), and so do emoji.
+_HIDDEN_IN_LATIN_RE = re.compile(r"[A-Za-z0-9][\u200b\u200c\u200d\u2060\ufeff]+(?=[A-Za-z0-9])")
+_HIDDEN_IN_NEPALI_RE = re.compile(r"[\u0900-\u097f][\u200b\u2060]+(?=[\u0900-\u097f])")
+
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 
 # --- links -------------------------------------------------------------------
@@ -37,19 +42,22 @@ _COMMON_TLDS = (
 )
 
 # Links that start with http(s):// or www.
-_URL_WITH_PREFIX_RE = re.compile(r"(?i)\b(?:https?://|www\.)[^\s<>\"'`]+")
+# Nepali is often written straight against a link, with no space before or after.
+_URL_WITH_PREFIX_RE = re.compile(r"(?i)(?:\b|(?<=[\u0900-\u097f]))(?:https?://|www\.)[^\s<>\"'`]+")
 
 # Bare links such as bit.ly/abc or esewa-verify.top/login. The lookbehind stops
 # the match from starting in the middle of an email address or a longer word.
 _URL_BARE_RE = re.compile(
-    r"(?i)(?<![@\w.\-/])"
+    r"(?i)(?:(?<![@\w.\-/])|(?<=[\u0900-\u097f]))"
     r"[a-z0-9](?:[a-z0-9\-]*[a-z0-9])?"
     r"(?:\.[a-z0-9](?:[a-z0-9\-]*[a-z0-9])?)*"
-    rf"\.(?:{_COMMON_TLDS})\b"
+    rf"\.(?:{_COMMON_TLDS})(?:\b|(?=[\u0900-\u097f]))"
     r"(?:/[^\s<>\"'`]*)?"
 )
 
-_TRAILING_PUNCTUATION = ".,;:!?)]}'\"।॥"
+_TRAILING_PUNCTUATION = ".,;:!?)]}'\"।॥’”"
+# A Nepali word stuck to the end of a link, such as the "मा" in "bit.ly/abcमा".
+_GLUED_NEPALI_RE = re.compile(r"(?<=[A-Za-z0-9])[\u0900-\u097f]+$")
 
 # --- Romanized Nepali --------------------------------------------------------
 
@@ -117,7 +125,8 @@ class Normalized:
 # --- helpers -----------------------------------------------------------------
 
 def _clean_url(url: str) -> str:
-    return url.rstrip(_TRAILING_PUNCTUATION)
+    url = url.rstrip(_TRAILING_PUNCTUATION)
+    return _GLUED_NEPALI_RE.sub("", url).rstrip(_TRAILING_PUNCTUATION)
 
 
 def extract_urls(text: str) -> list[str]:
@@ -180,9 +189,9 @@ def normalize(raw: str) -> Normalized:
 
     text = unicodedata.normalize("NFKC", original)
 
-    if _ZERO_WIDTH_RE.search(text):
+    if _HIDDEN_IN_LATIN_RE.search(text) or _HIDDEN_IN_NEPALI_RE.search(text):
         flags.append("zero_width_chars")
-        text = _ZERO_WIDTH_RE.sub("", text)
+    text = _ZERO_WIDTH_RE.sub("", text)
 
     text = text.translate(_DEVANAGARI_DIGITS)
     text = text.lower()
