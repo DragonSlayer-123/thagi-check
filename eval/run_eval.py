@@ -4,8 +4,8 @@ Run it from the project folder:
 
     python eval/run_eval.py                    # dev set, whole app
     python eval/run_eval.py --engine rules     # dev set, rules only
-    python eval/run_eval.py --model gemma3:4b  # add the local AI judge (needs Ollama)
-    python eval/run_eval.py --model gemma3:4b --engine llm   # the AI judge alone
+    python eval/run_eval.py --model llama3.1:8b  # add the local AI judge (needs Ollama)
+    python eval/run_eval.py --model llama3.1:8b --engine llm   # the AI judge alone
     python eval/run_eval.py --errors           # also list every mistake
     python eval/run_eval.py --out eval/results/my_run.json
 
@@ -224,7 +224,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Accuracy report for Thagi Check.")
     parser.add_argument("--split", choices=["dev", "test"], default="dev")
     parser.add_argument("--engine", choices=ENGINES, default="all")
-    parser.add_argument("--model", help="turn on the local AI judge with this Ollama model, e.g. gemma3:4b")
+    parser.add_argument("--model", help="turn on the local AI judge with this Ollama model, e.g. llama3.1:8b")
     parser.add_argument("--errors", action="store_true", help="list every mistake")
     parser.add_argument("--out", help="also save the numbers as JSON to this path")
     parser.add_argument("--final", action="store_true",
@@ -257,7 +257,7 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         judge = CachedJudge(config)
     elif args.engine == "llm":
-        print("--engine llm needs --model, for example: --model gemma3:4b")
+        print("--engine llm needs --model, for example: --model llama3.1:8b")
         return 1
 
     selected = [row for row in rows if row["split"] == args.split]

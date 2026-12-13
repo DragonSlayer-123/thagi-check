@@ -27,7 +27,7 @@ the link checker already reached. Any score fusion must keep that property.
 Settings (environment variables, all optional)
 ----------------------------------------------
     THAGI_LLM            "auto" (default, use it if Ollama answers) or "off"
-    THAGI_LLM_MODEL      model tag, default gemma3:4b
+    THAGI_LLM_MODEL      model tag, default llama3.1:8b
     OLLAMA_HOST          default http://127.0.0.1:11434
     THAGI_LLM_TIMEOUT    seconds to wait for one answer, default 25
 
@@ -44,7 +44,7 @@ import urllib.request
 from dataclasses import dataclass, field
 from urllib.parse import urlsplit
 
-DEFAULT_MODEL = "gemma3:4b"
+DEFAULT_MODEL = "llama3.1:8b"
 DEFAULT_HOST = "http://127.0.0.1:11434"
 DEFAULT_TIMEOUT = 25.0
 PROMPT_VERSION = "v1"          # bump when the prompt changes, so cached answers are not reused

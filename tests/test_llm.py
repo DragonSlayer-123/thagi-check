@@ -22,7 +22,7 @@ def cfg(fake=None, **kw) -> LlmConfig:
 
 def test_defaults():
     c = config_from_env({})
-    assert c.enabled and c.model == "gemma3:4b" and c.host == "http://127.0.0.1:11434"
+    assert c.enabled and c.model == "llama3.1:8b" and c.host == "http://127.0.0.1:11434"
     assert c.allow_remote is False
 
 

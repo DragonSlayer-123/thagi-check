@@ -26,7 +26,7 @@ class FakeOllama:
 
     def __init__(self) -> None:
         self.requests: list[tuple[str, dict]] = []
-        self.models = ["gemma3:4b"]
+        self.models = ["gemma3:4b", llm.DEFAULT_MODEL]
         self.reply = {"scam_probability": 0.9, "scam_type": "otp_phishing", "reasons": ["Asks for an OTP."]}
         self.raw_content: str | None = None    # send this text instead of the JSON reply
         self.chat_status = 200
