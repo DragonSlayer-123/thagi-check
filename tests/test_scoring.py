@@ -1,6 +1,6 @@
 import pytest
 
-from app.scoring import advice_for, clamp, verdict_for
+from app.scoring import MODEL_CAP, advice_for, clamp, fuse, verdict_for
 
 
 @pytest.mark.parametrize(
@@ -37,3 +37,29 @@ def test_no_red_flags_advice_never_claims_safety():
 def test_every_verdict_includes_otp_advice():
     for verdict in ("likely_scam", "suspicious", "no_red_flags"):
         assert any("OTP" in line for line in advice_for(verdict))
+
+
+def test_the_model_alone_can_only_reach_suspicious():
+    assert fuse(0.0, None, 1.0) == MODEL_CAP
+    assert verdict_for(fuse(0.0, None, 0.98)) == "suspicious"
+
+
+def test_the_model_and_another_engine_agreeing_reach_likely_scam():
+    assert verdict_for(fuse(0.35, None, 0.95)) == "likely_scam"
+    assert verdict_for(fuse(0.0, 0.40, 0.95)) == "likely_scam"
+
+
+def test_a_weak_model_score_changes_nothing():
+    assert fuse(0.35, None, 0.39) == 0.35
+    assert fuse(0.55, 0.2, None) == 0.55
+
+
+@pytest.mark.parametrize("rules", [0.0, 0.15, 0.35, 0.55, 0.7, 0.93, 1.0])
+def test_fusion_never_lowers_and_never_leaves_the_range(rules):
+    previous = rules
+    for llm in (None, 0.0, 0.2, 0.4, 0.65, 0.98, 1.0):
+        score = fuse(rules, None, llm)
+        assert rules <= score <= 1.0
+        if llm is not None:
+            assert score >= previous
+            previous = score

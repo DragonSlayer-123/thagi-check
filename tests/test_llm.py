@@ -215,10 +215,11 @@ def test_the_judge_can_raise_a_verdict_the_rules_missed():
     text = "You have a pending message from our records office. Please reply to receive it."
     assert analyze(text, judge=None).verdict == "no_red_flags"
     result = analyze(text, judge=fake_judge(0.85, "other", ["Vague message asking you to reply."]))
-    assert result.verdict == "likely_scam"
+    assert result.verdict == "suspicious"  # never "likely_scam" on the model alone
     assert result.engines.llm == 0.85
     assert "AI note: Vague message asking you to reply." in result.reasons
     assert "test-model" in result.notes[0] and "PARTIAL" not in result.notes[0]
+    assert any("AI model alone" in reason for reason in result.reasons)
 
 
 def test_the_judge_can_never_lower_a_verdict():
@@ -252,7 +253,7 @@ def test_api_uses_the_local_model_when_it_is_running(fake_ollama, monkeypatch):
     fake_ollama.reply = {"scam_probability": 0.88, "scam_type": "fake_job", "reasons": ["Wants a fee for a job."]}
     body = client.post("/analyze", json={"text": "Interested in work? Reply for details."}).json()
     assert body["engines"]["llm"] == 0.88
-    assert body["verdict"] == "likely_scam"
+    assert body["verdict"] == "suspicious"
     assert "PARTIAL" not in body["notes"][0]
     assert client.get("/status").json()["llm"]["available"] is True
 
