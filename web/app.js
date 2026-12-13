@@ -7,6 +7,8 @@ const EXAMPLES = {
   code: "639204 is your sign-in code. Our staff will never ask for it. Do not share it with anyone.",
 };
 
+const MAX_CHARACTERS = 5000;   // the server's limit
+
 const $ = (id) => document.getElementById(id);
 const form = $("form");
 const message = $("message");
@@ -80,6 +82,7 @@ function render(data) {
   $("meter").replaceChildren(...Array.from({ length: 10 }, (_, i) => element("span", undefined, i < filled ? "on" : "")));
 
   $("partial").hidden = data.engines.llm !== null;
+  if (data.engines.llm !== null) $("model-off").hidden = true;   // it has started since the page loaded
 
   const nepali = language === "ne";
   const reasons = nepali ? data.reasons_ne : data.reasons;
@@ -121,6 +124,12 @@ async function check() {
   if (!text.trim()) {
     showError("empty");
     message.focus();
+    return;
+  }
+  // Counted the same way as the server. The box never cuts a message short,
+  // because the part that gets cut could be the dangerous link.
+  if ([...text].length > MAX_CHARACTERS) {
+    showError("too_long");
     return;
   }
   const mine = requestNumber;
