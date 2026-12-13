@@ -5,13 +5,25 @@ Paste a message, get a verdict, a risk score, the likely scam type and plain-lan
 
 > Status: work in progress. Built solo for **GenHacks 2026** (AI, Agentic Systems, Cybersecurity and Dev Tools track).
 >
-> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, rule engine v1, `/analyze` API, an accuracy script (`eval/run_eval.py`) and a labeled dataset (`data/messages.csv`, synthetic). The local AI judge (Ollama, Llama 3.1 8B) is built; proper score fusion is next.
+> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, rule engine v1, `/analyze` API, an accuracy script (`eval/run_eval.py`) and a labeled dataset (`data/messages.csv`, synthetic). The local AI judge (Ollama, Llama 3.1 8B) and score fusion are built; the web interface is next.
 
 ## Planned approach
 - Pattern rules for common Nepal scam types (fake jobs, prize/lottery, OTP phishing, parcel scams)
 - Link checker for look-alike eSewa, Khalti, bank and Daraz domains
 - Local LLM judge (Ollama) so private messages never leave the device
 - Score fusion with an honest "no red flags found" result. The tool never says a message is "safe".
+
+## How the score is made
+The rules, the link checker and the AI judge each give a score from 0 to 1.
+- The starting point is the higher of the rules score and the link score.
+- The AI judge can only add to it, so a message cannot talk the model into a safer result.
+- On its own the AI judge can reach **suspicious**, never **likely scam**. That needs the rules or links to see something too.
+
+| Score | Verdict |
+|---|---|
+| 0.70 and up | likely scam |
+| 0.40 to below 0.70 | suspicious |
+| below 0.40 | no red flags found |
 
 ## Run it
 You need Python 3.10 or newer. Run these from the project folder.
@@ -43,6 +55,7 @@ python -m pytest                  # run the tests
 python eval/check_data.py         # check the dataset
 python eval/run_eval.py --errors  # accuracy on the dev set, with every mistake listed
 python eval/run_eval.py --model llama3.1:8b   # same, with the local AI judge
+python eval/fusion_report.py      # fusion against "highest score wins", needs no model
 ```
 
 ## Local AI judge (optional but recommended)
