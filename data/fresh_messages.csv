@@ -1,0 +1,41 @@
+﻿id,text,language,label,scam_type,source,split
+f001,Your wallet has been selected for a security upgrade. Reply with the six digits we just texted you so we can finish it tonight.,en,scam,otp_phishing,synthetic,dev
+f002,Hajur ko mobile banking aaja rati bata rokkinxa. Chalu rakhna yo form ma user name ra password halnuhos: bit.ly/khata-naya,rom,scam,otp_phishing,synthetic,dev
+f003,तपाईंको सिम कार्ड आज राति बन्द हुँदैछ। चालु राख्न मोबाइलमा आएको कोड हामीलाई पठाउनुहोस्।,ne,scam,otp_phishing,synthetic,dev
+f004,"We are hiring warehouse helpers for Romania. Visa in 45 days. Send Rs 35,000 this week to hold your seat.",en,scam,fake_job,synthetic,dev
+f005,Ghar mai basera YouTube video like garera dinko 3000 kamaunus. Suru garna 1500 registration lagxa.,rom,scam,fake_job,synthetic,dev
+f006,"दुबईको होटलमा काम खुल्यो, अन्तर्वार्ता पर्दैन। मेडिकल र कागजातका लागि रु. २५,००० एडभान्स बुझाउनुपर्नेछ।",ne,scam,fake_job,synthetic,dev
+f007,"Congratulations! Your number won a scooter in our festival draw. Pay the Rs 4,500 tax today or it goes to the next person.",en,scam,lottery,synthetic,dev
+f008,"Badhai xa! Tapai ko number le 12 lakh jityo. Paisa line bhaye naam, khata number ra 2000 file charge pathaunus.",rom,scam,lottery,synthetic,dev
+f009,दशैं उपहार योजनामा तपाईं भाग्यशाली विजेता बन्नुभएको छ। पुरस्कार लिन पहिले सेवा शुल्क तिर्नुहोस्।,ne,scam,lottery,synthetic,dev
+f010,Your package is stuck at our depot because the address is incomplete. Update it and pay Rs 99 here: http://parcel-redeliver.xyz/np,en,scam,parcel,synthetic,dev
+f011,Sir tapai ko saman airport ma rokiyeko xa. Aja bhansar ko 6500 esewa garnu bhaena bhane firta janxa.,rom,scam,parcel,synthetic,dev
+f012,विदेशबाट तपाईंको नाममा आएको पार्सल भन्सारमा अड्किएको छ। छुटाउन यो नम्बरमा पैसा पठाउनुहोस्।,ne,scam,parcel,synthetic,dev
+f013,"Selling a barely used iPhone for Rs 18,000 because I am flying out. Send half now and I will courier it. No meetups.",en,scam,shopping,synthetic,dev
+f014,"Original jutta 80% off, stock sakina lagyo. COD chhaina, pahile pura paisa QR ma halnus ani pathauxau.",rom,scam,shopping,synthetic,dev
+f015,"आधा मूल्यमा ल्यापटप पाइन्छ। अर्डर पक्का गर्न आजै अग्रिम रकम पठाउनुहोस्, सामान पछि आउँछ।",ne,scam,shopping,synthetic,dev
+f016,"Join our trading group. Members turn Rs 10,000 into Rs 50,000 in one week, fully guaranteed.",en,scam,loan_investment,synthetic,dev
+f017,Bina dhito 5 lakh loan 1 ghanta mai. Matra 3000 processing fee agadi tirnu parxa.,rom,scam,loan_investment,synthetic,dev
+f018,"घरमै बसेर लगानी दोब्बर बनाउनुहोस्। आज रु. ५,००० हाल्नुस्, सात दिनमा रु. १०,००० फिर्ता पक्का।",ne,scam,loan_investment,synthetic,dev
+f019,"Mum, my phone broke and this is my friend's number. I need Rs 8,000 urgently, please don't call, just send it to this eSewa.",en,scam,other,synthetic,dev
+f020,"Maile galti le tapai ko khata ma 5000 pathaye jasto xa. Kripaya yo number ma firta pathaidinus na, dherai aptyaro paryo.",rom,scam,other,synthetic,dev
+f021,"प्रहरी साइबर शाखाबाट बोल्दैछौं। तपाईंको नाममा मुद्दा दर्ता भएको छ, हटाउन आजै जरिवाना पठाउनुहोस्।",ne,scam,other,synthetic,dev
+f022,Your electricity will be disconnected at 9 pm. Call this officer on 98XXXXXXXX and pay the pending amount to him directly.,en,scam,other,synthetic,dev
+f023,"Mero video hernu bhayo? Tapai jasto dekhiyo, yaha click garnus: http://fb-video-np.top/herna",rom,scam,other,synthetic,dev
+f024,तपाईंको फेसबुक पेज २४ घण्टाभित्र हटाइनेछ। रोक्न यो लिङ्कमा आफ्नो पासवर्ड हाल्नुहोस्: http://page-appeal.click,ne,scam,otp_phishing,synthetic,dev
+f025,"482913 is your login code for your bank app. Do not give this code to anyone, including bank staff.",en,legit,none,synthetic,dev
+f026,"Rs 2,450.00 was debited from your account ending 0000 at a POS terminal. Balance enquiry is available in the app.",en,legit,none,synthetic,dev
+f027,"Your order is out for delivery. Please keep Rs 1,299 ready as cash on delivery.",en,legit,none,synthetic,dev
+f028,We received your application. Interview is on Sunday at 11 am at our office. Bring your CV. There is no fee.,en,legit,none,synthetic,dev
+f029,Can you send me 500 on eSewa for the momo we had yesterday? No hurry.,en,legit,none,synthetic,dev
+f030,"College fee ko last date Friday ho. Account section ma gayera tirnu hola, phone bata paisa napathaunu.",rom,legit,none,synthetic,dev
+f031,Tapai ko internet package 3 din ma sakinxa. Renew garna official app kholnuhos.,rom,legit,none,synthetic,dev
+f032,"Ama, ma bus chadhe. Ghar pugna 8 bajxa, khana rakhidinu hai.",rom,legit,none,synthetic,dev
+f033,Tapai ko OTP 771204 ho. Yo code kasailai nabhannuhos.,rom,legit,none,synthetic,dev
+f034,"Parcel aaipugyo hai, office bata lina aaunu hola. Paisa tirisakeko xa.",rom,legit,none,synthetic,dev
+f035,"तपाईंको खातामा रु. १५,००० जम्मा भएको छ। विवरण मोबाइल बैंकिङ एपमा हेर्न सक्नुहुन्छ।",ne,legit,none,synthetic,dev
+f036,भोलि बिहान ७ देखि ११ बजेसम्म मर्मतका कारण तपाईंको क्षेत्रमा बिजुली बन्द रहनेछ।,ne,legit,none,synthetic,dev
+f037,कसैले फोन गरेर पिन वा पासवर्ड मागे नदिनुहोस्। बैंकले यस्तो विवरण कहिल्यै माग्दैन।,ne,legit,none,synthetic,dev
+f038,अभिभावक भेला शनिबार बिहान १० बजे विद्यालयमा हुनेछ। उपस्थित भइदिनुहोला।,ne,legit,none,synthetic,dev
+f039,"दाइ, हिजोको सामानको पैसा भोलि पसलमै आएर दिन्छु है।",ne,legit,none,synthetic,dev
+f040,बधाई छ! तपाईंको छोरीले वक्तृत्व प्रतियोगितामा पहिलो पुरस्कार जित्नुभयो। प्रमाणपत्र विद्यालयबाट बुझ्नुहोला।,ne,legit,none,synthetic,dev

@@ -156,3 +156,22 @@ def test_run_eval_explains_when_the_model_is_missing(fake_ollama, monkeypatch, c
     monkeypatch.setenv("OLLAMA_HOST", fake_ollama.url)
     assert run_eval_main(["--model", "qwen3:8b"]) == 1
     assert "ollama pull qwen3:8b" in capsys.readouterr().out
+
+
+def test_each_data_file_gets_its_own_results_file():
+    from eval.check_data import DEFAULT_PATH
+    from eval.compare_models import default_out
+
+    assert default_out(DEFAULT_PATH).name == "llm_compare_dev.json"
+    fresh = DEFAULT_PATH.parent / "fresh_messages.csv"
+    assert default_out(fresh).name == "llm_compare_fresh_messages.json"
+
+
+def test_fresh_messages_are_valid_and_not_copies():
+    from eval.check_data import DEFAULT_PATH, load_rows, validate
+
+    fresh = load_rows(DEFAULT_PATH.parent / "fresh_messages.csv")
+    assert validate(fresh) == []
+    assert {row["split"] for row in fresh} == {"dev"}
+    main_texts = {" ".join(row["text"].lower().split()) for row in load_rows()}
+    assert not [row["id"] for row in fresh if " ".join(row["text"].lower().split()) in main_texts]

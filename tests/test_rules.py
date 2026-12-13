@@ -181,7 +181,7 @@ def test_legit_dev_messages_are_not_flagged():
     assert metrics["detection"]["false_positive_rate"] <= 0.05
 
 
-# --- v2 regression tests (Dec 14) --------------------------------------------
+# --- v2 regression tests ------------------------------------------------------
 # Each one guards a mistake found on messages written after the rules were frozen.
 
 def test_nepali_money_with_a_dotted_rupee_sign_is_still_matched():
