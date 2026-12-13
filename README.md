@@ -62,6 +62,7 @@ python -m pytest                  # run the tests
 python eval/check_data.py         # check the dataset
 python eval/run_eval.py --errors  # accuracy on the dev set, with every mistake listed
 python eval/run_eval.py --model llama3.1:8b   # same, with the local AI judge
+python eval/final_eval.py          # final test set run, once only
 python eval/fusion_report.py      # fusion against "highest score wins", needs no model
 ```
 
