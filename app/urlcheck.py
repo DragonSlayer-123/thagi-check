@@ -176,6 +176,17 @@ def _is_ip_like(host: str) -> bool:
     return bool(re.fullmatch(r"\d{8,10}|0x[0-9a-f]{6,8}", host))
 
 
+def _is_this_computer(host: str) -> bool:
+    """True for addresses that only reach the reader's own device."""
+    if host == "localhost":
+        return True
+    try:
+        address = ipaddress.ip_address(host)
+    except ValueError:
+        return False
+    return address.is_loopback or address.is_unspecified
+
+
 def _is_official(host: str, official: frozenset[str]) -> bool:
     return any(host == domain or host.endswith("." + domain) for domain in official)
 
@@ -241,7 +252,7 @@ def check_url(url: str) -> LinkFinding:
     """Analyse one link. Never raises, whatever the input looks like."""
     host, path, scheme, had_userinfo, ok = _split(url)
     finding = LinkFinding(url=url, host=host)
-    if not ok:
+    if not ok or _is_this_computer(host):   # it cannot lead to anyone else's site
         return finding
 
     flags: list[str] = []

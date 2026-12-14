@@ -93,3 +93,15 @@ def test_the_same_reason_is_shown_once():
 @pytest.mark.parametrize("host", ["http://[", "[::1"])
 def test_a_badly_written_ollama_address_does_not_crash(host):
     assert llm.judge("hello", llm.LlmConfig(host=host)) is None
+
+
+@pytest.mark.parametrize("link", [
+    "http://127.0.0.1:8000", "http://127.0.0.1:8000/docs", "http://localhost:8000/login", "http://[::1]:8000",
+])
+def test_links_to_this_computer_are_not_flagged(link):
+    assert analyze(link, judge=None).score == 0
+
+
+@pytest.mark.parametrize("link", ["http://192.168.1.1/login", "http://localhost.esewa-verify.top/login"])
+def test_other_addresses_are_still_flagged(link):
+    assert check_url(link).flags
