@@ -1,0 +1,236 @@
+{
+  "model": "llama3.1:8b",
+  "prompt_version": "v1",
+  "model_cap": 0.65,
+  "commit": "3d40b5dab6205d948b28d58d115795485b201b93",
+  "test_set_sha256": "1b58bf0bce7aa27dcc049100c6ca5d2c48ec17749ab1c8fa8293bdb96a8de46d",
+  "messages": 38,
+  "runs": {
+    "rules_and_links": {
+      "metrics": {
+        "messages": 38,
+        "detection": {
+          "tp": 23,
+          "fp": 0,
+          "fn": 1,
+          "tn": 14,
+          "precision": 1.0,
+          "recall": 0.9583333333333334,
+          "f1": 0.9787234042553191,
+          "false_positive_rate": 0.0
+        },
+        "scam_recall_as_likely_scam": 0.9090909090909091,
+        "legit_called_likely_scam": 0,
+        "scam_type_accuracy_among_caught": 0.9090909090909091,
+        "confusion": {
+          "scam": {
+            "likely_scam": 20,
+            "suspicious": 2,
+            "no_red_flags": 0
+          },
+          "suspicious": {
+            "likely_scam": 0,
+            "suspicious": 1,
+            "no_red_flags": 1
+          },
+          "legit": {
+            "likely_scam": 0,
+            "suspicious": 0,
+            "no_red_flags": 14
+          }
+        },
+        "by_language": {
+          "en": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3,
+            "precision": 1.0,
+            "recall": 0.9090909090909091,
+            "f1": 0.9523809523809523,
+            "false_positive_rate": 0.0
+          },
+          "ne": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "tn": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0
+          },
+          "rom": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "tn": 10,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0
+          }
+        },
+        "by_scam_type": {
+          "fake_job": {
+            "messages": 5,
+            "flagged": 5,
+            "likely_scam": 4
+          },
+          "loan_investment": {
+            "messages": 3,
+            "flagged": 3,
+            "likely_scam": 3
+          },
+          "lottery": {
+            "messages": 3,
+            "flagged": 3,
+            "likely_scam": 2
+          },
+          "other": {
+            "messages": 1,
+            "flagged": 1,
+            "likely_scam": 1
+          },
+          "otp_phishing": {
+            "messages": 4,
+            "flagged": 4,
+            "likely_scam": 4
+          },
+          "parcel": {
+            "messages": 3,
+            "flagged": 3,
+            "likely_scam": 3
+          },
+          "shopping": {
+            "messages": 3,
+            "flagged": 3,
+            "likely_scam": 3
+          }
+        }
+      },
+      "mistakes": [
+        {
+          "id": "m097",
+          "kind": "MISS",
+          "label": "suspicious",
+          "verdict": "no_red_flags",
+          "score": 0.35
+        }
+      ]
+    },
+    "whole_app": {
+      "metrics": {
+        "messages": 38,
+        "detection": {
+          "tp": 24,
+          "fp": 1,
+          "fn": 0,
+          "tn": 13,
+          "precision": 0.96,
+          "recall": 1.0,
+          "f1": 0.9795918367346939,
+          "false_positive_rate": 0.07142857142857142
+        },
+        "scam_recall_as_likely_scam": 1.0,
+        "legit_called_likely_scam": 0,
+        "scam_type_accuracy_among_caught": 0.9090909090909091,
+        "confusion": {
+          "scam": {
+            "likely_scam": 22,
+            "suspicious": 0,
+            "no_red_flags": 0
+          },
+          "suspicious": {
+            "likely_scam": 2,
+            "suspicious": 0,
+            "no_red_flags": 0
+          },
+          "legit": {
+            "likely_scam": 0,
+            "suspicious": 1,
+            "no_red_flags": 13
+          }
+        },
+        "by_language": {
+          "en": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "tn": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0
+          },
+          "ne": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "tn": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0
+          },
+          "rom": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 0,
+            "tn": 9,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091,
+            "false_positive_rate": 0.1
+          }
+        },
+        "by_scam_type": {
+          "fake_job": {
+            "messages": 5,
+            "flagged": 5,
+            "likely_scam": 5
+          },
+          "loan_investment": {
+            "messages": 3,
+            "flagged": 3,
+            "likely_scam": 3
+          },
+          "lottery": {
+            "messages": 3,
+            "flagged": 3,
+            "likely_scam": 3
+          },
+          "other": {
+            "messages": 1,
+            "flagged": 1,
+            "likely_scam": 1
+          },
+          "otp_phishing": {
+            "messages": 4,
+            "flagged": 4,
+            "likely_scam": 4
+          },
+          "parcel": {
+            "messages": 3,
+            "flagged": 3,
+            "likely_scam": 3
+          },
+          "shopping": {
+            "messages": 3,
+            "flagged": 3,
+            "likely_scam": 3
+          }
+        }
+      },
+      "mistakes": [
+        {
+          "id": "m051",
+          "kind": "FALSE ALARM",
+          "label": "legit",
+          "verdict": "suspicious",
+          "score": 0.65
+        }
+      ]
+    }
+  }
+}

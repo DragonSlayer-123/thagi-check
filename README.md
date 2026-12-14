@@ -1,26 +1,47 @@
 # Thagi Check
 
-A scam detector for messages and links in **Nepali (Devanagari), Romanized Nepali and English**.
-Paste a message, get a verdict, a risk score, the likely scam type and plain-language reasons.
+A scam checker for messages and links in **Nepali (Devanagari), Romanized Nepali and English**.
+Paste a message and get a verdict, a risk score, the likely scam type, the reasons and what to do next.
+It runs on your own computer, and messages are not saved or sent to an outside AI service.
 
-> Status: work in progress. Built solo for **GenHacks 2026** (AI, Agentic Systems, Cybersecurity and Dev Tools track).
->
-> Built so far: text normalizer (Devanagari, Romanized Nepali, English), link checker, rule engine v1, `/analyze` API, an accuracy script (`eval/run_eval.py`) and a labeled dataset (`data/messages.csv`, synthetic). The local AI judge (Ollama, Llama 3.1 8B) and score fusion are built, and so is the web page in English and Nepali.
+Built solo for **GenHacks 2026** (AI, Agentic Systems, Cybersecurity and Dev Tools track).
 
-## Planned approach
-- Pattern rules for common Nepal scam types (fake jobs, prize/lottery, OTP phishing, parcel scams)
-- Link checker for look-alike eSewa, Khalti, bank and Daraz domains
-- Local LLM judge (Ollama) so private messages never leave the device
-- Score fusion with an honest "no red flags found" result. The tool never says a message is "safe".
+![A message checked in English](docs/screenshots/english.png)
+![The same result in Nepali](docs/screenshots/nepali.png)
 
-## The web page
-- Paste box, three example messages, and a verdict card with the score, reasons, advice and any links found (shown as text, never clickable).
-- **English and Nepali.** The button at the top right switches at once, without checking again. The AI judge's own notes stay in English.
-- Everything, including the font, is served by the app, so the page loads nothing from other sites.
+## Why
+Scam messages in Nepal often arrive as fake prizes, job offers, parcel fees, or requests for an OTP, PIN or password, and they are written in Nepali, in Nepali with English letters, or in English. Thagi Check is for the moment before you reply, click or pay.
 
-Page text is in `web/i18n.json`. Nepali for the reasons and advice is in `app/nepali.py`.
+## What it does
+- **Three checks on every message:** 28 pattern rules, 14 link checks and a local AI model.
+- **Three verdicts:** likely scam, suspicious, or no red flags found. It never says a message is "safe".
+- **Explains itself:** plain reasons, advice, and each link shown as text so it cannot be clicked.
+- **English and Nepali** page, switched without checking again.
+- **Still works without the AI model**, using the rules and link checks, and says the result is partial.
 
-## How the score is made
+## How it works
+```mermaid
+flowchart TD
+    A[Pasted message] --> B[Normalize text and find links]
+    B --> C[Pattern rules]
+    B --> D[Link checker]
+    B --> E[Local AI model in Ollama]
+    C --> F[Score fusion]
+    D --> F
+    E --> F
+    F --> G[Verdict, score, reasons and advice]
+```
+
+| Part | File | Job |
+|---|---|---|
+| Normalizer | `app/normalize.py` | Cleans the text, finds links, guesses the language |
+| Rules | `app/rules.py` | Looks for known scam patterns |
+| Link checker | `app/urlcheck.py` | Reads each link's address for look-alike brands and other tricks. It never opens the link |
+| AI judge | `app/llm.py` | Asks Llama 3.1 8B through Ollama, on this computer only |
+| Fusion | `app/scoring.py` | Combines the three scores |
+| Web page and API | `app/main.py`, `web/` | FastAPI serving plain HTML, CSS and JavaScript |
+
+### How the score is made
 The rules, the link checker and the AI judge each give a score from 0 to 1.
 - The starting point is the higher of the rules score and the link score.
 - The AI judge can only add to it, so a message cannot talk the model into a safer result.
@@ -31,6 +52,50 @@ The rules, the link checker and the AI judge each give a score from 0 to 1.
 | 0.70 and up | likely scam |
 | 0.40 to below 0.70 | suspicious |
 | below 0.40 | no red flags found |
+
+## Results
+All messages used here are synthetic, drafted with an AI tool. None is a real private message. "Flagged" means suspicious or likely scam.
+
+**Development set, 170 messages.** The rules were improved by looking at these, so the numbers are optimistic.
+
+| | Rules and links only | With the AI model |
+|---|---|---|
+| Scam or suspicious messages flagged | 95 of 97 | 95 of 97 |
+| Legitimate messages flagged | 0 of 73 | 3 of 73 |
+| Legitimate messages called likely scam | 0 of 73 | 0 of 73 |
+
+**Fresh wording, 40 messages.** The rules were not fitted to these. They were looked at while the score fusion was designed, so they are not fully unseen.
+
+| | Rules and links only | With the AI model |
+|---|---|---|
+| Scams flagged | 14 of 24 | 24 of 24 |
+| Legitimate messages flagged | 1 of 16 | 3 of 16 |
+| Legitimate messages called likely scam | 0 of 16 | 1 of 16 |
+
+The rules do well on wording they know and miss a lot of new wording. The AI model catches what they miss, at the cost of some false alarms.
+
+### Choosing the model
+| Model | Legitimate flagged, development | Legitimate flagged, fresh wording |
+|---|---|---|
+| **Llama 3.1 8B** | 3 of 73 | 3 of 16 |
+| Gemma 3 4B | 7 of 73 | 7 of 16 |
+| Qwen3 8B | 11 of 73 | 7 of 16 |
+
+All three flagged every scam in the fresh set. Llama 3.1 8B raised the fewest false alarms, so it is the default. To try another, set `THAGI_LLM_MODEL`.
+
+## Final test results
+38 messages are held back for one final run with `python eval/final_eval.py`. They have not been scored yet.
+
+## Limitations
+- **The test data is synthetic and small.** Expect worse results on real messages.
+- **False alarms happen**, especially on genuine delivery and office messages.
+- **Vague messages can pass.** A message that only asks you to reply, with no request for money or details, may show no red flags.
+- **The AI model's reasons can be wrong**, and they are in English even on the Nepali page.
+- **The Nepali text was drafted with an AI tool** and may sound unnatural in places.
+- **Links are not opened.** A scam page on an ordinary-looking address can pass the link check.
+- **The brand list is short**, so look-alikes of other companies can be missed.
+- **Text only.** Screenshots and voice messages are not read.
+- **It needs a computer that can run the model** (about a 4.9 GB download). How fast it answers depends on the hardware.
 
 ## Run it
 You need Python 3.10 or newer. Run these from the project folder.
@@ -50,39 +115,34 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+**Get the AI model** (optional but recommended): install [Ollama](https://ollama.com), then
+```
+ollama pull llama3.1:8b
+```
+
 **Start the app** (activate `.venv` first in every new terminal)
 ```
 python -m uvicorn app.main:app --reload
 ```
 Open http://127.0.0.1:8000, paste a message and press **Check message** (or Ctrl+Enter). The API page is at http://127.0.0.1:8000/docs. Press Ctrl+C to stop.
 
+Settings: `THAGI_LLM` (`auto` or `off`), `THAGI_LLM_MODEL`, `OLLAMA_HOST`, `THAGI_LLM_TIMEOUT`. The code refuses an Ollama address that is not on this computer unless you set `THAGI_ALLOW_REMOTE_LLM=1`. Check `/status` to see whether the judge is ready.
+
 **Tests and accuracy**
 ```
 python -m pytest                  # run the tests
 python eval/check_data.py         # check the dataset
-python eval/run_eval.py --errors  # accuracy on the dev set, with every mistake listed
-python eval/run_eval.py --model llama3.1:8b   # same, with the local AI judge
-python eval/final_eval.py          # final test set run, once only
+python eval/run_eval.py --errors  # rules and links on the development set, with every mistake
+python eval/run_eval.py --model llama3.1:8b   # same, with the AI judge
+python eval/compare_models.py     # compare models
 python eval/fusion_report.py      # fusion against "highest score wins", needs no model
+python eval/final_eval.py         # final test set run, once only
 ```
-
-## Local AI judge (optional but recommended)
-The AI judge reads each message with a small language model that runs **on your own computer** through [Ollama](https://ollama.com). Messages are never sent to an outside AI service, and the code refuses any non-local Ollama address. Without Ollama the app still works with the rules and the link checker, and says so in the result.
-```
-ollama pull llama3.1:8b                       # about 4.9 GB
-python eval/compare_models.py                 # compare models on the dev set
-python eval/compare_models.py --data data/fresh_messages.csv   # on wording the rules were not fitted to
-python -m uvicorn app.main:app --reload
-```
-Settings: `THAGI_LLM` (`auto` or `off`), `THAGI_LLM_MODEL`, `OLLAMA_HOST`, `THAGI_LLM_TIMEOUT`. Check `/status` to see whether the judge is ready.
-
-## Model choice
-Gemma 3 4B, Qwen3 8B and Llama 3.1 8B were compared on the development data. Llama 3.1 8B raised the fewest false alarms, so it is the default. To try another, set `THAGI_LLM_MODEL`.
-
-**Built with Llama.** Llama 3.1 is licensed under the Llama 3.1 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
 
 ## Tools and AI disclosure
 See [TOOLS.md](TOOLS.md).
+
+**Built with Llama.** Llama 3.1 is licensed under the Llama 3.1 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
 
 ## License
 MIT
