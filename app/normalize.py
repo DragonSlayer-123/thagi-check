@@ -38,8 +38,12 @@ _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789
 _COMMON_TLDS = (
     "com|net|org|info|biz|xyz|top|click|link|online|site|shop|store|app|apk|"
     "live|vip|icu|club|work|support|help|cc|tk|ml|ga|cf|gq|ly|me|co|in|io|"
-    "np|gov|edu"
+    "np|gov|edu|sbs|cyou|monster|pages\\.dev"
 )
+
+# Endings that are also everyday words ("well.Rest", "you.At"). These count as a
+# link only when a path follows, as in "is.gd/abc".
+_WORDLIKE_TLDS = "rest|fit|cam|buzz|dev|at|id|st|ink|gd|gy|gl"
 
 # Links that start with http(s):// or www.
 # Nepali is often written straight against a link, with no space before or after.
@@ -53,6 +57,15 @@ _URL_BARE_RE = re.compile(
     r"(?:\.[a-z0-9](?:[a-z0-9\-]*[a-z0-9])?)*"
     rf"\.(?:{_COMMON_TLDS})(?:\b|(?=[\u0900-\u097f]))"
     r"(?:/[^\s<>\"'`]*)?"
+)
+# The same, for word-like endings and number addresses, which need a path.
+_URL_NEEDS_PATH_RE = re.compile(
+    r"(?i)(?:(?<![@\w.\-/])|(?<=[\u0900-\u097f]))"
+    r"(?:(?:\d{1,3}\.){3}\d{1,3}"
+    r"|(?:[a-z0-9](?:[a-z0-9\-]*[a-z0-9])?\.)+"
+    rf"(?:{_WORDLIKE_TLDS}))"
+    r"(?::\d{1,5})?"
+    r"/[^\s<>\"'`]+"
 )
 
 _TRAILING_PUNCTUATION = ".,;:!?)]}'\"।॥’”"
@@ -137,10 +150,12 @@ def extract_urls(text: str) -> list[str]:
         found.append((match.start(), match.end(), _clean_url(match.group())))
 
     covered = [(start, end) for start, end, _ in found]
-    for match in _URL_BARE_RE.finditer(text):
-        if any(start <= match.start() < end for start, end in covered):
-            continue
-        found.append((match.start(), match.end(), _clean_url(match.group())))
+    for pattern in (_URL_BARE_RE, _URL_NEEDS_PATH_RE):
+        for match in pattern.finditer(text):
+            if any(start <= match.start() < end for start, end in covered):
+                continue
+            covered.append((match.start(), match.end()))
+            found.append((match.start(), match.end(), _clean_url(match.group())))
 
     found.sort(key=lambda item: item[0])
     urls: list[str] = []

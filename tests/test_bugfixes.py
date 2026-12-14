@@ -4,9 +4,11 @@ from pathlib import Path
 import pytest
 from fastapi.testclient import TestClient
 
+from app import llm
 from app.main import app
 from app.normalize import extract_urls, normalize
 from app.pipeline import analyze
+from app.urlcheck import check_url
 
 client = TestClient(app)
 
@@ -52,3 +54,42 @@ def test_a_broken_emoji_does_not_crash():
 def test_the_box_never_cuts_a_long_message_short():
     html = (Path(__file__).resolve().parent.parent / "web" / "index.html").read_text(encoding="utf-8")
     assert "maxlength" not in html
+
+
+@pytest.mark.parametrize("link", [
+    "https://www.ncell.com.np/en", "https://hamrobazaar.com", "https://daraz.com",
+    "https://booking-cancellation.com",
+])
+def test_genuine_sites_are_not_called_look_alikes(link):
+    assert check_url(link).flags == []
+
+
+@pytest.mark.parametrize("link", ["ncell-offer.top", "hamrobazaar-sale.top", "daraz-gift.com", "ncell.com.np.win.top"])
+def test_look_alikes_of_those_sites_are_still_caught(link):
+    assert "brand_lookalike" in check_url(link).flags
+
+
+@pytest.mark.parametrize("link", [
+    "is.gd/abc", "rb.gy/abc", "v.gd/abc", "goo.gl/abc", "s.id/abc", "shorte.st/abc",
+    "bl.ink/abc", "shorturl.at/abc", "esewa-verify.sbs/login", "khalti-bonus.cyou",
+    "esewa-kyc.pages.dev", "nabil.buzz/x", "192.168.4.20/esewa/login",
+])
+def test_links_without_http_are_found(link):
+    assert extract_urls(f"open {link} now") == [link]
+
+
+@pytest.mark.parametrize("text", [
+    "Take care.Rest well", "See you.At five", "Version 10.0.0.1 is out", "Thik cha.Fit chau?",
+])
+def test_a_missing_space_is_not_a_link(text):
+    assert extract_urls(text) == []
+
+
+def test_the_same_reason_is_shown_once():
+    reasons = analyze("http://esewa-a.top/x and http://esewa-a.top/y", judge=None).reasons
+    assert len(reasons) == len(set(reasons))
+
+
+@pytest.mark.parametrize("host", ["http://[", "[::1"])
+def test_a_badly_written_ollama_address_does_not_crash(host):
+    assert llm.judge("hello", llm.LlmConfig(host=host)) is None

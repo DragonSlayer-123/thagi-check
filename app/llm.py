@@ -35,6 +35,7 @@ Only the standard library is used.
 """
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import re
@@ -92,7 +93,10 @@ def _normalize_host(host: str) -> str:
 def host_is_allowed(config: LlmConfig) -> bool:
     if config.allow_remote:
         return True
-    hostname = (urlsplit(_normalize_host(config.host)).hostname or "").lower()
+    try:
+        hostname = (urlsplit(_normalize_host(config.host)).hostname or "").lower()
+    except ValueError:                  # a badly written address
+        return False
     return hostname in _LOCAL_HOSTS
 
 
@@ -261,10 +265,11 @@ def list_models(config: LlmConfig, timeout: float = 2.0) -> list[str] | None:
         return None
     try:
         data = _get_json(_normalize_host(config.host) + "/api/tags", timeout)
-    except (urllib.error.URLError, OSError, ValueError, TimeoutError):
+    except (urllib.error.URLError, http.client.HTTPException, OSError, ValueError, TimeoutError):
         return None
+    models = data.get("models") if isinstance(data, dict) else None
     names = []
-    for item in data.get("models", []) if isinstance(data, dict) else []:
+    for item in models if isinstance(models, list) else []:
         if isinstance(item, dict) and isinstance(item.get("name"), str):
             names.append(item["name"])
     return names
@@ -321,8 +326,8 @@ def judge(text: str, config: LlmConfig | None = None) -> LlmResult | None:
     except (urllib.error.URLError, ConnectionError):
         _DOWN_UNTIL = time.monotonic() + _DOWN_SECONDS   # Ollama is not running
         return None
-    except (OSError, ValueError, TimeoutError):
-        return None
+    except (http.client.HTTPException, OSError, ValueError, TimeoutError):
+        return None                                     # e.g. a half-sent answer
 
     message = data.get("message") if isinstance(data, dict) else None
     content = message.get("content") if isinstance(message, dict) else None

@@ -4,10 +4,10 @@ Updated as the project grows. Every library, model and AI tool goes here.
 
 | Tool | What I used it for |
 |---|---|
-| Claude (Anthropic) | Project planning, the project guide, advice and code help (including the first draft of `app/urlcheck.py` and its tests). Claude drafted the web page in `web/`, its English and Nepali text, the Nepali reasons and advice in `app/nepali.py`, and their tests. Claude also drafted the final evaluation script `eval/final_eval.py` and its tests. Claude also drafted the README, including its diagram, and bug fixes for links, joiners and long messages with `tests/test_bugfixes.py`. Claude also drafted the synthetic example messages in `data/messages.csv` from public scam descriptions; no real private messages are used. Claude also drafted the synthetic messages in `data/fresh_messages.csv` (used to compare models) and the code that lets `eval/compare_models.py` read it. Claude also drafted the score fusion in `app/scoring.py`, `eval/fusion_report.py` and their tests. I review and understand all code and data I submit. |
+| Claude (Anthropic) | Planning and the project guide. Claude drafted most of the code, tests and documentation: the normalizer, pattern rules, link checker, local AI judge, score fusion, web page, evaluation scripts, the Nepali and English text, the README and its diagram, and bug fixes. Claude also drafted every example message in `data/`, which is synthetic and based on public scam descriptions; no real private messages are used. I directed the work, ran it on my computer, compared the models and ran the final test. I review and understand all code and data I submit. |
 | Git and GitHub | Version control and hosting |
 | VS Code | Editor |
-| Python 3 | Language for the backend. Standard-library modules used so far: `re`, `unicodedata`, `csv`, `ipaddress`, `urllib.parse`, `dataclasses` |
+| Python 3 | Language for the backend. Uses the standard library for text handling, link parsing, calls to Ollama and the evaluation scripts |
 | FastAPI | Web API (`/analyze`, `/health`) |
 | Uvicorn | Server that runs the FastAPI app |
 | Pydantic | Request and response validation (installed with FastAPI) |

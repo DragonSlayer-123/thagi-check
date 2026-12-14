@@ -67,7 +67,7 @@ def analyze(text: str, judge: Optional[Judge] = _USE_DEFAULT_JUDGE) -> AnalyzeRe
             scam_type = ai.scam_type
         scam_type = scam_type or "other"
 
-    reasons = reasons[:MAX_REASONS]
+    reasons = list(dict.fromkeys(reasons))[:MAX_REASONS]   # two links can give the same reason
     advice = advice_for(verdict)
     return AnalyzeResponse(
         verdict=verdict,

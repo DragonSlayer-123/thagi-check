@@ -84,11 +84,28 @@ The rules do well on wording they know and miss a lot of new wording. The AI mod
 All three flagged every scam in the fresh set. Llama 3.1 8B raised the fewest false alarms, so it is the default. To try another, set `THAGI_LLM_MODEL`.
 
 ## Final test results
-38 messages are held back for one final run with `python eval/final_eval.py`. They have not been scored yet.
+38 messages (22 scam, 14 legitimate, 2 suspicious) were held back and run once, with Llama 3.1 8B, on commit `3d40b5d`. The full numbers are in [final_test.json](eval/results/final_test.json).
+
+| | Rules and links only | Whole app |
+|---|---|---|
+| Scams flagged | 22 of 22 | 22 of 22 |
+| Scams called likely scam | 20 of 22 | 22 of 22 |
+| Legitimate messages flagged | 0 of 14 | 1 of 14 |
+| Legitimate messages called likely scam | 0 of 14 | 0 of 14 |
+| Messages labelled suspicious that were flagged | 1 of 2 | 2 of 2 |
+| Precision | 100% | 96% |
+| Recall | 96% | 100% |
+| F1 | 98% | 98% |
+
+**These scores flatter the app.** The test messages were written in the same batches as many of the development messages, so their wording is alike. For wording the rules have not met, the fresh set above is the better guide: rules and links alone flagged 14 of 24 scams, and the whole app flagged all 24 with 3 false alarms in 16 genuine messages. All of it is synthetic, drafted by Claude, the AI tool that also helped write the rules.
+
+Bug fixes made after this run (link detection, official site addresses, repeated reasons and error handling) leave the rules-and-links result of every message in `data/` unchanged.
 
 ## Limitations
 - **The test data is synthetic and small.** Expect worse results on real messages.
 - **False alarms happen**, especially on genuine delivery and office messages.
+- **A scammer can slip past the rules.** A sentence containing a warning such as "do not share" is ignored by them, so a request hidden in the same sentence is missed.
+- **The AI model reads only the first 2,000 characters.** The rules and link checks read the whole message.
 - **Vague messages can pass.** A message that only asks you to reply, with no request for money or details, may show no red flags.
 - **The AI model's reasons can be wrong**, and they are in English even on the Nepali page.
 - **The Nepali text was drafted with an AI tool** and may sound unnatural in places.
@@ -98,7 +115,11 @@ All three flagged every scam in the fresh set. Llama 3.1 8B raised the fewest fa
 - **It needs a computer that can run the model** (about a 4.9 GB download). How fast it answers depends on the hardware.
 
 ## Run it
-You need Python 3.10 or newer. Run these from the project folder.
+You need Python 3.10 or newer. Get the code, then run everything from the project folder.
+```
+git clone https://github.com/DragonSlayer-123/thagi-check.git
+cd thagi-check
+```
 
 **First time (Windows, PowerShell)**
 ```

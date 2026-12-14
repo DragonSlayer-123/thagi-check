@@ -95,10 +95,10 @@ BRANDS: dict[str, tuple[tuple[str, ...], frozenset[str]]] = {
     "IME Pay": (("imepay",), frozenset({"imepay.com.np"})),
     "Fonepay": (("fonepay",), frozenset({"fonepay.com"})),
     "connectIPS": (("connectips",), frozenset({"connectips.com"})),
-    "Daraz": (("daraz",), frozenset({"daraz.com.np"})),
-    "Hamro Bazar": (("hamrobazar",), frozenset({"hamrobazar.com"})),
+    "Daraz": (("daraz",), frozenset({"daraz.com.np", "daraz.com"})),
+    "Hamro Bazar": (("hamrobazar", "hamrobazaar"), frozenset({"hamrobazaar.com", "hamrobazar.com"})),
     "SastoDeal": (("sastodeal",), frozenset({"sastodeal.com"})),
-    "Ncell": (("ncell",), frozenset({"ncell.axiata.com"})),
+    "Ncell": (("ncell",), frozenset({"ncell.com.np", "ncell.axiata.com"})),
     "Nepal Telecom": (("nepaltelecom", "ntc"), frozenset({"ntc.net.np"})),
     "Nepal Bank": (("nepalbank",), frozenset({"nepalbank.com.np"})),
     "Nabil Bank": (("nabilbank", "nabil"), frozenset({"nabilbank.com"})),
@@ -201,7 +201,8 @@ def _brand_hit(name: str, keywords: tuple[str, ...]) -> bool:
     """Does the link name contain one of the brand's keywords?"""
     tokens = re.split(r"[.\-]", name)
     for table in (None, *_LEET_TABLES):
-        compact = name.replace("-", "").replace(".", "")
+        # "cancellation" contains "ncell" but has nothing to do with Ncell.
+        compact = name.replace("-", "").replace(".", "").replace("cancel", " ")
         toks = tokens
         if table is not None:
             compact = compact.translate(table)
