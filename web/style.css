@@ -29,59 +29,91 @@ body {
   font: 1.0625rem/1.6 Mukta, "Nirmala UI", "Noto Sans Devanagari", system-ui, sans-serif;
 }
 
-.top, main, footer { width: min(100% - 2rem, 40rem); margin-inline: auto; }
-.top { display: flex; justify-content: space-between; align-items: center; padding-block: 1rem; border-bottom: 3px solid var(--blue); }
-.brand { margin: 0; font-size: 1.35rem; font-weight: 700; color: var(--blue); }
+.wrap { width: min(100% - 2rem, 40rem); margin-inline: auto; }
 
-h1 { margin: 1.75rem 0 .25rem; font-size: clamp(1.75rem, 6vw, 2.4rem); line-height: 1.2; }
-h2 { margin: 0; font-size: clamp(1.9rem, 8vw, 2.75rem); line-height: 1.2; }
-h3 { margin: 0 0 .5rem; font-size: 1.2rem; }
-.intro { margin: 0 0 1.5rem; color: var(--muted); }
+/* Blue bar with a crimson edge, the colours of the flag the other way round. */
+.top { background: var(--blue); border-bottom: 4px solid var(--danger); color: #fff; }
+.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: .7rem; }
+.brand { display: flex; align-items: center; gap: .6rem; margin: 0; font-size: 1.35rem; font-weight: 700; }
+.brand img { border-radius: .3rem; background: #fff; padding: 2px; }
+
+h1 { margin: 1.5rem 0 .35rem; font-size: clamp(1.75rem, 6vw, 2.25rem); line-height: 1.25; text-wrap: balance; }
+h3 { margin: 0 0 .4rem; font-size: 1.15rem; }
+.intro { margin: 0 0 1.25rem; color: var(--muted); }
 
 label { display: block; margin-bottom: .35rem; font-weight: 600; }
 
-/* The paste box looks like a received message. */
+/* The paste box looks like a received message, and the answer like the reply. */
 .bubble { position: relative; background: var(--surface); border: 2px solid var(--line); border-radius: 1.1rem 1.1rem 1.1rem 0; }
 .bubble::after { content: ""; position: absolute; left: -2px; bottom: -14px; border-top: 14px solid var(--line); border-right: 18px solid transparent; }
 .bubble:focus-within { border-color: var(--blue); }
 .bubble:focus-within::after { border-top-color: var(--blue); }
-textarea { display: block; width: 100%; min-height: 8rem; padding: .85rem 1rem; border: 0; outline: 0; resize: vertical; background: transparent; color: inherit; font: inherit; }
+textarea { display: block; width: 100%; min-height: 9rem; padding: .85rem 1rem; border: 0; outline: 0; resize: vertical; background: transparent; color: inherit; font: inherit; }
 
 button { font: inherit; cursor: pointer; border-radius: .5rem; }
 button:focus-visible, summary:focus-visible, #result:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+#language { padding: .2rem 1rem; border: 1px solid #ffffff80; background: transparent; color: #fff; font-weight: 600; }
+#language:hover { background: #ffffff1f; }
+#language:focus-visible { outline-color: #fff; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
-.primary { padding: .65rem 1.5rem; border: 0; background: var(--blue); color: #fff; font-weight: 700; }
+.primary { flex: 1 1 12rem; padding: .7rem 1.5rem; border: 0; background: var(--blue); color: #fff; font-weight: 700; }
+.primary:hover { background: #082f72; }
 .primary:disabled { opacity: .65; cursor: progress; }
-.quiet { padding: .4rem 1rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 600; }
+.quiet { padding: .4rem 1.1rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 600; }
 
-.privacy { margin: .75rem 0 0; color: var(--muted); font-size: .95rem; }
+.privacy { margin: .65rem 0 0; color: var(--muted); font-size: .95rem; }
 .error { margin: .75rem 0 0; color: var(--danger); font-weight: 600; }
 .notice { padding: .6rem .9rem; border-left: 5px solid var(--warning); background: var(--surface); }
 
-.examples { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 1.25rem; color: var(--muted); }
-.chip { padding: .2rem .8rem; border: 1px solid var(--line); border-radius: 2rem; background: transparent; color: var(--blue); font-weight: 600; }
+.examples { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 1rem; color: var(--muted); }
+.chip { padding: .2rem .8rem; border: 1px solid var(--line); border-radius: 2rem; background: var(--surface); color: var(--blue); font-weight: 600; }
 .chip:hover, .quiet:hover { border-color: var(--blue); }
 
-#result { margin-top: 2rem; scroll-margin-top: 1rem; }
+.answer { margin-top: 2rem; }
+
+/* Before a check: an empty reply that says what will be looked at. */
+.waiting { padding: 1.25rem 1.5rem; border: 2px dashed var(--line); border-radius: 1.1rem 1.1rem 0 1.1rem; }
+.waiting h2 { margin: 0 0 .6rem; font-size: 1.25rem; }
+.waiting li { color: var(--muted); }
+
+#result { overflow: hidden; border-radius: 1.1rem 1.1rem 0 1.1rem; background: var(--surface); box-shadow: 0 10px 30px -18px #16233b66; scroll-margin-top: 1rem; }
 
 /* The verdict is the one loud thing on the page. No green: nothing is ever called safe. */
-.verdict { padding: 1.5rem; border-radius: .75rem; background: var(--neutral); color: #fff; }
+.verdict { padding: 1.25rem 1.5rem 1.4rem; background: var(--neutral); color: #fff; }
 .verdict[data-verdict="likely_scam"] { background: var(--danger); }
 .verdict[data-verdict="suspicious"] { background: var(--warning); color: var(--ink); }
-.verdict p { margin: .35rem 0 0; font-weight: 600; }
-.meter { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin-top: 1rem; }
+.verdict h2 { margin: 0; font-size: clamp(1.9rem, 8vw, 2.6rem); line-height: 1.25; }
+.verdict p { margin: .3rem 0 0; font-weight: 600; }
+.meter { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin-top: .9rem; }
 .meter span { height: .6rem; background: currentColor; opacity: .25; }
-.meter span.on { opacity: 1; }
+.meter span.on { opacity: 1; animation: fill .25s ease-out backwards; animation-delay: calc(var(--i) * 45ms); }
+@keyframes fill { from { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .meter span.on { animation: none; } }
 
-.block { margin-top: 1rem; padding: 1rem 1.25rem; border-radius: .75rem; background: var(--surface); }
+#result .notice { margin: 0; font-size: .95rem; border-bottom: 1px solid var(--line); }
+.part { padding: 1rem 1.5rem; }
+.part + .part { border-top: 1px solid var(--line); }
 ul { margin: 0; padding-left: 1.2rem; }
-li + li { margin-top: .5rem; }
+li + li { margin-top: .4rem; }
 li, code { overflow-wrap: anywhere; }
+/* The first piece of advice is the one to act on. */
+.todo li:first-child { font-size: 1.2rem; font-weight: 700; line-height: 1.45; }
 #links { padding: 0; list-style: none; }
-#links code { display: block; font-size: .95rem; }
-#links span { color: var(--muted); }
+#links code { display: block; padding: .35rem .6rem; border-radius: .4rem; background: var(--page); font-size: .95rem; }
+#links span { display: inline-block; margin: .4rem .4rem 0 0; padding: 0 .6rem; border: 1px solid var(--line); border-radius: 2rem; font-size: .95rem; }
 summary { cursor: pointer; font-weight: 600; }
 dl { display: grid; grid-template-columns: 1fr auto; gap: .25rem 1rem; margin: .75rem 0 0; }
 dd { margin: 0; font-variant-numeric: tabular-nums; }
 
 footer { padding-block: 2rem; color: var(--muted); font-size: .95rem; }
+footer p { margin: 0 0 .4rem; }
+
+/* Wide screens: the message on the left, the answer beside it. */
+@media (min-width: 60rem) {
+  .wrap { width: min(100% - 3rem, 68rem); }
+  .layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 3rem; align-items: start; }
+  .answer { margin-top: 1.75rem; }
+}
+@media (min-width: 60rem) and (min-height: 46rem) {
+  .ask { position: sticky; top: 0; padding-bottom: 1rem; }
+}

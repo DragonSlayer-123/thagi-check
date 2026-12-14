@@ -4,69 +4,87 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thagi Check</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
   <header class="top">
-    <p class="brand" data-i18n="title">Thagi Check</p>
-    <button type="button" id="language" class="quiet">नेपाली</button>
+    <div class="wrap">
+      <p class="brand">
+        <img src="/static/favicon.svg" alt="" width="28" height="28">
+        <span data-i18n="title">Thagi Check</span>
+      </p>
+      <button type="button" id="language">नेपाली</button>
+    </div>
   </header>
 
-  <main>
-    <h1 data-i18n="heading">Got a message you don't trust?</h1>
-    <p class="intro" data-i18n="intro">Paste it here to look for signs of a scam. It works with Nepali, Romanized Nepali and English.</p>
-    <p class="notice" id="model-off" data-i18n="model_off" hidden></p>
+  <main class="wrap layout">
+    <div class="ask">
+      <h1 data-i18n="heading">Got a message you don't trust?</h1>
+      <p class="intro" data-i18n="intro">Paste it here to look for signs of a scam. It works with Nepali, Romanized Nepali and English.</p>
+      <p class="notice" id="model-off" data-i18n="model_off" hidden></p>
 
-    <form id="form" novalidate>
-      <label for="message" data-i18n="label">Message or link</label>
-      <div class="bubble">
-        <textarea id="message" rows="5" placeholder="Paste the message here" data-i18n-placeholder="placeholder"></textarea>
-      </div>
-      <div class="actions">
-        <button type="submit" id="check" class="primary" data-i18n="check">Check message</button>
-        <button type="button" id="clear" class="quiet" data-i18n="clear">Clear</button>
-      </div>
-      <p class="error" id="error" role="alert" hidden></p>
-      <p class="privacy" data-i18n="privacy">Messages are not saved or sent to an outside AI service.</p>
-    </form>
+      <form id="form" novalidate>
+        <label for="message" data-i18n="label">Message or link</label>
+        <div class="bubble">
+          <textarea id="message" rows="6" placeholder="Paste the message here" data-i18n-placeholder="placeholder"></textarea>
+        </div>
+        <div class="actions">
+          <button type="submit" id="check" class="primary" data-i18n="check">Check message</button>
+          <button type="button" id="clear" class="quiet" data-i18n="clear">Clear</button>
+        </div>
+        <p class="error" id="error" role="alert" hidden></p>
+        <p class="privacy" data-i18n="privacy">Messages are not saved or sent to an outside AI service.</p>
+      </form>
 
-    <div class="examples">
-      <span data-i18n="examples">Try an example</span>
-      <button type="button" class="chip" data-example="prize" data-i18n="example_prize">Prize message</button>
-      <button type="button" class="chip" data-example="link" data-i18n="example_link">Bank link</button>
-      <button type="button" class="chip" data-example="code" data-i18n="example_code">Bank code</button>
+      <div class="examples">
+        <span data-i18n="examples">Try an example</span>
+        <button type="button" class="chip" data-example="prize" data-i18n="example_prize">Prize message</button>
+        <button type="button" class="chip" data-example="link" data-i18n="example_link">Bank link</button>
+        <button type="button" class="chip" data-example="code" data-i18n="example_code">Bank code</button>
+      </div>
     </div>
 
-    <section id="result" aria-live="polite" tabindex="-1" hidden>
-      <div class="verdict" id="verdict">
-        <h2 id="verdict-title"></h2>
-        <p id="verdict-type"></p>
-        <div class="meter" id="meter" aria-hidden="true"></div>
-        <p id="verdict-score"></p>
-      </div>
-      <p class="notice" id="partial" data-i18n="partial" hidden></p>
+    <div class="answer">
+      <section class="waiting" id="waiting">
+        <h2 data-i18n="looks_title">What it looks for</h2>
+        <ul>
+          <li data-i18n="looks_otp">Requests for your OTP, PIN or password</li>
+          <li data-i18n="looks_fee">Fees you must pay before a prize, job or parcel</li>
+          <li data-i18n="looks_link">Links that imitate eSewa, Khalti, banks or Daraz</li>
+        </ul>
+      </section>
 
-      <div class="block" id="why-block">
-        <h3 data-i18n="why">Why</h3>
-        <ul id="reasons"></ul>
-      </div>
-      <div class="block">
-        <h3 data-i18n="todo">What to do</h3>
-        <ul id="advice"></ul>
-      </div>
-      <div class="block" id="links-block">
-        <h3 data-i18n="links">Links in this message</h3>
-        <ul id="links"></ul>
-      </div>
-      <details class="block">
-        <summary data-i18n="how">How this was checked</summary>
-        <dl id="engines"></dl>
-      </details>
-    </section>
+      <section id="result" aria-live="polite" tabindex="-1" hidden>
+        <div class="verdict" id="verdict">
+          <h2 id="verdict-title"></h2>
+          <p id="verdict-type"></p>
+          <div class="meter" id="meter" aria-hidden="true"></div>
+          <p id="verdict-score"></p>
+        </div>
+        <p class="notice" id="partial" data-i18n="partial" hidden></p>
+
+        <div class="part todo">
+          <h3 data-i18n="todo">What to do</h3>
+          <ul id="advice"></ul>
+        </div>
+        <div class="part" id="why-block">
+          <h3 data-i18n="why">Why</h3>
+          <ul id="reasons"></ul>
+        </div>
+        <div class="part" id="links-block">
+          <h3 data-i18n="links">Links in this message</h3>
+          <ul id="links"></ul>
+        </div>
+        <details class="part">
+          <summary data-i18n="how">How this was checked</summary>
+          <dl id="engines"></dl>
+        </details>
+      </section>
+    </div>
   </main>
 
-  <footer>
+  <footer class="wrap">
     <p data-i18n="guide">This is a guide, not proof. If money or an account is involved, confirm through an official number or app.</p>
     <p data-i18n="built_with">Built with Llama</p>
   </footer>
