@@ -21,6 +21,7 @@ let language = "en";
 let lastResult = null;    // kept so switching language does not need a new check
 let errorKey = null;
 let requestNumber = 0;    // lets a newer check or an edit discard an older answer
+let modelOff = false;     // true when the server says the AI model is not running
 
 // Storage can be blocked by the browser, so it is only ever a convenience.
 function savedLanguage() {
@@ -63,6 +64,13 @@ function showError(key) {
   errorLine.hidden = !key;
 }
 
+// Before a check the page shows what it looks for, and whether the model is off.
+// After a check, the result takes their place and carries its own notice.
+function showWaiting() {
+  $("waiting").hidden = !result.hidden;
+  $("model-off").hidden = !(modelOff && result.hidden);
+}
+
 function fillList(list, items) {
   list.replaceChildren(...items.map((item) => element("li", item)));
 }
@@ -79,10 +87,14 @@ function render(data) {
   const score = Math.round(data.score * 100);
   $("verdict-score").textContent = t("score", { score });
   const filled = Math.round(score / 10);
-  $("meter").replaceChildren(...Array.from({ length: 10 }, (_, i) => element("span", undefined, i < filled ? "on" : "")));
+  $("meter").replaceChildren(...Array.from({ length: 10 }, (_, i) => {
+    const segment = element("span", undefined, i < filled ? "on" : "");
+    segment.style.setProperty("--i", i);
+    return segment;
+  }));
 
   $("partial").hidden = data.engines.llm !== null;
-  if (data.engines.llm !== null) $("model-off").hidden = true;   // it has started since the page loaded
+  if (data.engines.llm !== null) modelOff = false;   // it has started since the page loaded
 
   const nepali = language === "ne";
   const reasons = nepali ? data.reasons_ne : data.reasons;
@@ -93,8 +105,8 @@ function render(data) {
   $("links-block").hidden = data.urls.length === 0;
   $("links").replaceChildren(...data.urls.map((link) => {
     const item = element("li");
-    const flags = link.flags.length ? link.flags.map((flag) => t(`flag_${flag}`)).join(", ") : t("link_clean");
-    item.append(element("code", link.url), element("span", flags));   // shown as text, never clickable
+    const tags = link.flags.length ? link.flags.map((flag) => t(`flag_${flag}`)) : [t("link_clean")];
+    item.append(element("code", link.url), ...tags.map((tag) => element("span", tag)));   // text only, never clickable
     return item;
   }));
 
@@ -107,12 +119,14 @@ function render(data) {
   ]));
 
   result.hidden = false;
+  showWaiting();
 }
 
 function discardResult() {
   requestNumber += 1;
   lastResult = null;
   result.hidden = true;
+  showWaiting();
   checkButton.disabled = false;
   checkButton.textContent = t("check");
   showError(null);
@@ -147,7 +161,8 @@ async function check() {
     lastResult = data;
     render(data);
     result.focus({ preventScroll: true });
-    result.scrollIntoView({ block: "start" });
+    // On a wide screen the answer is already beside the message.
+    if (!matchMedia("(min-width: 60rem)").matches) result.scrollIntoView({ block: "start" });
   } catch {
     if (mine !== requestNumber) return;
     showError("failed");
@@ -177,7 +192,8 @@ async function start() {
   applyLanguage();
   try {
     const status = await (await fetch("/status")).json();
-    $("model-off").hidden = status.llm.available;
+    modelOff = !status.llm.available;
+    showWaiting();
   } catch { /* the check itself will report a problem */ }
 }
 start();

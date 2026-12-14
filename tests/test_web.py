@@ -17,7 +17,7 @@ client = TestClient(app)
 
 @pytest.mark.parametrize("path", [
     "/", "/static/style.css", "/static/app.js", "/static/i18n.json",
-    "/static/fonts/mukta-devanagari-400-normal.woff2",
+    "/static/fonts/mukta-devanagari-400-normal.woff2", "/static/favicon.svg",
 ])
 def test_page_files_are_served(path):
     assert client.get(path).status_code == 200
