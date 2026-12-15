@@ -6,8 +6,8 @@ It runs on your own computer, and messages are not saved or sent to an outside A
 
 Built solo for **GenHacks 2026** (AI, Agentic Systems, Cybersecurity and Dev Tools track).
 
-![A message checked in English](docs/screenshots/english.png)
-![The same result in Nepali](docs/screenshots/nepali.png)
+![A scam message checked in English](docs/screenshots/1-likely-scam-english.png)
+![The same kind of message checked in Nepali](docs/screenshots/3-likely-scam-nepali.png)
 
 ## Why
 Scam messages in Nepal often arrive as fake prizes, job offers, parcel fees, or requests for an OTP, PIN or password, and they are written in Nepali, in Nepali with English letters, or in English. Thagi Check is for the moment before you reply, click or pay.

@@ -17,3 +17,5 @@ Updated as the project grows. Every library, model and AI tool goes here.
 | Llama 3.1 8B (`llama3.1:8b`), Built with Llama | The local AI judge. Chosen because it raised the fewest false alarms |
 | Gemma 3 4B (`gemma3:4b`), Qwen3 8B (`qwen3:8b`) | Compared with Llama 3.1 8B and not used in the app |
 | Mukta font (Ek Type), SIL Open Font License 1.1, from the `@fontsource/mukta` package | Nepali and English text on the web page. License in `web/fonts/OFL.txt` |
+| Clipchamp text to speech (Microsoft) | The AI voice that narrates the demo video. The narration script was drafted with Claude and the voice is generated |
+| YouTube | Hosts the demo video |
